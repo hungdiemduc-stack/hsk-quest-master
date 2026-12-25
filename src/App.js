@@ -5,36 +5,100 @@ import { Shuffle, Sparkles, Trophy, Heart, Volume2, VolumeX, Moon, Sun, Check, X
 // ENGLISH VOCABULARY DECKS (189 CORE WORDS + CUSTOM)
 // ==========================================
 const DECK_LIST = [{
-  id: 'all',
-  label: 'Tất cả bộ từ',
-  desc: 'Toàn bộ kho từ vựng'
+  "id": "all",
+  "label": "Tất cả bộ từ",
+  "desc": "Toàn bộ 579 từ"
 }, {
-  id: 'toeic_action',
-  label: 'TOEIC & Hành Động',
-  desc: '39 từ hành động & đồ vật'
+  "id": "toeic_action",
+  "label": "TOEIC & Hành Động",
+  "desc": "39 từ hành động & đồ vật"
 }, {
-  id: 'daily',
-  label: 'Giao Tiếp Hàng Ngày',
-  desc: '40 từ thông dụng'
+  "id": "office",
+  "label": "Văn phòng & thiết bị",
+  "desc": "30 từ công sở & dụng cụ"
 }, {
-  id: 'work',
-  label: 'Công Sở & Kinh Doanh',
-  desc: '40 từ đi làm & phỏng vấn'
+  "id": "schedule",
+  "label": "Lịch họp & sắp xếp",
+  "desc": "30 từ sắp xếp thời gian"
 }, {
-  id: 'travel',
-  label: 'Du Lịch & Đời Sống',
-  desc: '40 từ sân bay, khách sạn'
+  "id": "hr",
+  "label": "Tuyển dụng & nhân sự",
+  "desc": "30 từ HR & phỏng vấn"
 }, {
-  id: 'phrasal',
-  label: 'Cụm Động Từ',
-  desc: '30 Phrasal Verbs hay gặp'
+  "id": "salary",
+  "label": "Lương thưởng & phúc lợi",
+  "desc": "25 từ đãi ngộ & lương"
 }, {
-  id: 'custom',
-  label: 'Từ Của Tôi',
-  desc: 'Từ bạn tự thêm'
+  "id": "finance",
+  "label": "Tài chính & kế toán",
+  "desc": "30 từ kế toán & ngân sách"
+}, {
+  "id": "banking",
+  "label": "Ngân hàng & thanh toán",
+  "desc": "25 từ giao dịch ngân hàng"
+}, {
+  "id": "negotiation",
+  "label": "Mua bán & đàm phán",
+  "desc": "30 từ thương lượng & hợp đồng"
+}, {
+  "id": "shipping",
+  "label": "Vận chuyển & giao nhận",
+  "desc": "30 từ logistics & kho vận"
+}, {
+  "id": "travel",
+  "label": "Du lịch & công tác",
+  "desc": "30 từ sân bay & di chuyển"
+}, {
+  "id": "hospitality",
+  "label": "Nhà hàng & khách sạn",
+  "desc": "25 từ ẩm thực & lưu trú"
+}, {
+  "id": "realestate",
+  "label": "Bất động sản & cho thuê",
+  "desc": "25 từ nhà đất & thuê mặt bằng"
+}, {
+  "id": "manufacturing",
+  "label": "Sản xuất & nhà máy",
+  "desc": "30 từ xưởng & dây chuyền"
+}, {
+  "id": "tech",
+  "label": "Công nghệ & máy tính",
+  "desc": "25 từ IT & phần mềm"
+}, {
+  "id": "marketing",
+  "label": "Marketing & quảng cáo",
+  "desc": "30 từ tiếp thị & thương hiệu"
+}, {
+  "id": "presentation",
+  "label": "Họp & thuyết trình",
+  "desc": "25 từ trình bày & thảo luận"
+}, {
+  "id": "comms",
+  "label": "Điện thoại & email",
+  "desc": "25 từ liên lạc công việc"
+}, {
+  "id": "safety",
+  "label": "Sức khỏe & an toàn lao động",
+  "desc": "20 từ bảo hộ & y tế"
+}, {
+  "id": "environment",
+  "label": "Môi trường & quy định",
+  "desc": "20 từ luật lệ & xanh sạch"
+}, {
+  "id": "shopping",
+  "label": "Mua sắm & bảo hành",
+  "desc": "20 từ bán lẻ & hậu mãi"
+}, {
+  "id": "connectors",
+  "label": "Từ nối & trạng từ hay gặp",
+  "desc": "35 từ nối câu & mạch văn"
+}, {
+  "id": "custom",
+  "label": "Từ Của Tôi",
+  "desc": "Từ bạn tự thêm"
 }];
 const BASE_VOCAB = [
-// 1. TOEIC & Hành động (39 từ của người dùng)
+// TOEIC & Hành động (39 từ)
 {
   id: 'ta1',
   deck: 'toeic_action',
@@ -393,1363 +457,4905 @@ const BASE_VOCAB = [
   sentence: 'Please pay at the front counter.',
   translation: 'Vui lòng thanh toán tại quầy phía trước.'
 },
-// 2. Giao tiếp hàng ngày (40 từ)
+// Văn phòng & thiết bị (30 từ)
 {
-  id: 'd1',
-  deck: 'daily',
-  pos: 'v',
-  word: 'achieve',
-  ipa: '/əˈtʃiːv/',
-  meaning: 'đạt được',
-  sentence: 'You can achieve your goals with daily practice.',
-  translation: 'Bạn có thể đạt được mục tiêu nhờ luyện tập hằng ngày.'
+  "id": "office_1",
+  "deck": "office",
+  "pos": "n",
+  "word": "stationery",
+  "ipa": "/ˈsteɪʃəneri/",
+  "meaning": "văn phòng phẩm",
+  "sentence": "Please order more stationery for the office.",
+  "translation": "Vui lòng đặt thêm văn phòng phẩm cho văn phòng."
 }, {
-  id: 'd2',
-  deck: 'daily',
-  pos: 'n',
-  word: 'advice',
-  ipa: '/ədˈvaɪs/',
-  meaning: 'lời khuyên',
-  sentence: 'She gave me some useful advice.',
-  translation: 'Cô ấy đã cho tôi vài lời khuyên hữu ích.'
+  "id": "office_2",
+  "deck": "office",
+  "pos": "n",
+  "word": "photocopier",
+  "ipa": "/ˈfoʊtəˌkɑːpiər/",
+  "meaning": "máy photocopy",
+  "sentence": "The photocopier on the second floor is out of order.",
+  "translation": "Máy photocopy ở tầng hai đang bị hỏng."
 }, {
-  id: 'd3',
-  deck: 'daily',
-  pos: 'v',
-  word: 'afford',
-  ipa: '/əˈfɔːrd/',
-  meaning: 'đủ khả năng chi trả',
-  sentence: 'I cannot afford a new car right now.',
-  translation: 'Hiện tại tôi chưa đủ khả năng mua xe mới.'
+  "id": "office_3",
+  "deck": "office",
+  "pos": "n",
+  "word": "filing cabinet",
+  "ipa": "/ˈfaɪlɪŋ ˈkæbɪnət/",
+  "meaning": "tủ đựng hồ sơ",
+  "sentence": "Store all signed contracts in the filing cabinet.",
+  "translation": "Lưu tất cả hợp đồng đã ký vào tủ đựng hồ sơ."
 }, {
-  id: 'd4',
-  deck: 'daily',
-  pos: 'v',
-  word: 'agree',
-  ipa: '/əˈɡriː/',
-  meaning: 'đồng ý',
-  sentence: 'I completely agree with your idea.',
-  translation: 'Tôi hoàn toàn đồng ý với ý kiến của bạn.'
+  "id": "office_4",
+  "deck": "office",
+  "pos": "n",
+  "word": "shredder",
+  "ipa": "/ˈʃredər/",
+  "meaning": "máy hủy tài liệu",
+  "sentence": "Use the shredder to destroy confidential papers.",
+  "translation": "Hãy dùng máy hủy tài liệu để tiêu hủy giấy tờ mật."
 }, {
-  id: 'd5',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'amazing',
-  ipa: '/əˈmeɪzɪŋ/',
-  meaning: 'tuyệt vời, kinh ngạc',
-  sentence: 'The view from the mountain is amazing.',
-  translation: 'Khung cảnh từ trên núi thật tuyệt vời.'
+  "id": "office_5",
+  "deck": "office",
+  "pos": "n",
+  "word": "stapler",
+  "ipa": "/ˈsteɪplər/",
+  "meaning": "cái dập ghim",
+  "sentence": "Could you pass me the stapler on your desk?",
+  "translation": "Bạn đưa giúp tôi cái dập ghim trên bàn bạn được không?"
 }, {
-  id: 'd6',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'ancient',
-  ipa: '/ˈeɪnʃənt/',
-  meaning: 'cổ đại, xưa',
-  sentence: 'We visited an ancient temple yesterday.',
-  translation: 'Hôm qua chúng tôi đã thăm một ngôi đền cổ.'
+  "id": "office_6",
+  "deck": "office",
+  "pos": "n",
+  "word": "paperclip",
+  "ipa": "/ˈpeɪpərklɪp/",
+  "meaning": "kẹp giấy",
+  "sentence": "Hold the two pages together with a paperclip.",
+  "translation": "Kẹp hai trang giấy lại với nhau bằng kẹp giấy."
 }, {
-  id: 'd7',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'anxious',
-  ipa: '/ˈæŋkʃəs/',
-  meaning: 'lo lắng, bồn chồn',
-  sentence: 'He felt anxious before the speaking test.',
-  translation: 'Anh ấy cảm thấy lo lắng trước bài thi nói.'
+  "id": "office_7",
+  "deck": "office",
+  "pos": "n",
+  "word": "folder",
+  "ipa": "/ˈfoʊldər/",
+  "meaning": "bìa hồ sơ, thư mục",
+  "sentence": "Place the invoices inside the blue folder.",
+  "translation": "Đặt các hóa đơn vào bên trong bìa hồ sơ màu xanh."
 }, {
-  id: 'd8',
-  deck: 'daily',
-  pos: 'v',
-  word: 'appreciate',
-  ipa: '/əˈpriːʃieɪt/',
-  meaning: 'trân trọng, cảm kích',
-  sentence: 'I really appreciate your help today.',
-  translation: 'Tôi thực sự cảm kích sự giúp đỡ của bạn hôm nay.'
+  "id": "office_8",
+  "deck": "office",
+  "pos": "n",
+  "word": "binder",
+  "ipa": "/ˈbaɪndər/",
+  "meaning": "bìa còng",
+  "sentence": "The training manual is kept in a thick binder.",
+  "translation": "Tài liệu hướng dẫn được giữ trong một bìa còng dày."
 }, {
-  id: 'd9',
-  deck: 'daily',
-  pos: 'v',
-  word: 'approach',
-  ipa: '/əˈproʊtʃ/',
-  meaning: 'tiếp cận, đến gần',
-  sentence: 'Winter is approaching quickly.',
-  translation: 'Mùa đông đang đến gần nhanh chóng.'
+  "id": "office_9",
+  "deck": "office",
+  "pos": "n",
+  "word": "printer",
+  "ipa": "/ˈprɪntər/",
+  "meaning": "máy in",
+  "sentence": "The color printer needs a new ink cartridge.",
+  "translation": "Máy in màu cần một hộp mực mới."
 }, {
-  id: 'd10',
-  deck: 'daily',
-  pos: 'v',
-  word: 'argue',
-  ipa: '/ˈɑːrɡjuː/',
-  meaning: 'tranh luận, cãi nhau',
-  sentence: 'Try not to argue over small things.',
-  translation: 'Cố gắng đừng tranh cãi vì những chuyện nhỏ.'
+  "id": "office_10",
+  "deck": "office",
+  "pos": "n",
+  "word": "scanner",
+  "ipa": "/ˈskænər/",
+  "meaning": "máy quét",
+  "sentence": "Scan the signed form using the office scanner.",
+  "translation": "Quét biểu mẫu đã ký bằng máy quét văn phòng."
 }, {
-  id: 'd11',
-  deck: 'daily',
-  pos: 'v',
-  word: 'arrive',
-  ipa: '/əˈraɪv/',
-  meaning: 'đến nơi',
-  sentence: 'The train will arrive at 8 o’clock.',
-  translation: 'Chuyến tàu sẽ đến nơi lúc 8 giờ.'
+  "id": "office_11",
+  "deck": "office",
+  "pos": "n",
+  "word": "cartridge",
+  "ipa": "/ˈkɑːrtrɪdʒ/",
+  "meaning": "hộp mực",
+  "sentence": "We ran out of black toner cartridges.",
+  "translation": "Chúng ta đã hết hộp mực đen rồi."
 }, {
-  id: 'd12',
-  deck: 'daily',
-  pos: 'n',
-  word: 'attitude',
-  ipa: '/ˈætɪtuːd/',
-  meaning: 'thái độ',
-  sentence: 'A positive attitude makes learning easier.',
-  translation: 'Thái độ tích cực giúp việc học dễ dàng hơn.'
+  "id": "office_12",
+  "deck": "office",
+  "pos": "n",
+  "word": "whiteboard",
+  "ipa": "/ˈwaɪtbɔːrd/",
+  "meaning": "bảng trắng",
+  "sentence": "Write the weekly targets on the whiteboard.",
+  "translation": "Viết các mục tiêu tuần lên bảng trắng."
 }, {
-  id: 'd13',
-  deck: 'daily',
-  pos: 'v',
-  word: 'avoid',
-  ipa: '/əˈvɔɪd/',
-  meaning: 'tránh, né tránh',
-  sentence: 'Leave early to avoid heavy traffic.',
-  translation: 'Đi sớm để tránh kẹt xe nhé.'
+  "id": "office_13",
+  "deck": "office",
+  "pos": "n",
+  "word": "marker",
+  "ipa": "/ˈmɑːrkər/",
+  "meaning": "bút lông viết bảng",
+  "sentence": "This dry-erase marker is running out of ink.",
+  "translation": "Chiếc bút lông này sắp hết mực rồi."
 }, {
-  id: 'd14',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'awful',
-  ipa: '/ˈɔːfəl/',
-  meaning: 'tồi tệ, kinh khủng',
-  sentence: 'The weather was awful all weekend.',
-  translation: 'Thời tiết cuối tuần qua thật tệ.'
+  "id": "office_14",
+  "deck": "office",
+  "pos": "n",
+  "word": "highlighter",
+  "ipa": "/ˈhaɪlaɪtər/",
+  "meaning": "bút dạ quang",
+  "sentence": "Use a yellow highlighter to mark key dates.",
+  "translation": "Dùng bút dạ quang vàng để đánh dấu ngày quan trọng."
 }, {
-  id: 'd15',
-  deck: 'daily',
-  pos: 'n',
-  word: 'balance',
-  ipa: '/ˈbæləns/',
-  meaning: 'sự cân bằng',
-  sentence: 'Keep a healthy balance between work and rest.',
-  translation: 'Hãy giữ sự cân bằng lành mạnh giữa làm việc và nghỉ ngơi.'
+  "id": "office_15",
+  "deck": "office",
+  "pos": "n",
+  "word": "envelope",
+  "ipa": "/ˈenvəloʊp/",
+  "meaning": "phong bì",
+  "sentence": "Seal the letter inside a white envelope.",
+  "translation": "Dán kín bức thư trong phong bì trắng."
 }, {
-  id: 'd16',
-  deck: 'daily',
-  pos: 'n',
-  word: 'behavior',
-  ipa: '/bɪˈheɪvjər/',
-  meaning: 'hành vi, cách cư xử',
-  sentence: 'Good behavior is always appreciated.',
-  translation: 'Cách cư xử tốt luôn được trân trọng.'
+  "id": "office_16",
+  "deck": "office",
+  "pos": "n",
+  "word": "notepad",
+  "ipa": "/ˈnoʊtpæd/",
+  "meaning": "sổ tay ghi chú",
+  "sentence": "Keep a notepad nearby during phone calls.",
+  "translation": "Giữ sổ tay ghi chú bên cạnh khi nghe điện thoại."
 }, {
-  id: 'd17',
-  deck: 'daily',
-  pos: 'v',
-  word: 'believe',
-  ipa: '/bɪˈliːv/',
-  meaning: 'tin tưởng',
-  sentence: 'Believe in yourself and keep trying.',
-  translation: 'Hãy tin vào bản thân và tiếp tục cố gắng.'
+  "id": "office_17",
+  "deck": "office",
+  "pos": "n",
+  "word": "sticky note",
+  "ipa": "/ˈstɪki noʊt/",
+  "meaning": "giấy nhớ",
+  "sentence": "She left a sticky note on my monitor.",
+  "translation": "Cô ấy để lại một tờ giấy nhớ trên màn hình của tôi."
 }, {
-  id: 'd18',
-  deck: 'daily',
-  pos: 'n',
-  word: 'benefit',
-  ipa: '/ˈbenɪfɪt/',
-  meaning: 'lợi ích',
-  sentence: 'Reading daily brings many benefits.',
-  translation: 'Đọc sách mỗi ngày mang lại nhiều lợi ích.'
+  "id": "office_18",
+  "deck": "office",
+  "pos": "n",
+  "word": "calculator",
+  "ipa": "/ˈkælkjuleɪtər/",
+  "meaning": "máy tính bỏ túi",
+  "sentence": "Check the total figures with a calculator.",
+  "translation": "Kiểm tra tổng số liệu bằng máy tính bỏ túi."
 }, {
-  id: 'd19',
-  deck: 'daily',
-  pos: 'v',
-  word: 'borrow',
-  ipa: '/ˈbɑːroʊ/',
-  meaning: 'mượn',
-  sentence: 'May I borrow your pen for a minute?',
-  translation: 'Tôi mượn cây bút của bạn một phút được không?'
+  "id": "office_19",
+  "deck": "office",
+  "pos": "n",
+  "word": "projector",
+  "ipa": "/prəˈdʒektər/",
+  "meaning": "máy chiếu",
+  "sentence": "Connect your laptop to the meeting room projector.",
+  "translation": "Kết nối laptop của bạn với máy chiếu phòng họp."
 }, {
-  id: 'd20',
-  deck: 'daily',
-  pos: 'v',
-  word: 'bother',
-  ipa: '/ˈbɑːðər/',
-  meaning: 'làm phiền',
-  sentence: "Sorry to bother you, what's the time?",
-  translation: 'Xin lỗi đã làm phiền, mấy giờ rồi ạ?'
+  "id": "office_20",
+  "deck": "office",
+  "pos": "n",
+  "word": "bulletin board",
+  "ipa": "/ˈbʊlətɪn bɔːrd/",
+  "meaning": "bảng thông báo",
+  "sentence": "New safety rules are posted on the bulletin board.",
+  "translation": "Quy định an toàn mới được dán trên bảng thông báo."
 }, {
-  id: 'd21',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'brave',
-  ipa: '/breɪv/',
-  meaning: 'dũng cảm',
-  sentence: 'It was brave of you to speak up.',
-  translation: 'Bạn thật dũng cảm khi dám lên tiếng.'
+  "id": "office_21",
+  "deck": "office",
+  "pos": "n",
+  "word": "cubicle",
+  "ipa": "/ˈkjuːbɪkəl/",
+  "meaning": "khoang làm việc",
+  "sentence": "Each employee has a quiet cubicle.",
+  "translation": "Mỗi nhân viên có một khoang làm việc yên tĩnh."
 }, {
-  id: 'd22',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'bright',
-  ipa: '/braɪt/',
-  meaning: 'sáng sủa, thông minh',
-  sentence: 'The morning sun is very bright today.',
-  translation: 'Nắng sáng nay rất rực rỡ.'
+  "id": "office_22",
+  "deck": "office",
+  "pos": "n",
+  "word": "reception",
+  "ipa": "/rɪˈsepʃən/",
+  "meaning": "quầy lễ tân",
+  "sentence": "Visitors must sign in at the reception desk.",
+  "translation": "Khách đến phải ký tên ở quầy lễ tân."
 }, {
-  id: 'd23',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'calm',
-  ipa: '/kɑːm/',
-  meaning: 'bình tĩnh, êm đềm',
-  sentence: 'Stay calm during an emergency.',
-  translation: 'Hãy giữ bình tĩnh trong tình huống khẩn cấp.'
+  "id": "office_23",
+  "deck": "office",
+  "pos": "n",
+  "word": "conference room",
+  "ipa": "/ˈkɑːnfərəns ruːm/",
+  "meaning": "phòng hội nghị",
+  "sentence": "The conference room is booked until 3 PM.",
+  "translation": "Phòng hội nghị đã được đặt đến 3 giờ chiều."
 }, {
-  id: 'd24',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'careful',
-  ipa: '/ˈkerfəl/',
-  meaning: 'cẩn thận',
-  sentence: 'Be careful when crossing the street.',
-  translation: 'Hãy cẩn thận khi qua đường.'
+  "id": "office_24",
+  "deck": "office",
+  "pos": "n",
+  "word": "desk lamp",
+  "ipa": "/desk læmp/",
+  "meaning": "đèn bàn",
+  "sentence": "Turn on the desk lamp when working late.",
+  "translation": "Bật đèn bàn lên khi làm việc muộn."
 }, {
-  id: 'd25',
-  deck: 'daily',
-  pos: 'v',
-  word: 'celebrate',
-  ipa: '/ˈselɪbreɪt/',
-  meaning: 'ăn mừng, kỷ niệm',
-  sentence: 'Let us celebrate your new job!',
-  translation: 'Hãy cùng ăn mừng công việc mới của bạn nào!'
+  "id": "office_25",
+  "deck": "office",
+  "pos": "n",
+  "word": "swivel chair",
+  "ipa": "/ˈswɪvəl tʃer/",
+  "meaning": "ghế xoay",
+  "sentence": "Adjust the height of your swivel chair.",
+  "translation": "Điều chỉnh độ cao của ghế xoay của bạn."
 }, {
-  id: 'd26',
-  deck: 'daily',
-  pos: 'n',
-  word: 'challenge',
-  ipa: '/ˈtʃælɪndʒ/',
-  meaning: 'thử thách',
-  sentence: 'Learning a new language is a fun challenge.',
-  translation: 'Học ngôn ngữ mới là một thử thách thú vị.'
+  "id": "office_26",
+  "deck": "office",
+  "pos": "n",
+  "word": "extension cord",
+  "ipa": "/ɪkˈstenʃən kɔːrd/",
+  "meaning": "dây nối điện",
+  "sentence": "Plug the projector into the extension cord.",
+  "translation": "Cắm máy chiếu vào dây nối điện."
 }, {
-  id: 'd27',
-  deck: 'daily',
-  pos: 'n',
-  word: 'chance',
-  ipa: '/tʃæns/',
-  meaning: 'cơ hội',
-  sentence: 'Do not miss this golden chance.',
-  translation: 'Đừng bỏ lỡ cơ hội vàng này.'
+  "id": "office_27",
+  "deck": "office",
+  "pos": "n",
+  "word": "supply closet",
+  "ipa": "/səˈplaɪ ˈklɑːzɪt/",
+  "meaning": "tủ đựng đồ dùng",
+  "sentence": "Extra paper is stored in the supply closet.",
+  "translation": "Giấy dự phòng được cất trong tủ đồ dùng."
 }, {
-  id: 'd28',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'cheerful',
-  ipa: '/ˈtʃɪrfəl/',
-  meaning: 'vui vẻ, phấn khởi',
-  sentence: 'She always has a cheerful smile.',
-  translation: 'Cô ấy luôn có nụ cười tươi tắn.'
+  "id": "office_28",
+  "deck": "office",
+  "pos": "n",
+  "word": "clipboard",
+  "ipa": "/ˈklɪpbɔːrd/",
+  "meaning": "bảng kẹp tài liệu",
+  "sentence": "The inspector carried a clipboard and pen.",
+  "translation": "Thanh tra viên mang theo bảng kẹp tài liệu và bút."
 }, {
-  id: 'd29',
-  deck: 'daily',
-  pos: 'v',
-  word: 'choose',
-  ipa: '/tʃuːz/',
-  meaning: 'lựa chọn',
-  sentence: 'Choose the best answer from the list.',
-  translation: 'Chọn đáp án đúng nhất từ danh sách.'
+  "id": "office_29",
+  "deck": "office",
+  "pos": "n",
+  "word": "stamp",
+  "ipa": "/stæmp/",
+  "meaning": "con dấu, tem",
+  "sentence": "Put the company stamp on the document.",
+  "translation": "Đóng dấu công ty lên tài liệu."
 }, {
-  id: 'd30',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'comfortable',
-  ipa: '/ˈkʌmftərbəl/',
-  meaning: 'thoải mái',
-  sentence: 'This chair is very comfortable.',
-  translation: 'Chiếc ghế này rất thoải mái.'
-}, {
-  id: 'd31',
-  deck: 'daily',
-  pos: 'v',
-  word: 'compare',
-  ipa: '/kəmˈper/',
-  meaning: 'so sánh',
-  sentence: 'Compare the prices before buying.',
-  translation: 'Hãy so sánh giá trước khi mua.'
-}, {
-  id: 'd32',
-  deck: 'daily',
-  pos: 'v',
-  word: 'complain',
-  ipa: '/kəmˈpleɪn/',
-  meaning: 'phàn nàn',
-  sentence: 'Customers rarely complain about our service.',
-  translation: 'Khách hàng hiếm khi phàn nàn về dịch vụ của chúng tôi.'
-}, {
-  id: 'd33',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'confident',
-  ipa: '/ˈkɑːnfɪdənt/',
-  meaning: 'tự tin',
-  sentence: 'Feel confident when you speak English.',
-  translation: 'Hãy tự tin khi nói tiếng Anh.'
-}, {
-  id: 'd34',
-  deck: 'daily',
-  pos: 'v',
-  word: 'confirm',
-  ipa: '/kənˈfɜːrm/',
-  meaning: 'xác nhận',
-  sentence: 'Please confirm your email address.',
-  translation: 'Vui lòng xác nhận địa chỉ email của bạn.'
-}, {
-  id: 'd35',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'confused',
-  ipa: '/kənˈfjuːzd/',
-  meaning: 'bối rối, nhầm lẫn',
-  sentence: 'I was confused by the directions.',
-  translation: 'Tôi đã bị rối bởi chỉ dẫn đường.'
-}, {
-  id: 'd36',
-  deck: 'daily',
-  pos: 'v',
-  word: 'connect',
-  ipa: '/kəˈnekt/',
-  meaning: 'kết nối',
-  sentence: 'Click here to connect to the Wi-Fi.',
-  translation: 'Bấm vào đây để kết nối Wi-Fi.'
-}, {
-  id: 'd37',
-  deck: 'daily',
-  pos: 'v',
-  word: 'consider',
-  ipa: '/kənˈsɪdər/',
-  meaning: 'cân nhắc, xem xét',
-  sentence: 'We will consider your suggestion.',
-  translation: 'Chúng tôi sẽ cân nhắc đề xuất của bạn.'
-}, {
-  id: 'd38',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'convenient',
-  ipa: '/kənˈviːniənt/',
-  meaning: 'tiện lợi, thuận tiện',
-  sentence: 'Online learning is very convenient.',
-  translation: 'Học trực tuyến rất tiện lợi.'
-}, {
-  id: 'd39',
-  deck: 'daily',
-  pos: 'n',
-  word: 'courage',
-  ipa: '/ˈkɜːrɪdʒ/',
-  meaning: 'lòng can đảm',
-  sentence: 'It takes courage to start over.',
-  translation: 'Cần lòng can đảm để bắt đầu lại.'
-}, {
-  id: 'd40',
-  deck: 'daily',
-  pos: 'adj',
-  word: 'curious',
-  ipa: '/ˈkjʊriəs/',
-  meaning: 'tò mò, ham học hỏi',
-  sentence: 'Children are naturally curious about everything.',
-  translation: 'Trẻ em vốn tò mò về mọi thứ.'
+  "id": "office_30",
+  "deck": "office",
+  "pos": "n",
+  "word": "scissors",
+  "ipa": "/ˈsɪzərz/",
+  "meaning": "cái kéo",
+  "sentence": "Do you have a pair of scissors in your drawer?",
+  "translation": "Bạn có cây kéo nào trong ngăn kéo không?"
 },
-// 3. Công sở & Kinh doanh (40 từ)
+// Lịch họp & sắp xếp (30 từ)
 {
-  id: 'w1',
-  deck: 'work',
-  pos: 'v',
-  word: 'accomplish',
-  ipa: '/əˈkɑːmplɪʃ/',
-  meaning: 'hoàn thành xuất sắc',
-  sentence: 'We accomplished the project on time.',
-  translation: 'Chúng tôi đã hoàn thành dự án đúng hạn.'
+  "id": "schedule_1",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "postpone",
+  "ipa": "/poʊstˈpoʊn/",
+  "meaning": "hoãn lại",
+  "sentence": "We had to postpone the meeting until Friday.",
+  "translation": "Chúng tôi phải hoãn cuộc họp đến thứ Sáu."
 }, {
-  id: 'w2',
-  deck: 'work',
-  pos: 'n',
-  word: 'agenda',
-  ipa: '/əˈdʒendə/',
-  meaning: 'chương trình nghị sự',
-  sentence: 'What is the first item on the agenda?',
-  translation: 'Mục đầu tiên trong chương trình họp là gì?'
+  "id": "schedule_2",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "reschedule",
+  "ipa": "/ˌriːˈskedʒuːl/",
+  "meaning": "dời lịch, xếp lại lịch",
+  "sentence": "Can we reschedule our call for tomorrow morning?",
+  "translation": "Chúng ta có thể dời lịch cuộc gọi sang sáng mai không?"
 }, {
-  id: 'w3',
-  deck: 'work',
-  pos: 'n',
-  word: 'agreement',
-  ipa: '/əˈɡriːmənt/',
-  meaning: 'thỏa thuận, hợp đồng',
-  sentence: 'Both sides signed the agreement.',
-  translation: 'Hai bên đã ký thỏa thuận.'
+  "id": "schedule_3",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "agenda",
+  "ipa": "/əˈdʒendə/",
+  "meaning": "chương trình nghị sự",
+  "sentence": "Please review the meeting agenda beforehand.",
+  "translation": "Vui lòng xem trước chương trình nghị sự cuộc họp."
 }, {
-  id: 'w4',
-  deck: 'work',
-  pos: 'v',
-  word: 'announce',
-  ipa: '/əˈnaʊns/',
-  meaning: 'thông báo',
-  sentence: 'The company will announce the results tomorrow.',
-  translation: 'Công ty sẽ thông báo kết quả vào ngày mai.'
+  "id": "schedule_4",
+  "deck": "schedule",
+  "pos": "phr",
+  "word": "confirm attendance",
+  "ipa": "/kənˈfɜːrm əˈtendəns/",
+  "meaning": "xác nhận tham dự",
+  "sentence": "Please confirm attendance by Wednesday afternoon.",
+  "translation": "Vui lòng xác nhận tham dự trước chiều thứ Tư."
 }, {
-  id: 'w5',
-  deck: 'work',
-  pos: 'adj',
-  word: 'annual',
-  ipa: '/ˈænjuəl/',
-  meaning: 'hằng năm',
-  sentence: 'Our annual meeting takes place in December.',
-  translation: 'Cuộc họp thường niên diễn ra vào tháng 12.'
+  "id": "schedule_5",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "appointment",
+  "ipa": "/əˈpɔɪntmənt/",
+  "meaning": "cuộc hẹn",
+  "sentence": "I have a 10 AM appointment with the client.",
+  "translation": "Tôi có cuộc hẹn lúc 10 giờ sáng với khách hàng."
 }, {
-  id: 'w6',
-  deck: 'work',
-  pos: 'n',
-  word: 'applicant',
-  ipa: '/ˈæplɪkənt/',
-  meaning: 'ứng viên',
-  sentence: 'Each applicant must submit a resume.',
-  translation: 'Mỗi ứng viên phải nộp hồ sơ xin việc.'
+  "id": "schedule_6",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "schedule",
+  "ipa": "/ˈskedʒuːl/",
+  "meaning": "lịch trình, thời khóa biểu",
+  "sentence": "Everything is running ahead of schedule.",
+  "translation": "Mọi thứ đang diễn ra sớm hơn lịch trình."
 }, {
-  id: 'w7',
-  deck: 'work',
-  pos: 'v',
-  word: 'appoint',
-  ipa: '/əˈpɔɪnt/',
-  meaning: 'bổ nhiệm, chỉ định',
-  sentence: 'They appointed a new team leader.',
-  translation: 'Họ đã bổ nhiệm một trưởng nhóm mới.'
+  "id": "schedule_7",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "calendar",
+  "ipa": "/ˈkælɪndər/",
+  "meaning": "lịch",
+  "sentence": "Mark the conference date on your calendar.",
+  "translation": "Đánh dấu ngày hội nghị trên lịch của bạn."
 }, {
-  id: 'w8',
-  deck: 'work',
-  pos: 'v',
-  word: 'approve',
-  ipa: '/əˈpruːv/',
-  meaning: 'phê duyệt, tán thành',
-  sentence: 'The manager approved my leave request.',
-  translation: 'Quản lý đã phê duyệt đơn xin nghỉ của tôi.'
+  "id": "schedule_8",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "deadline",
+  "ipa": "/ˈdedlaɪn/",
+  "meaning": "hạn chót",
+  "sentence": "We must meet the project deadline this week.",
+  "translation": "Chúng ta phải kịp hạn chót dự án tuần này."
 }, {
-  id: 'w9',
-  deck: 'work',
-  pos: 'v',
-  word: 'assign',
-  ipa: '/əˈsaɪn/',
-  meaning: 'phân công, giao việc',
-  sentence: 'She will assign tasks to each member.',
-  translation: 'Cô ấy sẽ phân công nhiệm vụ cho từng thành viên.'
+  "id": "schedule_9",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "arrange",
+  "ipa": "/əˈreɪndʒ/",
+  "meaning": "sắp xếp, thu xếp",
+  "sentence": "She arranged a luncheon for the guests.",
+  "translation": "Cô ấy đã sắp xếp một bữa trưa cho khách."
 }, {
-  id: 'w10',
-  deck: 'work',
-  pos: 'v',
-  word: 'attend',
-  ipa: '/əˈtend/',
-  meaning: 'tham dự',
-  sentence: 'All staff must attend the workshop.',
-  translation: 'Toàn bộ nhân viên phải tham dự hội thảo.'
+  "id": "schedule_10",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "cancel",
+  "ipa": "/ˈkænsəl/",
+  "meaning": "hủy bỏ",
+  "sentence": "The director canceled his afternoon flight.",
+  "translation": "Giám đốc đã hủy chuyến bay buổi chiều."
 }, {
-  id: 'w11',
-  deck: 'work',
-  pos: 'adj',
-  word: 'available',
-  ipa: '/əˈveɪləbəl/',
-  meaning: 'có sẵn, rảnh',
-  sentence: 'Are you available for a call at 2 PM?',
-  translation: 'Bạn có rảnh để gọi điện lúc 2 giờ chiều không?'
+  "id": "schedule_11",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "attend",
+  "ipa": "/əˈtend/",
+  "meaning": "tham dự",
+  "sentence": "All department heads will attend the briefing.",
+  "translation": "Tất cả trưởng phòng sẽ tham dự buổi họp ngắn."
 }, {
-  id: 'w12',
-  deck: 'work',
-  pos: 'n',
-  word: 'budget',
-  ipa: '/ˈbʌdʒɪt/',
-  meaning: 'ngân sách',
-  sentence: 'We need to stay within the budget.',
-  translation: 'Chúng ta cần chi tiêu trong phạm vi ngân sách.'
+  "id": "schedule_12",
+  "deck": "schedule",
+  "pos": "adj",
+  "word": "available",
+  "ipa": "/əˈveɪləbəl/",
+  "meaning": "rảnh, có mặt",
+  "sentence": "Are you available for a quick chat at 4 PM?",
+  "translation": "Bạn có rảnh để trao đổi nhanh lúc 4 giờ chiều không?"
 }, {
-  id: 'w13',
-  deck: 'work',
-  pos: 'n',
-  word: 'candidate',
-  ipa: '/ˈkændɪdət/',
-  meaning: 'ứng cử viên',
-  sentence: 'She is the strongest candidate for the role.',
-  translation: 'Cô ấy là ứng viên sáng giá nhất cho vị trí này.'
+  "id": "schedule_13",
+  "deck": "schedule",
+  "pos": "adj",
+  "word": "tentative",
+  "ipa": "/ˈtentətɪv/",
+  "meaning": "dự kiến, tạm thời",
+  "sentence": "We set a tentative date for the product launch.",
+  "translation": "Chúng tôi đã đặt ngày dự kiến cho buổi ra mắt."
 }, {
-  id: 'w14',
-  deck: 'work',
-  pos: 'n',
-  word: 'client',
-  ipa: '/ˈklaɪənt/',
-  meaning: 'khách hàng',
-  sentence: 'We are meeting a major client today.',
-  translation: 'Hôm nay chúng tôi gặp một khách hàng lớn.'
+  "id": "schedule_14",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "itinerary",
+  "ipa": "/aɪˈtɪnəreri/",
+  "meaning": "lịch trình chi tiết",
+  "sentence": "Send the final itinerary to every speaker.",
+  "translation": "Gửi lịch trình chi tiết cuối cùng cho từng diễn giả."
 }, {
-  id: 'w15',
-  deck: 'work',
-  pos: 'v',
-  word: 'collaborate',
-  ipa: '/kəˈlæbəreɪt/',
-  meaning: 'hợp tác, cộng tác',
-  sentence: 'Two departments collaborate on this campaign.',
-  translation: 'Hai phòng ban hợp tác trong chiến dịch này.'
+  "id": "schedule_15",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "reminder",
+  "ipa": "/rɪˈmaɪndər/",
+  "meaning": "lời nhắc nhở",
+  "sentence": "The app sends a reminder 15 minutes early.",
+  "translation": "Ứng dụng gửi lời nhắc sớm 15 phút."
 }, {
-  id: 'w16',
-  deck: 'work',
-  pos: 'n',
-  word: 'colleague',
-  ipa: '/ˈkɑːliːɡ/',
-  meaning: 'đồng nghiệp',
-  sentence: 'My colleagues are very supportive.',
-  translation: 'Đồng nghiệp của tôi rất nhiệt tình hỗ trợ.'
+  "id": "schedule_16",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "slot",
+  "ipa": "/slɑːt/",
+  "meaning": "khung giờ",
+  "sentence": "There is an open time slot at 2:30 PM.",
+  "translation": "Có một khung giờ trống lúc 2 giờ 30 chiều."
 }, {
-  id: 'w17',
-  deck: 'work',
-  pos: 'v',
-  word: 'commit',
-  ipa: '/kəˈmɪt/',
-  meaning: 'cam kết',
-  sentence: 'We commit to delivering high quality.',
-  translation: 'Chúng tôi cam kết mang lại chất lượng cao.'
+  "id": "schedule_17",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "conflict",
+  "ipa": "/ˈkɑːnflɪkt/",
+  "meaning": "sự trùng lịch, xung đột",
+  "sentence": "I have a scheduling conflict on Thursday.",
+  "translation": "Tôi bị trùng lịch vào thứ Năm."
 }, {
-  id: 'w18',
-  deck: 'work',
-  pos: 'v',
-  word: 'compete',
-  ipa: '/kəmˈpiːt/',
-  meaning: 'cạnh tranh',
-  sentence: 'Local brands compete with global firms.',
-  translation: 'Các thương hiệu nội địa cạnh tranh với tập đoàn toàn cầu.'
+  "id": "schedule_18",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "coordinate",
+  "ipa": "/koʊˈɔːrdɪneɪt/",
+  "meaning": "phối hợp, điều phối",
+  "sentence": "Please coordinate with the IT team on setup.",
+  "translation": "Vui lòng phối hợp với đội IT để lắp đặt."
 }, {
-  id: 'w19',
-  deck: 'work',
-  pos: 'v',
-  word: 'complete',
-  ipa: '/kəmˈpliːt/',
-  meaning: 'hoàn thành',
-  sentence: 'Please complete the form before Friday.',
-  translation: 'Vui lòng hoàn thành biểu mẫu trước thứ Sáu.'
+  "id": "schedule_19",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "finalize",
+  "ipa": "/ˈfaɪnəlaɪz/",
+  "meaning": "chốt lại, hoàn tất",
+  "sentence": "Let us finalize the guest list today.",
+  "translation": "Hãy chốt danh sách khách mời trong hôm nay."
 }, {
-  id: 'w20',
-  deck: 'work',
-  pos: 'n',
-  word: 'contract',
-  ipa: '/ˈkɑːntrækt/',
-  meaning: 'hợp đồng',
-  sentence: 'Read the contract carefully before signing.',
-  translation: 'Đọc kỹ hợp đồng trước khi ký.'
+  "id": "schedule_20",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "prioritize",
+  "ipa": "/praɪˈɔːrətaɪz/",
+  "meaning": "ưu tiên",
+  "sentence": "Always prioritize urgent client requests.",
+  "translation": "Luôn ưu tiên các yêu cầu khẩn cấp của khách hàng."
 }, {
-  id: 'w21',
-  deck: 'work',
-  pos: 'v',
-  word: 'cooperate',
-  ipa: '/koʊˈɑːpəreɪt/',
-  meaning: 'hợp tác',
-  sentence: 'Thank you for cooperating with our team.',
-  translation: 'Cảm ơn bạn đã hợp tác với đội ngũ của chúng tôi.'
+  "id": "schedule_21",
+  "deck": "schedule",
+  "pos": "adj",
+  "word": "punctual",
+  "ipa": "/ˈpʌŋktʃuəl/",
+  "meaning": "đúng giờ",
+  "sentence": "Being punctual shows respect for others.",
+  "translation": "Đúng giờ thể hiện sự tôn trọng người khác."
 }, {
-  id: 'w22',
-  deck: 'work',
-  pos: 'n',
-  word: 'deadline',
-  ipa: '/ˈdedlaɪn/',
-  meaning: 'hạn chót',
-  sentence: 'The deadline for this report is Monday.',
-  translation: 'Hạn chót cho báo cáo này là thứ Hai.'
+  "id": "schedule_22",
+  "deck": "schedule",
+  "pos": "adv",
+  "word": "promptly",
+  "ipa": "/ˈprɑːmptli/",
+  "meaning": "ngay lập tức, đúng giờ",
+  "sentence": "The seminar will begin promptly at 9 AM.",
+  "translation": "Hội thảo sẽ bắt đầu đúng 9 giờ sáng."
 }, {
-  id: 'w23',
-  deck: 'work',
-  pos: 'v',
-  word: 'deliver',
-  ipa: '/dɪˈlɪvər/',
-  meaning: 'giao hàng, truyền tải',
-  sentence: 'We deliver orders within 24 hours.',
-  translation: 'Chúng tôi giao đơn hàng trong vòng 24 giờ.'
+  "id": "schedule_23",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "extension",
+  "ipa": "/ɪkˈstenʃən/",
+  "meaning": "sự gia hạn",
+  "sentence": "We requested a two-day extension on the report.",
+  "translation": "Chúng tôi đã xin gia hạn hai ngày cho báo cáo."
 }, {
-  id: 'w24',
-  deck: 'work',
-  pos: 'n',
-  word: 'department',
-  ipa: '/dɪˈpɑːrtmənt/',
-  meaning: 'phòng ban, bộ phận',
-  sentence: 'She works in the marketing department.',
-  translation: 'Cô ấy làm việc ở phòng tiếp thị.'
+  "id": "schedule_24",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "duration",
+  "ipa": "/duˈreɪʃən/",
+  "meaning": "khoảng thời gian, thời lượng",
+  "sentence": "The duration of the training is three hours.",
+  "translation": "Thời lượng buổi đào tạo là ba tiếng."
 }, {
-  id: 'w25',
-  deck: 'work',
-  pos: 'v',
-  word: 'develop',
-  ipa: '/dɪˈveləp/',
-  meaning: 'phát triển',
-  sentence: 'We aim to develop new software tools.',
-  translation: 'Chúng tôi hướng tới phát triển công cụ phần mềm mới.'
+  "id": "schedule_25",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "allocate",
+  "ipa": "/ˈæləkeɪt/",
+  "meaning": "phân bổ",
+  "sentence": "Allocate twenty minutes for Q&A at the end.",
+  "translation": "Phân bổ 20 phút cho phần hỏi đáp ở cuối."
 }, {
-  id: 'w26',
-  deck: 'work',
-  pos: 'v',
-  word: 'discuss',
-  ipa: '/dɪˈskʌs/',
-  meaning: 'thảo luận',
-  sentence: 'Let us discuss the plan at noon.',
-  translation: 'Hãy cùng thảo luận kế hoạch vào buổi trưa.'
+  "id": "schedule_26",
+  "deck": "schedule",
+  "pos": "adj",
+  "word": "consecutive",
+  "ipa": "/kənˈsekjətɪv/",
+  "meaning": "liên tiếp",
+  "sentence": "We had three consecutive meetings this morning.",
+  "translation": "Sáng nay chúng tôi có ba cuộc họp liên tiếp."
 }, {
-  id: 'w27',
-  deck: 'work',
-  pos: 'adj',
-  word: 'efficient',
-  ipa: '/ɪˈfɪʃənt/',
-  meaning: 'hiệu quả, năng suất',
-  sentence: 'This is a much more efficient workflow.',
-  translation: 'Đây là quy trình làm việc hiệu quả hơn nhiều.'
+  "id": "schedule_27",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "venue",
+  "ipa": "/ˈvenjuː/",
+  "meaning": "địa điểm tổ chức",
+  "sentence": "The hotel confirmed the venue for our seminar.",
+  "translation": "Khách sạn đã xác nhận địa điểm cho hội thảo."
 }, {
-  id: 'w28',
-  deck: 'work',
-  pos: 'v',
-  word: 'employ',
-  ipa: '/ɪmˈplɔɪ/',
-  meaning: 'tuyển dụng, thuê',
-  sentence: 'The factory employs over 200 workers.',
-  translation: 'Nhà máy tuyển dụng hơn 200 công nhân.'
+  "id": "schedule_28",
+  "deck": "schedule",
+  "pos": "n",
+  "word": "participant",
+  "ipa": "/pɑːrˈtɪsɪpənt/",
+  "meaning": "người tham gia",
+  "sentence": "Every participant received a name badge.",
+  "translation": "Mỗi người tham gia đều nhận được thẻ tên."
 }, {
-  id: 'w29',
-  deck: 'work',
-  pos: 'v',
-  word: 'encourage',
-  ipa: '/ɪnˈkɜːrɪdʒ/',
-  meaning: 'khuyến khích, động viên',
-  sentence: 'Good leaders encourage creative thinking.',
-  translation: 'Lãnh đạo giỏi khuyến khích tư duy sáng tạo.'
+  "id": "schedule_29",
+  "deck": "schedule",
+  "pos": "v",
+  "word": "adjourn",
+  "ipa": "/əˈdʒɜːrn/",
+  "meaning": "tạm nghỉ, bế mạc",
+  "sentence": "The chairperson adjourned the meeting at noon.",
+  "translation": "Chủ tọa đã bế mạc cuộc họp vào buổi trưa."
 }, {
-  id: 'w30',
-  deck: 'work',
-  pos: 'v',
-  word: 'estimate',
-  ipa: '/ˈestɪmeɪt/',
-  meaning: 'ước tính',
-  sentence: 'Can you estimate the total cost?',
-  translation: 'Bạn có thể ước tính tổng chi phí không?'
-}, {
-  id: 'w31',
-  deck: 'work',
-  pos: 'v',
-  word: 'evaluate',
-  ipa: '/ɪˈvæljueɪt/',
-  meaning: 'đánh giá',
-  sentence: 'Managers evaluate performance twice a year.',
-  translation: 'Quản lý đánh giá hiệu suất hai lần mỗi năm.'
-}, {
-  id: 'w32',
-  deck: 'work',
-  pos: 'v',
-  word: 'expand',
-  ipa: '/ɪkˈspænd/',
-  meaning: 'mở rộng',
-  sentence: 'They plan to expand into new markets.',
-  translation: 'Họ dự định mở rộng sang các thị trường mới.'
-}, {
-  id: 'w33',
-  deck: 'work',
-  pos: 'n',
-  word: 'experience',
-  ipa: '/ɪkˈspɪriəns/',
-  meaning: 'kinh nghiệm, trải nghiệm',
-  sentence: 'He has five years of sales experience.',
-  translation: 'Anh ấy có 5 năm kinh nghiệm bán hàng.'
-}, {
-  id: 'w34',
-  deck: 'work',
-  pos: 'n',
-  word: 'feedback',
-  ipa: '/ˈfiːdbæk/',
-  meaning: 'phản hồi, góp ý',
-  sentence: 'We welcome your honest feedback.',
-  translation: 'Chúng tôi hoan nghênh góp ý chân thành của bạn.'
-}, {
-  id: 'w35',
-  deck: 'work',
-  pos: 'n',
-  word: 'finance',
-  ipa: '/ˈfaɪnæns/',
-  meaning: 'tài chính',
-  sentence: 'She studied finance at university.',
-  translation: 'Cô ấy học ngành tài chính ở đại học.'
-}, {
-  id: 'w36',
-  deck: 'work',
-  pos: 'n',
-  word: 'goal',
-  ipa: '/ɡoʊl/',
-  meaning: 'mục tiêu',
-  sentence: 'Set a clear goal for this quarter.',
-  translation: 'Hãy đặt mục tiêu rõ ràng cho quý này.'
-}, {
-  id: 'w37',
-  deck: 'work',
-  pos: 'v',
-  word: 'handle',
-  ipa: '/ˈhændəl/',
-  meaning: 'xử lý, đảm nhận',
-  sentence: 'She knows how to handle tough clients.',
-  translation: 'Cô ấy biết cách xử lý những khách hàng khó tính.'
-}, {
-  id: 'w38',
-  deck: 'work',
-  pos: 'v',
-  word: 'improve',
-  ipa: '/ɪmˈpruːv/',
-  meaning: 'cải thiện',
-  sentence: 'Daily reading will improve your vocabulary.',
-  translation: 'Đọc hằng ngày sẽ cải thiện vốn từ vựng của bạn.'
-}, {
-  id: 'w39',
-  deck: 'work',
-  pos: 'n',
-  word: 'opportunity',
-  ipa: '/ˌɑːpərˈtuːnəti/',
-  meaning: 'cơ hội',
-  sentence: 'This internship is a great opportunity.',
-  translation: 'Kỳ thực tập này là một cơ hội tuyệt vời.'
-}, {
-  id: 'w40',
-  deck: 'work',
-  pos: 'n',
-  word: 'strategy',
-  ipa: '/ˈstrætədʒi/',
-  meaning: 'chiến lược',
-  sentence: 'We need a new marketing strategy.',
-  translation: 'Chúng ta cần một chiến lược tiếp thị mới.'
+  "id": "schedule_30",
+  "deck": "schedule",
+  "pos": "phr",
+  "word": "ahead of time",
+  "ipa": "/əˈhed əv taɪm/",
+  "meaning": "trước thời hạn",
+  "sentence": "Submit your slides ahead of time.",
+  "translation": "Nộp slide thuyết trình trước thời hạn."
 },
-// 4. Du lịch & Đời sống (40 từ)
+// Tuyển dụng & nhân sự (30 từ)
 {
-  id: 't1',
-  deck: 'travel',
-  pos: 'n',
-  word: 'accommodation',
-  ipa: '/əˌkɑːməˈdeɪʃən/',
-  meaning: 'chỗ ở, nơi lưu trú',
-  sentence: 'The tour price includes hotel accommodation.',
-  translation: 'Giá tour đã bao gồm chỗ ở khách sạn.'
+  "id": "hr_1",
+  "deck": "hr",
+  "pos": "n",
+  "word": "applicant",
+  "ipa": "/ˈæplɪkənt/",
+  "meaning": "ứng viên",
+  "sentence": "Over fifty applicants applied for the position.",
+  "translation": "Hơn 50 ứng viên đã nộp đơn cho vị trí này."
 }, {
-  id: 't2',
-  deck: 'travel',
-  pos: 'n',
-  word: 'adventure',
-  ipa: '/ədˈventʃər/',
-  meaning: 'cuộc phiêu lưu',
-  sentence: 'Hiking in the mountains was a great adventure.',
-  translation: 'Đi bộ leo núi là một chuyến phiêu lưu tuyệt vời.'
+  "id": "hr_2",
+  "deck": "hr",
+  "pos": "n",
+  "word": "interview",
+  "ipa": "/ˈɪntərvjuː/",
+  "meaning": "cuộc phỏng vấn",
+  "sentence": "Her job interview went extremely well.",
+  "translation": "Cuộc phỏng vấn xin việc của cô ấy diễn ra rất tốt."
 }, {
-  id: 't3',
-  deck: 'travel',
-  pos: 'n',
-  word: 'airport',
-  ipa: '/ˈerpɔːrt/',
-  meaning: 'sân bay',
-  sentence: 'Arrive at the airport two hours early.',
-  translation: 'Hãy đến sân bay sớm hai tiếng.'
+  "id": "hr_3",
+  "deck": "hr",
+  "pos": "n",
+  "word": "probation",
+  "ipa": "/proʊˈbeɪʃən/",
+  "meaning": "thời gian thử việc",
+  "sentence": "New hires complete a two-month probation.",
+  "translation": "Nhân viên mới trải qua 2 tháng thử việc."
 }, {
-  id: 't4',
-  deck: 'travel',
-  pos: 'n',
-  word: 'luggage',
-  ipa: '/ˈlʌɡɪdʒ/',
-  meaning: 'hành lý',
-  sentence: 'Please do not leave your luggage unattended.',
-  translation: 'Vui lòng không để hành lý không có người trông coi.'
+  "id": "hr_4",
+  "deck": "hr",
+  "pos": "v",
+  "word": "resign",
+  "ipa": "/rɪˈzaɪn/",
+  "meaning": "từ chức, nghỉ việc",
+  "sentence": "He decided to resign to pursue higher study.",
+  "translation": "Anh ấy quyết định nghỉ việc để học lên cao."
 }, {
-  id: 't5',
-  deck: 'travel',
-  pos: 'n',
-  word: 'boarding',
-  ipa: '/ˈbɔːrdɪŋ/',
-  meaning: 'việc lên tàu/máy bay',
-  sentence: 'Show your boarding pass at gate 5.',
-  translation: 'Xuất trình thẻ lên máy bay tại cổng số 5.'
+  "id": "hr_5",
+  "deck": "hr",
+  "pos": "n",
+  "word": "vacancy",
+  "ipa": "/ˈveɪkənsi/",
+  "meaning": "vị trí còn trống",
+  "sentence": "There is a vacancy in the accounting team.",
+  "translation": "Có một vị trí trống trong đội kế toán."
 }, {
-  id: 't6',
-  deck: 'travel',
-  pos: 'v',
-  word: 'book',
-  ipa: '/bʊk/',
-  meaning: 'đặt trước (vé, phòng)',
-  sentence: 'We should book our flight tickets early.',
-  translation: 'Chúng ta nên đặt vé máy bay sớm.'
+  "id": "hr_6",
+  "deck": "hr",
+  "pos": "v",
+  "word": "recruit",
+  "ipa": "/rɪˈkruːt/",
+  "meaning": "tuyển dụng",
+  "sentence": "We are recruiting experienced software engineers.",
+  "translation": "Chúng tôi đang tuyển kỹ sư phần mềm có kinh nghiệm."
 }, {
-  id: 't7',
-  deck: 'travel',
-  pos: 'n',
-  word: 'brochure',
-  ipa: '/broʊˈʃʊr/',
-  meaning: 'tập sách quảng cáo/du lịch',
-  sentence: 'Pick up a travel brochure at the desk.',
-  translation: 'Lấy tờ rơi du lịch tại quầy nhé.'
+  "id": "hr_7",
+  "deck": "hr",
+  "pos": "n",
+  "word": "candidate",
+  "ipa": "/ˈkændɪdət/",
+  "meaning": "ứng cử viên",
+  "sentence": "Shortlist the top three candidates today.",
+  "translation": "Lọc ra ba ứng cử viên hàng đầu trong hôm nay."
 }, {
-  id: 't8',
-  deck: 'travel',
-  pos: 'v',
-  word: 'cancel',
-  ipa: '/ˈkænsəl/',
-  meaning: 'hủy bỏ',
-  sentence: 'The flight was canceled due to heavy fog.',
-  translation: 'Chuyến bay bị hủy do sương mù dày đặc.'
+  "id": "hr_8",
+  "deck": "hr",
+  "pos": "n",
+  "word": "resume",
+  "ipa": "/ˈrezəmeɪ/",
+  "meaning": "sơ yếu lý lịch (CV)",
+  "sentence": "Update your resume before sending it out.",
+  "translation": "Cập nhật sơ yếu lý lịch trước khi gửi đi."
 }, {
-  id: 't9',
-  deck: 'travel',
-  pos: 'n',
-  word: 'currency',
-  ipa: '/ˈkɜːrənsi/',
-  meaning: 'tiền tệ',
-  sentence: 'You can exchange currency at the counter.',
-  translation: 'Bạn có thể đổi tiền tệ tại quầy.'
+  "id": "hr_9",
+  "deck": "hr",
+  "pos": "n",
+  "word": "qualification",
+  "ipa": "/ˌkwɑːlɪfɪˈkeɪʃən/",
+  "meaning": "bằng cấp, năng lực",
+  "sentence": "Check if the candidate meets all qualifications.",
+  "translation": "Kiểm tra xem ứng viên có đủ bằng cấp yêu cầu không."
 }, {
-  id: 't10',
-  deck: 'travel',
-  pos: 'n',
-  word: 'customs',
-  ipa: '/ˈkʌstəmz/',
-  meaning: 'hải quan',
-  sentence: 'Passengers must pass through customs.',
-  translation: 'Hành khách phải đi qua khu vực hải quan.'
+  "id": "hr_10",
+  "deck": "hr",
+  "pos": "v",
+  "word": "hire",
+  "ipa": "/ˈhaɪər/",
+  "meaning": "thuê, tuyển",
+  "sentence": "The firm plans to hire ten interns this summer.",
+  "translation": "Công ty dự định tuyển 10 thực tập sinh hè này."
 }, {
-  id: 't11',
-  deck: 'travel',
-  pos: 'n/v',
-  word: 'delay',
-  ipa: '/dɪˈleɪ/',
-  meaning: 'sự trì hoãn, trễ',
-  sentence: 'There is a 30-minute delay on flight 102.',
-  translation: 'Chuyến bay 102 bị trễ 30 phút.'
+  "id": "hr_11",
+  "deck": "hr",
+  "pos": "v",
+  "word": "promote",
+  "ipa": "/prəˈmoʊt/",
+  "meaning": "thăng chức",
+  "sentence": "She was promoted to senior manager last month.",
+  "translation": "Cô ấy được thăng chức lên quản lý cấp cao tháng trước."
 }, {
-  id: 't12',
-  deck: 'travel',
-  pos: 'n',
-  word: 'departure',
-  ipa: '/dɪˈpɑːrtʃər/',
-  meaning: 'sự khởi hành',
-  sentence: 'Check the departure screen for updates.',
-  translation: 'Kiểm tra màn hình khởi hành để xem cập nhật.'
+  "id": "hr_12",
+  "deck": "hr",
+  "pos": "v",
+  "word": "transfer",
+  "ipa": "/trænsˈfɜːr/",
+  "meaning": "thuyên chuyển công tác",
+  "sentence": "He asked to transfer to the Da Nang branch.",
+  "translation": "Anh ấy xin chuyển công tác sang chi nhánh Đà Nẵng."
 }, {
-  id: 't13',
-  deck: 'travel',
-  pos: 'n',
-  word: 'destination',
-  ipa: '/ˌdestɪˈneɪʃən/',
-  meaning: 'điểm đến',
-  sentence: 'Da Nang is a popular summer destination.',
-  translation: 'Đà Nẵng là điểm đến mùa hè nổi tiếng.'
+  "id": "hr_13",
+  "deck": "hr",
+  "pos": "v",
+  "word": "retire",
+  "ipa": "/rɪˈtaɪər/",
+  "meaning": "nghỉ hưu",
+  "sentence": "Mr. Tan will retire after thirty years of service.",
+  "translation": "Ông Tân sẽ nghỉ hưu sau 30 năm cống hiến."
 }, {
-  id: 't14',
-  deck: 'travel',
-  pos: 'n',
-  word: 'direction',
-  ipa: '/dəˈrekʃən/',
-  meaning: 'phương hướng, chỉ đường',
-  sentence: 'Ask the officer for directions to the station.',
-  translation: 'Hỏi nhân viên để được chỉ đường tới nhà ga.'
+  "id": "hr_14",
+  "deck": "hr",
+  "pos": "n",
+  "word": "orientation",
+  "ipa": "/ˌɔːriənˈteɪʃən/",
+  "meaning": "buổi định hướng nhân viên mới",
+  "sentence": "Attend orientation at 8:30 AM on Monday.",
+  "translation": "Tham dự buổi định hướng lúc 8:30 sáng thứ Hai."
 }, {
-  id: 't15',
-  deck: 'travel',
-  pos: 'n',
-  word: 'discount',
-  ipa: '/ˈdɪskaʊnt/',
-  meaning: 'giảm giá',
-  sentence: 'Students get a 20% discount on museum tickets.',
-  translation: 'Sinh viên được giảm 20% vé bảo tàng.'
+  "id": "hr_15",
+  "deck": "hr",
+  "pos": "n",
+  "word": "supervisor",
+  "ipa": "/ˈsuːpərvaɪzər/",
+  "meaning": "người giám sát, quản lý trực tiếp",
+  "sentence": "Report any absence to your supervisor.",
+  "translation": "Báo cáo mọi sự vắng mặt cho quản lý trực tiếp."
 }, {
-  id: 't16',
-  deck: 'travel',
-  pos: 'v',
-  word: 'explore',
-  ipa: '/ɪkˈsplɔːr/',
-  meaning: 'khám phá',
-  sentence: 'Let us explore the old quarter on foot.',
-  translation: 'Hãy đi bộ khám phá khu phố cổ nhé.'
+  "id": "hr_16",
+  "deck": "hr",
+  "pos": "n",
+  "word": "colleague",
+  "ipa": "/ˈkɑːliːɡ/",
+  "meaning": "đồng nghiệp",
+  "sentence": "She gets along well with all her colleagues.",
+  "translation": "Cô ấy hòa thuận với tất cả đồng nghiệp."
 }, {
-  id: 't17',
-  deck: 'travel',
-  pos: 'n',
-  word: 'ferry',
-  ipa: '/ˈferi/',
-  meaning: 'phà',
-  sentence: 'We took a ferry across the river.',
-  translation: 'Chúng tôi đi phà qua sông.'
+  "id": "hr_17",
+  "deck": "hr",
+  "pos": "n",
+  "word": "personnel",
+  "ipa": "/ˌpɜːrsəˈnel/",
+  "meaning": "nhân sự, cán bộ",
+  "sentence": "Authorized personnel only beyond this door.",
+  "translation": "Chỉ nhân sự được ủy quyền mới được vào cửa này."
 }, {
-  id: 't18',
-  deck: 'travel',
-  pos: 'n',
-  word: 'flight',
-  ipa: '/flaɪt/',
-  meaning: 'chuyến bay',
-  sentence: 'Have a safe and pleasant flight!',
-  translation: 'Chúc bạn có chuyến bay an toàn và vui vẻ!'
+  "id": "hr_18",
+  "deck": "hr",
+  "pos": "n",
+  "word": "reference",
+  "ipa": "/ˈrefrəns/",
+  "meaning": "người giới thiệu, thư giới thiệu",
+  "sentence": "List two professional references on your form.",
+  "translation": "Liệt kê hai người giới thiệu chuyên môn trên đơn."
 }, {
-  id: 't19',
-  deck: 'travel',
-  pos: 'adj',
-  word: 'foreign',
-  ipa: '/ˈfɔːrən/',
-  meaning: 'nước ngoài',
-  sentence: 'Speaking foreign languages opens many doors.',
-  translation: 'Nói ngoại ngữ mở ra nhiều cánh cửa cơ hội.'
+  "id": "hr_19",
+  "deck": "hr",
+  "pos": "n",
+  "word": "background",
+  "ipa": "/ˈbækɡraʊnd/",
+  "meaning": "lý lịch, nền tảng",
+  "sentence": "The role requires a strong finance background.",
+  "translation": "Vị trí đòi hỏi nền tảng tài chính vững chắc."
 }, {
-  id: 't20',
-  deck: 'travel',
-  pos: 'n',
-  word: 'itinerary',
-  ipa: '/aɪˈtɪnəreri/',
-  meaning: 'lịch trình chuyến đi',
-  sentence: 'Our itinerary includes three cities.',
-  translation: 'Lịch trình của chúng tôi gồm ba thành phố.'
+  "id": "hr_20",
+  "deck": "hr",
+  "pos": "n",
+  "word": "internship",
+  "ipa": "/ˈɪntɜːrnʃɪp/",
+  "meaning": "kỳ thực tập",
+  "sentence": "An internship gives students practical skills.",
+  "translation": "Kỳ thực tập mang lại cho sinh viên kỹ năng thực tế."
 }, {
-  id: 't21',
-  deck: 'travel',
-  pos: 'n',
-  word: 'journey',
-  ipa: '/ˈdʒɜːrni/',
-  meaning: 'hành trình',
-  sentence: 'The train journey took four hours.',
-  translation: 'Hành trình tàu hỏa mất 4 tiếng.'
+  "id": "hr_21",
+  "deck": "hr",
+  "pos": "n",
+  "word": "turnover",
+  "ipa": "/ˈtɜːrnoʊvər/",
+  "meaning": "tỷ lệ nghỉ việc",
+  "sentence": "Good benefits help reduce staff turnover.",
+  "translation": "Phúc lợi tốt giúp giảm tỷ lệ nhân viên nghỉ việc."
 }, {
-  id: 't22',
-  deck: 'travel',
-  pos: 'n',
-  word: 'landmark',
-  ipa: '/ˈlændmɑːrk/',
-  meaning: 'địa danh nổi tiếng',
-  sentence: 'The Eiffel Tower is a famous landmark.',
-  translation: 'Tháp Eiffel là một địa danh nổi tiếng.'
+  "id": "hr_22",
+  "deck": "hr",
+  "pos": "n",
+  "word": "evaluation",
+  "ipa": "/ɪˌvæljuˈeɪʃən/",
+  "meaning": "sự đánh giá",
+  "sentence": "Annual performance evaluations start next week.",
+  "translation": "Đánh giá hiệu suất hằng năm bắt đầu tuần tới."
 }, {
-  id: 't23',
-  deck: 'travel',
-  pos: 'adj',
-  word: 'local',
-  ipa: '/ˈloʊkəl/',
-  meaning: 'địa phương',
-  sentence: 'We love trying local street food.',
-  translation: 'Chúng tôi thích thử đồ ăn đường phố địa phương.'
+  "id": "hr_23",
+  "deck": "hr",
+  "pos": "n",
+  "word": "workload",
+  "ipa": "/ˈwɜːrkloʊd/",
+  "meaning": "khối lượng công việc",
+  "sentence": "We hired an assistant to share the workload.",
+  "translation": "Chúng tôi thuê trợ lý để san sẻ khối lượng công việc."
 }, {
-  id: 't24',
-  deck: 'travel',
-  pos: 'n',
-  word: 'passport',
-  ipa: '/ˈpæspɔːrt/',
-  meaning: 'hộ chiếu',
-  sentence: 'Keep your passport in a safe pocket.',
-  translation: 'Giữ hộ chiếu ở ngăn túi an toàn.'
+  "id": "hr_24",
+  "deck": "hr",
+  "pos": "v",
+  "word": "delegate",
+  "ipa": "/ˈdelɪɡeɪt/",
+  "meaning": "ủy quyền, giao phó",
+  "sentence": "Good managers know how to delegate tasks.",
+  "translation": "Quản lý giỏi biết cách giao phó nhiệm vụ."
 }, {
-  id: 't25',
-  deck: 'travel',
-  pos: 'n',
-  word: 'passenger',
-  ipa: '/ˈpæsɪndʒər/',
-  meaning: 'hành khách',
-  sentence: 'Each passenger may bring one suitcase.',
-  translation: 'Mỗi hành khách được mang theo một vali.'
+  "id": "hr_25",
+  "deck": "hr",
+  "pos": "v",
+  "word": "dismiss",
+  "ipa": "/dɪsˈmɪs/",
+  "meaning": "sa thải, giải tán",
+  "sentence": "The company had to dismiss two employees.",
+  "translation": "Công ty buộc phải sa thải hai nhân viên."
 }, {
-  id: 't26',
-  deck: 'travel',
-  pos: 'n',
-  word: 'receipt',
-  ipa: '/rɪˈsiːt/',
-  meaning: 'hóa đơn, biên lai',
-  sentence: 'Keep the receipt if you need a refund.',
-  translation: 'Giữ lại hóa đơn nếu bạn cần hoàn tiền.'
+  "id": "hr_26",
+  "deck": "hr",
+  "pos": "n",
+  "word": "shortlist",
+  "ipa": "/ˈʃɔːrtlɪst/",
+  "meaning": "danh sách rút gọn",
+  "sentence": "Six applicants made the final shortlist.",
+  "translation": "Sáu ứng viên đã vào danh sách rút gọn cuối cùng."
 }, {
-  id: 't27',
-  deck: 'travel',
-  pos: 'v',
-  word: 'recommend',
-  ipa: '/ˌrekəˈmend/',
-  meaning: 'gợi ý, đề xuất',
-  sentence: 'Can you recommend a good seafood restaurant?',
-  translation: 'Bạn có thể gợi ý một nhà hàng hải sản ngon không?'
+  "id": "hr_27",
+  "deck": "hr",
+  "pos": "n",
+  "word": "cover letter",
+  "ipa": "/ˈkʌvər ˈletər/",
+  "meaning": "thư xin việc",
+  "sentence": "Attach a tailored cover letter with your CV.",
+  "translation": "Đính kèm thư xin việc phù hợp cùng với CV."
 }, {
-  id: 't28',
-  deck: 'travel',
-  pos: 'v',
-  word: 'reserve',
-  ipa: '/rɪˈzɜːrv/',
-  meaning: 'đặt chỗ trước',
-  sentence: 'I would like to reserve a table for two.',
-  translation: 'Tôi muốn đặt một bàn cho hai người.'
+  "id": "hr_28",
+  "deck": "hr",
+  "pos": "adj",
+  "word": "eligible",
+  "ipa": "/ˈelɪdʒəbəl/",
+  "meaning": "đủ điều kiện",
+  "sentence": "Part-time staff are also eligible for training.",
+  "translation": "Nhân viên bán thời gian cũng đủ điều kiện đào tạo."
 }, {
-  id: 't29',
-  deck: 'travel',
-  pos: 'n',
-  word: 'route',
-  ipa: '/ruːt/',
-  meaning: 'tuyến đường',
-  sentence: 'This is the fastest route to the beach.',
-  translation: 'Đây là tuyến đường nhanh nhất ra bãi biển.'
+  "id": "hr_29",
+  "deck": "hr",
+  "pos": "n",
+  "word": "mentor",
+  "ipa": "/ˈmentɔːr/",
+  "meaning": "người hướng dẫn",
+  "sentence": "Every newcomer is paired with a mentor.",
+  "translation": "Mỗi người mới đều được ghép với một người hướng dẫn."
 }, {
-  id: 't30',
-  deck: 'travel',
-  pos: 'n',
-  word: 'scenery',
-  ipa: '/ˈsiːnəri/',
-  meaning: 'phong cảnh',
-  sentence: 'The coastal scenery is breathtaking.',
-  translation: 'Phong cảnh ven biển thật ngoạn mục.'
-}, {
-  id: 't31',
-  deck: 'travel',
-  pos: 'n',
-  word: 'souvenir',
-  ipa: '/ˌsuːvəˈnɪr/',
-  meaning: 'quà lưu niệm',
-  sentence: 'She bought small souvenirs for her family.',
-  translation: 'Cô ấy mua quà lưu niệm nhỏ cho gia đình.'
-}, {
-  id: 't32',
-  deck: 'travel',
-  pos: 'n',
-  word: 'tourist',
-  ipa: '/ˈtʊrɪst/',
-  meaning: 'khách du lịch',
-  sentence: 'Many tourists visit the island in summer.',
-  translation: 'Nhiều du khách đến thăm hòn đảo vào mùa hè.'
-}, {
-  id: 't33',
-  deck: 'travel',
-  pos: 'n',
-  word: 'traffic',
-  ipa: '/ˈtræfɪk/',
-  meaning: 'giao thông',
-  sentence: 'Morning traffic is heavy on Main Street.',
-  translation: 'Giao thông buổi sáng rất đông trên đường Main.'
-}, {
-  id: 't34',
-  deck: 'travel',
-  pos: 'v/n',
-  word: 'transfer',
-  ipa: '/trænsˈfɜːr/',
-  meaning: 'chuyển tuyến, chuyển khoản',
-  sentence: 'You need to transfer at Central Station.',
-  translation: 'Bạn cần chuyển tuyến tại ga Trung Tâm.'
-}, {
-  id: 't35',
-  deck: 'travel',
-  pos: 'n',
-  word: 'vacation',
-  ipa: '/veɪˈkeɪʃən/',
-  meaning: 'kỳ nghỉ',
-  sentence: 'They are planning a summer vacation.',
-  translation: 'Họ đang lên kế hoạch cho kỳ nghỉ hè.'
-}, {
-  id: 't36',
-  deck: 'travel',
-  pos: 'n',
-  word: 'platform',
-  ipa: '/ˈplætfɔːrm/',
-  meaning: 'sân ga',
-  sentence: 'The express train leaves from platform 3.',
-  translation: 'Tàu tốc hành rời bến từ sân ga số 3.'
-}, {
-  id: 't37',
-  deck: 'travel',
-  pos: 'n',
-  word: 'terminal',
-  ipa: '/ˈtɜːrmɪnəl/',
-  meaning: 'nhà ga sân bay',
-  sentence: 'International flights depart from Terminal 2.',
-  translation: 'Các chuyến bay quốc tế khởi hành từ Nhà ga 2.'
-}, {
-  id: 't38',
-  deck: 'travel',
-  pos: 'n',
-  word: 'exhibition',
-  ipa: '/ˌeksɪˈbɪʃən/',
-  meaning: 'triển lãm',
-  sentence: 'We went to an art exhibition downtown.',
-  translation: 'Chúng tôi đã đi xem triển lãm nghệ thuật ở trung tâm.'
-}, {
-  id: 't39',
-  deck: 'travel',
-  pos: 'n',
-  word: 'beverage',
-  ipa: '/ˈbevərɪdʒ/',
-  meaning: 'đồ uống',
-  sentence: 'Complimentary beverages are served on board.',
-  translation: 'Đồ uống miễn phí được phục vụ trên máy bay.'
-}, {
-  id: 't40',
-  deck: 'travel',
-  pos: 'n',
-  word: 'admission',
-  ipa: '/ədˈmɪʃən/',
-  meaning: 'phí vào cửa, sự cho vào',
-  sentence: 'Admission to the park is free on Sundays.',
-  translation: 'Vé vào công viên miễn phí vào Chủ Nhật.'
+  "id": "hr_30",
+  "deck": "hr",
+  "pos": "v",
+  "word": "onboard",
+  "ipa": "/ˈɑːnbɔːrd/",
+  "meaning": "hội nhập nhân viên mới",
+  "sentence": "HR helps onboard new team members smoothly.",
+  "translation": "Phòng nhân sự giúp nhân viên mới hội nhập suôn sẻ."
 },
-// 5. Cụm động từ thông dụng (30 Phrasal Verbs)
+// Lương thưởng & phúc lợi (25 từ)
 {
-  id: 'p1',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'look up',
-  ipa: '/lʊk ʌp/',
-  meaning: 'tra cứu (từ điển, thông tin)',
-  sentence: 'Look up any new words in this app.',
-  translation: 'Hãy tra cứu bất kỳ từ mới nào trong ứng dụng này.'
+  "id": "salary_1",
+  "deck": "salary",
+  "pos": "n",
+  "word": "salary",
+  "ipa": "/ˈsæləri/",
+  "meaning": "tiền lương (theo tháng/năm)",
+  "sentence": "The job offers a competitive monthly salary.",
+  "translation": "Công việc mang lại mức lương tháng cạnh tranh."
 }, {
-  id: 'p2',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'look forward to',
-  ipa: '/lʊk ˈfɔːrwərd tuː/',
-  meaning: 'mong chờ, háo hức',
-  sentence: 'I look forward to hearing from you soon.',
-  translation: 'Tôi rất mong sớm nhận được tin từ bạn.'
+  "id": "salary_2",
+  "deck": "salary",
+  "pos": "n",
+  "word": "bonus",
+  "ipa": "/ˈboʊnəs/",
+  "meaning": "tiền thưởng",
+  "sentence": "All employees received a year-end bonus.",
+  "translation": "Tất cả nhân viên đều nhận được thưởng cuối năm."
 }, {
-  id: 'p3',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'give up',
-  ipa: '/ɡɪv ʌp/',
-  meaning: 'từ bỏ',
-  sentence: 'Never give up on practicing English!',
-  translation: 'Đừng bao giờ từ bỏ việc luyện tiếng Anh!'
+  "id": "salary_3",
+  "deck": "salary",
+  "pos": "n",
+  "word": "allowance",
+  "ipa": "/əˈlaʊəns/",
+  "meaning": "tiền phụ cấp",
+  "sentence": "The package includes a travel allowance.",
+  "translation": "Gói đãi ngộ bao gồm phụ cấp đi lại."
 }, {
-  id: 'p4',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'put off',
-  ipa: '/pʊt ɔːf/',
-  meaning: 'trì hoãn',
-  sentence: 'Do not put off today’s study until tomorrow.',
-  translation: 'Đừng trì hoãn việc học hôm nay sang ngày mai.'
+  "id": "salary_4",
+  "deck": "salary",
+  "pos": "n",
+  "word": "reimbursement",
+  "ipa": "/ˌriːɪmˈbɜːrsmənt/",
+  "meaning": "tiền hoàn trả chi phí",
+  "sentence": "Submit receipts for meal reimbursement.",
+  "translation": "Nộp hóa đơn để được hoàn trả chi phí ăn uống."
 }, {
-  id: 'p5',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'pick up',
-  ipa: '/pɪk ʌp/',
-  meaning: 'nhặt lên, đón ai đó, học lỏm',
-  sentence: 'I will pick you up at the airport.',
-  translation: 'Tôi sẽ đón bạn tại sân bay.'
+  "id": "salary_5",
+  "deck": "salary",
+  "pos": "n",
+  "word": "pension",
+  "ipa": "/ˈpenʃən/",
+  "meaning": "lương hưu",
+  "sentence": "Workers contribute to a company pension plan.",
+  "translation": "Nhân viên đóng góp vào quỹ lương hưu công ty."
 }, {
-  id: 'p6',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'turn on',
-  ipa: '/tɜːrn ɑːn/',
-  meaning: 'bật lên (đèn, máy)',
-  sentence: 'Turn on the light so you can read clearly.',
-  translation: 'Bật đèn lên để bạn đọc cho rõ.'
+  "id": "salary_6",
+  "deck": "salary",
+  "pos": "n",
+  "word": "wage",
+  "ipa": "/weɪdʒ/",
+  "meaning": "tiền công (theo giờ/ngày)",
+  "sentence": "The minimum hourly wage increased this year.",
+  "translation": "Mức lương tối thiểu theo giờ đã tăng năm nay."
 }, {
-  id: 'p7',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'turn off',
-  ipa: '/tɜːrn ɔːf/',
-  meaning: 'tắt đi',
-  sentence: 'Remember to turn off the TV before sleeping.',
-  translation: 'Nhớ tắt TV trước khi ngủ nhé.'
+  "id": "salary_7",
+  "deck": "salary",
+  "pos": "n",
+  "word": "overtime",
+  "ipa": "/ˈoʊvərtaɪm/",
+  "meaning": "làm thêm giờ",
+  "sentence": "Overtime pay is calculated at 150 percent.",
+  "translation": "Tiền làm thêm giờ được tính bằng 150%."
 }, {
-  id: 'p8',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'find out',
-  ipa: '/faɪnd aʊt/',
-  meaning: 'tìm ra, phát hiện ra',
-  sentence: 'Let us find out what caused the issue.',
-  translation: 'Hãy tìm ra nguyên nhân gây ra vấn đề.'
+  "id": "salary_8",
+  "deck": "salary",
+  "pos": "n",
+  "word": "commission",
+  "ipa": "/kəˈmɪʃən/",
+  "meaning": "tiền hoa hồng",
+  "sentence": "Sales staff earn a 5% commission on deals.",
+  "translation": "Nhân viên bán hàng hưởng 5% hoa hồng mỗi đơn."
 }, {
-  id: 'p9',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'figure out',
-  ipa: '/ˈfɪɡjər aʊt/',
-  meaning: 'hiểu ra, giải quyết được',
-  sentence: 'It took me a while to figure out the puzzle.',
-  translation: 'Tôi mất một lúc để giải ra câu đố.'
+  "id": "salary_9",
+  "deck": "salary",
+  "pos": "n",
+  "word": "payroll",
+  "ipa": "/ˈpeɪroʊl/",
+  "meaning": "bảng lương",
+  "sentence": "HR processes the monthly payroll on the 25th.",
+  "translation": "Nhân sự xử lý bảng lương hằng tháng vào ngày 25."
 }, {
-  id: 'p10',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'carry on',
-  ipa: '/ˈkæri ɑːn/',
-  meaning: 'tiếp tục',
-  sentence: 'Carry on with your good work!',
-  translation: 'Hãy tiếp tục phát huy công việc tốt của bạn!'
+  "id": "salary_10",
+  "deck": "salary",
+  "pos": "n",
+  "word": "deduction",
+  "ipa": "/dɪˈdʌkʃən/",
+  "meaning": "khoản khấu trừ",
+  "sentence": "Check your tax deductions on the payslip.",
+  "translation": "Kiểm tra các khoản khấu trừ thuế trên phiếu lương."
 }, {
-  id: 'p11',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'check in',
-  ipa: '/tʃek ɪn/',
-  meaning: 'làm thủ tục nhận phòng/vé',
-  sentence: 'Guests can check in after 2 PM.',
-  translation: 'Khách có thể nhận phòng sau 2 giờ chiều.'
+  "id": "salary_11",
+  "deck": "salary",
+  "pos": "n",
+  "word": "incentive",
+  "ipa": "/ɪnˈsentɪv/",
+  "meaning": "khích lệ, thưởng hiệu suất",
+  "sentence": "Sales incentives motivate the whole team.",
+  "translation": "Thưởng doanh số tạo động lực cho cả đội."
 }, {
-  id: 'p12',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'check out',
-  ipa: '/tʃek aʊt/',
-  meaning: 'trả phòng, xem thử',
-  sentence: 'We have to check out before noon.',
-  translation: 'Chúng tôi phải trả phòng trước trưa.'
+  "id": "salary_12",
+  "deck": "salary",
+  "pos": "n",
+  "word": "compensation",
+  "ipa": "/ˌkɑːmpənˈseɪʃən/",
+  "meaning": "tiền bồi thường, đãi ngộ",
+  "sentence": "They offer fair compensation and benefits.",
+  "translation": "Họ đưa ra mức đãi ngộ và phúc lợi công bằng."
 }, {
-  id: 'p13',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'come across',
-  ipa: '/kʌm əˈkrɔːs/',
-  meaning: 'tình cờ gặp, bắt gặp',
-  sentence: 'I came across an interesting article today.',
-  translation: 'Hôm nay tôi tình cờ đọc được một bài viết hay.'
+  "id": "salary_13",
+  "deck": "salary",
+  "pos": "n",
+  "word": "increment",
+  "ipa": "/ˈɪŋkrəmənt/",
+  "meaning": "mức tăng lương",
+  "sentence": "Staff receive an annual salary increment.",
+  "translation": "Nhân viên được tăng lương định kỳ hằng năm."
 }, {
-  id: 'p14',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'deal with',
-  ipa: '/diːl wɪð/',
-  meaning: 'đối phó, xử lý',
-  sentence: 'She knows how to deal with stress.',
-  translation: 'Cô ấy biết cách đối phó với căng thẳng.'
+  "id": "salary_14",
+  "deck": "salary",
+  "pos": "n",
+  "word": "paid leave",
+  "ipa": "/peɪd liːv/",
+  "meaning": "nghỉ phép có lương",
+  "sentence": "Full-time workers get 12 days of paid leave.",
+  "translation": "Nhân viên toàn thời gian có 12 ngày nghỉ phép hưởng lương."
 }, {
-  id: 'p15',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'depend on',
-  ipa: '/dɪˈpend ɑːn/',
-  meaning: 'phụ thuộc vào',
-  sentence: 'Success depends on consistent effort.',
-  translation: 'Thành công phụ thuộc vào nỗ lực bền bỉ.'
+  "id": "salary_15",
+  "deck": "salary",
+  "pos": "n",
+  "word": "sick leave",
+  "ipa": "/sɪk liːv/",
+  "meaning": "nghỉ ốm",
+  "sentence": "He took two days of sick leave this week.",
+  "translation": "Anh ấy đã xin nghỉ ốm hai ngày tuần này."
 }, {
-  id: 'p16',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'get along',
-  ipa: '/ɡet əˈlɔːŋ/',
-  meaning: 'hòa thuận với',
-  sentence: 'All teammates get along very well.',
-  translation: 'Tất cả thành viên trong nhóm rất hòa thuận.'
+  "id": "salary_16",
+  "deck": "salary",
+  "pos": "n",
+  "word": "maternity leave",
+  "ipa": "/məˈtɜːrnəti liːv/",
+  "meaning": "nghỉ thai sản",
+  "sentence": "She is currently on six-month maternity leave.",
+  "translation": "Cô ấy hiện đang nghỉ thai sản sáu tháng."
 }, {
-  id: 'p17',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'get over',
-  ipa: '/ɡet ˈoʊvər/',
-  meaning: 'vượt qua (khó khăn, ốm)',
-  sentence: 'He quickly got over a bad cold.',
-  translation: 'Anh ấy nhanh chóng vượt qua trận cảm lạnh.'
+  "id": "salary_17",
+  "deck": "salary",
+  "pos": "n",
+  "word": "health insurance",
+  "ipa": "/helθ ɪnˈʃʊrəns/",
+  "meaning": "bảo hiểm y tế",
+  "sentence": "The company provides full health insurance.",
+  "translation": "Công ty cung cấp bảo hiểm y tế đầy đủ."
 }, {
-  id: 'p18',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'go through',
-  ipa: '/ɡoʊ θruː/',
-  meaning: 'trải qua, xem kỹ',
-  sentence: 'Let us go through the vocabulary list again.',
-  translation: 'Hãy xem lại danh sách từ vựng một lần nữa.'
+  "id": "salary_18",
+  "deck": "salary",
+  "pos": "n",
+  "word": "severance pay",
+  "ipa": "/ˈsevərəns peɪ/",
+  "meaning": "trợ cấp thôi việc",
+  "sentence": "Laid-off workers received severance pay.",
+  "translation": "Nhân viên bị cắt giảm nhận được trợ cấp thôi việc."
 }, {
-  id: 'p19',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'hang out',
-  ipa: '/hæŋ aʊt/',
-  meaning: 'đi chơi, tụ tập',
-  sentence: 'We often hang out at a coffee shop.',
-  translation: 'Chúng tôi hay tụ tập ở quán cà phê.'
+  "id": "salary_19",
+  "deck": "salary",
+  "pos": "n",
+  "word": "payslip",
+  "ipa": "/ˈpeɪslɪp/",
+  "meaning": "phiếu lương",
+  "sentence": "Download your monthly payslip from the portal.",
+  "translation": "Tải phiếu lương hằng tháng từ cổng thông tin."
 }, {
-  id: 'p20',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'hold on',
-  ipa: '/hoʊld ɑːn/',
-  meaning: 'chờ một chút, giữ máy',
-  sentence: 'Hold on, I will check the schedule for you.',
-  translation: 'Chờ chút nhé, tôi sẽ kiểm tra lịch cho bạn.'
+  "id": "salary_20",
+  "deck": "salary",
+  "pos": "n",
+  "word": "benefit",
+  "ipa": "/ˈbenɪfɪt/",
+  "meaning": "phúc lợi, lợi ích",
+  "sentence": "Flexible hours are a great employee benefit.",
+  "translation": "Giờ làm linh hoạt là một phúc lợi tuyệt vời."
 }, {
-  id: 'p21',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'keep up',
-  ipa: '/kiːp ʌp/',
-  meaning: 'theo kịp, duy trì',
-  sentence: 'Keep up the great momentum!',
-  translation: 'Hãy duy trì đà tiến bộ tuyệt vời này!'
+  "id": "salary_21",
+  "deck": "salary",
+  "pos": "n",
+  "word": "stipend",
+  "ipa": "/ˈstaɪpend/",
+  "meaning": "trợ cấp thực tập/học bổng",
+  "sentence": "Interns receive a monthly transport stipend.",
+  "translation": "Thực tập sinh nhận trợ cấp đi lại hằng tháng."
 }, {
-  id: 'p22',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'make up',
-  ipa: '/meɪk ʌp/',
-  meaning: 'bịa chuyện, làm hòa, chiếm',
-  sentence: 'They decided to make up after the argument.',
-  translation: 'Họ quyết định làm hòa sau cuộc cãi vã.'
+  "id": "salary_22",
+  "deck": "salary",
+  "pos": "n",
+  "word": "welfare",
+  "ipa": "/ˈwelfer/",
+  "meaning": "phúc lợi xã hội",
+  "sentence": "The union focuses on worker welfare.",
+  "translation": "Công đoàn tập trung vào phúc lợi người lao động."
 }, {
-  id: 'p23',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'put on',
-  ipa: '/pʊt ɑːn/',
-  meaning: 'mặc vào, đội lên',
-  sentence: 'Put on your jacket before going out.',
-  translation: 'Mặc áo khoác vào trước khi ra ngoài.'
+  "id": "salary_23",
+  "deck": "salary",
+  "pos": "v",
+  "word": "subsidize",
+  "ipa": "/ˈsʌbsɪdaɪz/",
+  "meaning": "trợ giá, hỗ trợ tài chính",
+  "sentence": "The firm subsidizes lunches in the cafeteria.",
+  "translation": "Công ty trợ giá bữa trưa tại căng tin."
 }, {
-  id: 'p24',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'run out of',
-  ipa: '/rʌn aʊt əv/',
-  meaning: 'hết sạch, cạn kiệt',
-  sentence: 'We ran out of coffee, so let us buy more.',
-  translation: 'Chúng ta hết sạch cà phê rồi, mua thêm thôi.'
+  "id": "salary_24",
+  "deck": "salary",
+  "pos": "adj",
+  "word": "lucrative",
+  "ipa": "/ˈluːkrətɪv/",
+  "meaning": "sinh lời cao, hậu hĩnh",
+  "sentence": "It is a lucrative consulting contract.",
+  "translation": "Đó là một hợp đồng tư vấn có thù lao hậu hĩnh."
 }, {
-  id: 'p25',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'set up',
-  ipa: '/set ʌp/',
-  meaning: 'thiết lập, thành lập',
-  sentence: 'She helped set up the new office.',
-  translation: 'Cô ấy đã giúp thiết lập văn phòng mới.'
+  "id": "salary_25",
+  "deck": "salary",
+  "pos": "n",
+  "word": "remuneration",
+  "ipa": "/rɪˌmjuːnəˈreɪʃən/",
+  "meaning": "tiền thù lao",
+  "sentence": "Remuneration depends on experience level.",
+  "translation": "Thù lao phụ thuộc vào trình độ kinh nghiệm."
+},
+// Tài chính & kế toán (30 từ)
+{
+  "id": "finance_1",
+  "deck": "finance",
+  "pos": "n",
+  "word": "invoice",
+  "ipa": "/ˈɪnvɔɪs/",
+  "meaning": "hóa đơn bán hàng",
+  "sentence": "Send the invoice to the client by Friday.",
+  "translation": "Gửi hóa đơn cho khách hàng trước thứ Sáu."
 }, {
-  id: 'p26',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'show up',
-  ipa: '/ʃoʊ ʌp/',
-  meaning: 'xuất hiện, có mặt',
-  sentence: 'Over fifty guests showed up on time.',
-  translation: 'Hơn 50 khách mời đã có mặt đúng giờ.'
+  "id": "finance_2",
+  "deck": "finance",
+  "pos": "n",
+  "word": "receipt",
+  "ipa": "/rɪˈsiːt/",
+  "meaning": "biên lai thanh toán",
+  "sentence": "Keep every receipt for your expense report.",
+  "translation": "Giữ lại mọi biên lai cho báo cáo chi phí."
 }, {
-  id: 'p27',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'take off',
-  ipa: '/teɪk ɔːf/',
-  meaning: 'cất cánh, cởi ra',
-  sentence: 'The plane will take off in ten minutes.',
-  translation: 'Máy bay sẽ cất cánh sau 10 phút nữa.'
+  "id": "finance_3",
+  "deck": "finance",
+  "pos": "n",
+  "word": "budget",
+  "ipa": "/ˈbʌdʒɪt/",
+  "meaning": "ngân sách",
+  "sentence": "We must stay within this year’s budget.",
+  "translation": "Chúng ta phải chi tiêu trong phạm vi ngân sách năm nay."
 }, {
-  id: 'p28',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'take care of',
-  ipa: '/teɪk ker əv/',
-  meaning: 'chăm sóc, xử lý',
-  sentence: 'Please take care of the luggage.',
-  translation: 'Vui lòng trông coi hành lý nhé.'
+  "id": "finance_4",
+  "deck": "finance",
+  "pos": "n",
+  "word": "expense",
+  "ipa": "/ɪkˈspens/",
+  "meaning": "chi phí",
+  "sentence": "Travel expenses will be covered by the firm.",
+  "translation": "Chi phí công tác sẽ do công ty chi trả."
 }, {
-  id: 'p29',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'work out',
-  ipa: '/wɜːrk aʊt/',
-  meaning: 'tập thể dục, giải quyết ổn thỏa',
-  sentence: 'Everything will work out in the end.',
-  translation: 'Mọi chuyện cuối cùng rồi sẽ ổn thỏa.'
+  "id": "finance_5",
+  "deck": "finance",
+  "pos": "n/v",
+  "word": "audit",
+  "ipa": "/ˈɔːdɪt/",
+  "meaning": "kiểm toán",
+  "sentence": "An external firm conducts our annual audit.",
+  "translation": "Một công ty bên ngoài thực hiện kiểm toán hằng năm."
 }, {
-  id: 'p30',
-  deck: 'phrasal',
-  pos: 'phr',
-  word: 'turn down',
-  ipa: '/tɜːrn daʊn/',
-  meaning: 'từ chối, vặn nhỏ',
-  sentence: 'Please turn down the music a little.',
-  translation: 'Làm ơn vặn nhỏ nhạc xuống một chút.'
+  "id": "finance_6",
+  "deck": "finance",
+  "pos": "n",
+  "word": "revenue",
+  "ipa": "/ˈrevənuː/",
+  "meaning": "doanh thu",
+  "sentence": "Quarterly revenue rose by 15 percent.",
+  "translation": "Doanh thu quý tăng 15 phần trăm."
+}, {
+  "id": "finance_7",
+  "deck": "finance",
+  "pos": "n",
+  "word": "profit",
+  "ipa": "/ˈprɑːfɪt/",
+  "meaning": "lợi nhuận",
+  "sentence": "Net profit exceeded our expectations.",
+  "translation": "Lợi nhuận ròng vượt quá kỳ vọng của chúng tôi."
+}, {
+  "id": "finance_8",
+  "deck": "finance",
+  "pos": "n",
+  "word": "loss",
+  "ipa": "/lɔːs/",
+  "meaning": "thua lỗ",
+  "sentence": "The store reported a slight loss in January.",
+  "translation": "Cửa hàng báo lỗ nhẹ trong tháng Một."
+}, {
+  "id": "finance_9",
+  "deck": "finance",
+  "pos": "n",
+  "word": "asset",
+  "ipa": "/ˈæset/",
+  "meaning": "tài sản",
+  "sentence": "Equipment and buildings are company assets.",
+  "translation": "Thiết bị và tòa nhà là tài sản công ty."
+}, {
+  "id": "finance_10",
+  "deck": "finance",
+  "pos": "n",
+  "word": "liability",
+  "ipa": "/ˌlaɪəˈbɪləti/",
+  "meaning": "nợ phải trả, trách nhiệm",
+  "sentence": "List all short-term liabilities on the sheet.",
+  "translation": "Liệt kê tất cả các khoản nợ ngắn hạn trên bảng."
+}, {
+  "id": "finance_11",
+  "deck": "finance",
+  "pos": "n",
+  "word": "balance sheet",
+  "ipa": "/ˈbæləns ʃiːt/",
+  "meaning": "bảng cân đối kế toán",
+  "sentence": "Review the balance sheet before the board meets.",
+  "translation": "Xem lại bảng cân đối kế toán trước cuộc họp hội đồng."
+}, {
+  "id": "finance_12",
+  "deck": "finance",
+  "pos": "n",
+  "word": "cash flow",
+  "ipa": "/kæʃ floʊ/",
+  "meaning": "dòng tiền",
+  "sentence": "Steady cash flow keeps the business healthy.",
+  "translation": "Dòng tiền ổn định giúp doanh nghiệp khỏe mạnh."
+}, {
+  "id": "finance_13",
+  "deck": "finance",
+  "pos": "n",
+  "word": "tax",
+  "ipa": "/tæks/",
+  "meaning": "thuế",
+  "sentence": "Prices on the menu already include sales tax.",
+  "translation": "Giá trên thực đơn đã bao gồm thuế bán hàng."
+}, {
+  "id": "finance_14",
+  "deck": "finance",
+  "pos": "n",
+  "word": "fiscal year",
+  "ipa": "/ˈfɪskəl jɪr/",
+  "meaning": "năm tài chính",
+  "sentence": "Our fiscal year ends on March 31.",
+  "translation": "Năm tài chính của chúng tôi kết thúc vào 31/3."
+}, {
+  "id": "finance_15",
+  "deck": "finance",
+  "pos": "n",
+  "word": "ledger",
+  "ipa": "/ˈledʒər/",
+  "meaning": "sổ cái kế toán",
+  "sentence": "Record every transaction in the general ledger.",
+  "translation": "Ghi chép mọi giao dịch vào sổ cái chung."
+}, {
+  "id": "finance_16",
+  "deck": "finance",
+  "pos": "n",
+  "word": "deficit",
+  "ipa": "/ˈdefɪsɪt/",
+  "meaning": "sự thâm hụt",
+  "sentence": "Cost cuts helped reduce the budget deficit.",
+  "translation": "Cắt giảm chi phí giúp giảm thâm hụt ngân sách."
+}, {
+  "id": "finance_17",
+  "deck": "finance",
+  "pos": "n",
+  "word": "surplus",
+  "ipa": "/ˈsɜːrplʌs/",
+  "meaning": "sự thặng dư",
+  "sentence": "We invested the budget surplus in training.",
+  "translation": "Chúng tôi đầu tư phần ngân sách thặng dư vào đào tạo."
+}, {
+  "id": "finance_18",
+  "deck": "finance",
+  "pos": "n",
+  "word": "overhead",
+  "ipa": "/ˈoʊvərhed/",
+  "meaning": "chi phí vận hành chung",
+  "sentence": "Remote work lowered our office overhead.",
+  "translation": "Làm việc từ xa làm giảm chi phí vận hành văn phòng."
+}, {
+  "id": "finance_19",
+  "deck": "finance",
+  "pos": "n",
+  "word": "depreciation",
+  "ipa": "/dɪˌpriːʃiˈeɪʃən/",
+  "meaning": "khấu hao",
+  "sentence": "Calculate annual depreciation on company vehicles.",
+  "translation": "Tính khấu hao hằng năm cho xe công ty."
+}, {
+  "id": "finance_20",
+  "deck": "finance",
+  "pos": "n",
+  "word": "equity",
+  "ipa": "/ˈekwəti/",
+  "meaning": "vốn chủ sở hữu",
+  "sentence": "Founders hold 60 percent equity in the startup.",
+  "translation": "Nhà sáng lập nắm 60% vốn chủ sở hữu trong startup."
+}, {
+  "id": "finance_21",
+  "deck": "finance",
+  "pos": "n",
+  "word": "dividend",
+  "ipa": "/ˈdɪvɪdend/",
+  "meaning": "cổ tức",
+  "sentence": "Shareholders received dividends in June.",
+  "translation": "Cổ đông đã nhận cổ tức vào tháng Sáu."
+}, {
+  "id": "finance_22",
+  "deck": "finance",
+  "pos": "n",
+  "word": "forecast",
+  "ipa": "/ˈfɔːrkæst/",
+  "meaning": "dự báo tài chính",
+  "sentence": "The sales forecast for next quarter is bright.",
+  "translation": "Dự báo doanh số cho quý tới rất khả quan."
+}, {
+  "id": "finance_23",
+  "deck": "finance",
+  "pos": "n",
+  "word": "capital",
+  "ipa": "/ˈkæpɪtəl/",
+  "meaning": "vốn",
+  "sentence": "They raised capital to open two new branches.",
+  "translation": "Họ huy động vốn để mở hai chi nhánh mới."
+}, {
+  "id": "finance_24",
+  "deck": "finance",
+  "pos": "n",
+  "word": "voucher",
+  "ipa": "/ˈvaʊtʃər/",
+  "meaning": "phiếu chi / chứng từ",
+  "sentence": "Attach the payment voucher to the invoice.",
+  "translation": "Đính kèm chứng từ thanh toán vào hóa đơn."
+}, {
+  "id": "finance_25",
+  "deck": "finance",
+  "pos": "n",
+  "word": "statement",
+  "ipa": "/ˈsteɪtmənt/",
+  "meaning": "báo cáo / sao kê",
+  "sentence": "Check the monthly financial statement.",
+  "translation": "Kiểm tra báo cáo tài chính hằng tháng."
+}, {
+  "id": "finance_26",
+  "deck": "finance",
+  "pos": "v",
+  "word": "calculate",
+  "ipa": "/ˈkælkjuleɪt/",
+  "meaning": "tính toán",
+  "sentence": "Calculate total tax before issuing the bill.",
+  "translation": "Tính tổng thuế trước khi xuất hóa đơn."
+}, {
+  "id": "finance_27",
+  "deck": "finance",
+  "pos": "v",
+  "word": "allocate",
+  "ipa": "/ˈæləkeɪt/",
+  "meaning": "phân bổ ngân sách",
+  "sentence": "We allocated more funds to R&D.",
+  "translation": "Chúng tôi phân bổ thêm ngân sách cho R&D."
+}, {
+  "id": "finance_28",
+  "deck": "finance",
+  "pos": "n",
+  "word": "expenditure",
+  "ipa": "/ɪkˈspendɪtʃər/",
+  "meaning": "khoản chi tiêu",
+  "sentence": "Monitor monthly expenditure carefully.",
+  "translation": "Theo dõi cẩn thận chi tiêu hằng tháng."
+}, {
+  "id": "finance_29",
+  "deck": "finance",
+  "pos": "adj",
+  "word": "payable",
+  "ipa": "/ˈpeɪəbəl/",
+  "meaning": "đến hạn phải trả",
+  "sentence": "Invoices are payable within thirty days.",
+  "translation": "Hóa đơn phải thanh toán trong vòng 30 ngày."
+}, {
+  "id": "finance_30",
+  "deck": "finance",
+  "pos": "n",
+  "word": "accountant",
+  "ipa": "/əˈkaʊntənt/",
+  "meaning": "nhân viên kế toán",
+  "sentence": "Our accountant prepared the tax return.",
+  "translation": "Kế toán của chúng tôi đã chuẩn bị tờ khai thuế."
+},
+// Ngân hàng & thanh toán (25 từ)
+{
+  "id": "banking_1",
+  "deck": "banking",
+  "pos": "n",
+  "word": "transaction",
+  "ipa": "/trænˈzækʃən/",
+  "meaning": "giao dịch",
+  "sentence": "Every online transaction is encrypted.",
+  "translation": "Mọi giao dịch trực tuyến đều được mã hóa."
+}, {
+  "id": "banking_2",
+  "deck": "banking",
+  "pos": "v/n",
+  "word": "deposit",
+  "ipa": "/dɪˈpɑːzɪt/",
+  "meaning": "gửi tiền, tiền đặt cọc",
+  "sentence": "Deposit the check at the nearest branch.",
+  "translation": "Gửi séc vào chi nhánh gần nhất."
+}, {
+  "id": "banking_3",
+  "deck": "banking",
+  "pos": "v",
+  "word": "withdraw",
+  "ipa": "/wɪðˈdrɔː/",
+  "meaning": "rút tiền",
+  "sentence": "You can withdraw cash from any ATM.",
+  "translation": "Bạn có thể rút tiền mặt từ bất kỳ cây ATM nào."
+}, {
+  "id": "banking_4",
+  "deck": "banking",
+  "pos": "n",
+  "word": "installment",
+  "ipa": "/ɪnˈstɔːlmənt/",
+  "meaning": "tiền trả góp",
+  "sentence": "Pay for the laptop in six monthly installments.",
+  "translation": "Trả góp chiếc laptop trong 6 kỳ hằng tháng."
+}, {
+  "id": "banking_5",
+  "deck": "banking",
+  "pos": "n",
+  "word": "account",
+  "ipa": "/əˈkaʊnt/",
+  "meaning": "tài khoản ngân hàng",
+  "sentence": "Open a savings account with zero fees.",
+  "translation": "Mở tài khoản tiết kiệm không mất phí."
+}, {
+  "id": "banking_6",
+  "deck": "banking",
+  "pos": "n",
+  "word": "balance",
+  "ipa": "/ˈbæləns/",
+  "meaning": "số dư tài khoản",
+  "sentence": "Check your account balance on the mobile app.",
+  "translation": "Kiểm tra số dư tài khoản trên ứng dụng di động."
+}, {
+  "id": "banking_7",
+  "deck": "banking",
+  "pos": "n",
+  "word": "branch",
+  "ipa": "/bræntʃ/",
+  "meaning": "chi nhánh ngân hàng",
+  "sentence": "Visit our downtown branch for assistance.",
+  "translation": "Ghé chi nhánh trung tâm để được hỗ trợ."
+}, {
+  "id": "banking_8",
+  "deck": "banking",
+  "pos": "n",
+  "word": "interest rate",
+  "ipa": "/ˈɪntrəst reɪt/",
+  "meaning": "lãi suất",
+  "sentence": "The bank lowered the home loan interest rate.",
+  "translation": "Ngân hàng đã giảm lãi suất vay mua nhà."
+}, {
+  "id": "banking_9",
+  "deck": "banking",
+  "pos": "n",
+  "word": "loan",
+  "ipa": "/loʊn/",
+  "meaning": "khoản vay",
+  "sentence": "They applied for a small business loan.",
+  "translation": "Họ đã nộp đơn xin vay vốn kinh doanh nhỏ."
+}, {
+  "id": "banking_10",
+  "deck": "banking",
+  "pos": "n",
+  "word": "mortgage",
+  "ipa": "/ˈmɔːrɡɪdʒ/",
+  "meaning": "khoản vay thế chấp",
+  "sentence": "She pays her mortgage on the first of each month.",
+  "translation": "Cô ấy trả tiền vay thế chấp vào ngày đầu mỗi tháng."
+}, {
+  "id": "banking_11",
+  "deck": "banking",
+  "pos": "n",
+  "word": "credit card",
+  "ipa": "/ˈkredɪt kɑːrd/",
+  "meaning": "thẻ tín dụng",
+  "sentence": "Credit card payments are accepted here.",
+  "translation": "Ở đây chấp nhận thanh toán bằng thẻ tín dụng."
+}, {
+  "id": "banking_12",
+  "deck": "banking",
+  "pos": "n",
+  "word": "debit card",
+  "ipa": "/ˈdebɪt kɑːrd/",
+  "meaning": "thẻ ghi nợ",
+  "sentence": "Use your debit card to pay directly from checking.",
+  "translation": "Dùng thẻ ghi nợ để trả trực tiếp từ tài khoản."
+}, {
+  "id": "banking_13",
+  "deck": "banking",
+  "pos": "n",
+  "word": "wire transfer",
+  "ipa": "/waɪr ˈtrænsfɜːr/",
+  "meaning": "chuyển khoản ngân hàng",
+  "sentence": "International clients pay via wire transfer.",
+  "translation": "Khách hàng quốc tế thanh toán qua chuyển khoản."
+}, {
+  "id": "banking_14",
+  "deck": "banking",
+  "pos": "n",
+  "word": "exchange rate",
+  "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+  "meaning": "tỷ giá hối đoái",
+  "sentence": "Check today’s exchange rate before converting.",
+  "translation": "Kiểm tra tỷ giá hôm nay trước khi đổi tiền."
+}, {
+  "id": "banking_15",
+  "deck": "banking",
+  "pos": "n",
+  "word": "currency",
+  "ipa": "/ˈkɜːrənsi/",
+  "meaning": "tiền tệ",
+  "sentence": "Bring some local currency for small shops.",
+  "translation": "Mang theo ít tiền tệ địa phương cho các cửa hàng nhỏ."
+}, {
+  "id": "banking_16",
+  "deck": "banking",
+  "pos": "n",
+  "word": "teller",
+  "ipa": "/ˈtelər/",
+  "meaning": "giao dịch viên ngân hàng",
+  "sentence": "The bank teller counted the cash quickly.",
+  "translation": "Giao dịch viên ngân hàng đếm tiền mặt rất nhanh."
+}, {
+  "id": "banking_17",
+  "deck": "banking",
+  "pos": "n",
+  "word": "statement",
+  "ipa": "/ˈsteɪtmənt/",
+  "meaning": "bản sao kê",
+  "sentence": "Download your monthly bank statement.",
+  "translation": "Tải bản sao kê ngân hàng hằng tháng của bạn."
+}, {
+  "id": "banking_18",
+  "deck": "banking",
+  "pos": "n",
+  "word": "fee",
+  "ipa": "/fiː/",
+  "meaning": "phí dịch vụ",
+  "sentence": "There is no fee for domestic transfers.",
+  "translation": "Không mất phí cho chuyển khoản nội địa."
+}, {
+  "id": "banking_19",
+  "deck": "banking",
+  "pos": "n",
+  "word": "overdue",
+  "ipa": "/ˌoʊvərˈduː/",
+  "meaning": "quá hạn thanh toán",
+  "sentence": "Avoid late fees on overdue bills.",
+  "translation": "Tránh phí phạt trễ hạn cho các hóa đơn quá hạn."
+}, {
+  "id": "banking_20",
+  "deck": "banking",
+  "pos": "v",
+  "word": "endorse",
+  "ipa": "/ɪnˈdɔːrs/",
+  "meaning": "ký hậu (vào mặt sau séc)",
+  "sentence": "Endorse the back of the check before cashing it.",
+  "translation": "Ký mặt sau tờ séc trước khi lĩnh tiền."
+}, {
+  "id": "banking_21",
+  "deck": "banking",
+  "pos": "n",
+  "word": "PIN",
+  "ipa": "/pɪn/",
+  "meaning": "mã PIN bảo mật",
+  "sentence": "Never share your PIN with anyone.",
+  "translation": "Không bao giờ chia sẻ mã PIN với bất kỳ ai."
+}, {
+  "id": "banking_22",
+  "deck": "banking",
+  "pos": "n",
+  "word": "savings",
+  "ipa": "/ˈseɪvɪŋz/",
+  "meaning": "tiền tiết kiệm",
+  "sentence": "Set aside 20% of income into savings.",
+  "translation": "Dành 20% thu nhập vào tài khoản tiết kiệm."
+}, {
+  "id": "banking_23",
+  "deck": "banking",
+  "pos": "n",
+  "word": "collateral",
+  "ipa": "/kəˈlætərəl/",
+  "meaning": "tài sản thế chấp",
+  "sentence": "The property serves as collateral for the loan.",
+  "translation": "Bất động sản làm tài sản thế chấp cho khoản vay."
+}, {
+  "id": "banking_24",
+  "deck": "banking",
+  "pos": "n",
+  "word": "refund",
+  "ipa": "/ˈriːfʌnd/",
+  "meaning": "khoản hoàn tiền",
+  "sentence": "The refund will appear on your card in 3 days.",
+  "translation": "Khoản hoàn tiền sẽ hiện trên thẻ sau 3 ngày."
+}, {
+  "id": "banking_25",
+  "deck": "banking",
+  "pos": "v",
+  "word": "authorize",
+  "ipa": "/ˈɔːθəraɪz/",
+  "meaning": "cấp phép, xác thực",
+  "sentence": "Authorize the payment using Face ID.",
+  "translation": "Xác thực thanh toán bằng Face ID."
+},
+// Mua bán & đàm phán (30 từ)
+{
+  "id": "negotiation_1",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "discount",
+  "ipa": "/ˈdɪskaʊnt/",
+  "meaning": "chiết khấu, giảm giá",
+  "sentence": "We offer a 15% discount on bulk orders.",
+  "translation": "Chúng tôi giảm giá 15% cho đơn hàng số lượng lớn."
+}, {
+  "id": "negotiation_2",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "quotation",
+  "ipa": "/kwoʊˈteɪʃən/",
+  "meaning": "bảng báo giá",
+  "sentence": "Ask three vendors for a price quotation.",
+  "translation": "Yêu cầu ba nhà cung cấp gửi bảng báo giá."
+}, {
+  "id": "negotiation_3",
+  "deck": "negotiation",
+  "pos": "v",
+  "word": "negotiate",
+  "ipa": "/nɪˈɡoʊʃieɪt/",
+  "meaning": "đàm phán, thương lượng",
+  "sentence": "Both teams met to negotiate contract terms.",
+  "translation": "Hai đội đã gặp nhau để đàm phán điều khoản hợp đồng."
+}, {
+  "id": "negotiation_4",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "supplier",
+  "ipa": "/səˈplaɪər/",
+  "meaning": "nhà cung cấp",
+  "sentence": "Our main supplier delivers materials on time.",
+  "translation": "Nhà cung cấp chính của chúng tôi giao vật tư đúng hạn."
+}, {
+  "id": "negotiation_5",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "vendor",
+  "ipa": "/ˈvendər/",
+  "meaning": "nhà cung cấp / người bán",
+  "sentence": "Select a reliable vendor for office catering.",
+  "translation": "Chọn nhà cung cấp uy tín cho tiệc văn phòng."
+}, {
+  "id": "negotiation_6",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "proposal",
+  "ipa": "/prəˈpoʊzəl/",
+  "meaning": "bản đề xuất",
+  "sentence": "They accepted our revised business proposal.",
+  "translation": "Họ đã chấp nhận bản đề xuất kinh doanh sửa đổi."
+}, {
+  "id": "negotiation_7",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "contract",
+  "ipa": "/ˈkɑːntrækt/",
+  "meaning": "hợp đồng",
+  "sentence": "Sign both copies of the service contract.",
+  "translation": "Ký cả hai bản của hợp đồng dịch vụ."
+}, {
+  "id": "negotiation_8",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "clause",
+  "ipa": "/klɔːz/",
+  "meaning": "điều khoản (trong hợp đồng)",
+  "sentence": "Read the cancellation clause carefully.",
+  "translation": "Đọc kỹ điều khoản hủy hợp đồng."
+}, {
+  "id": "negotiation_9",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "terms",
+  "ipa": "/tɜːrmz/",
+  "meaning": "điều kiện, điều khoản",
+  "sentence": "Payment terms are net 30 days.",
+  "translation": "Điều khoản thanh toán là trong vòng 30 ngày."
+}, {
+  "id": "negotiation_10",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "bulk",
+  "ipa": "/bʌlk/",
+  "meaning": "số lượng lớn",
+  "sentence": "Buying paper in bulk saves 20 percent.",
+  "translation": "Mua giấy số lượng lớn tiết kiệm 20%."
+}, {
+  "id": "negotiation_11",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "wholesale",
+  "ipa": "/ˈhoʊlseɪl/",
+  "meaning": "bán buôn, bán sỉ",
+  "sentence": "They sell electronics at wholesale prices.",
+  "translation": "Họ bán đồ điện tử với giá sỉ."
+}, {
+  "id": "negotiation_12",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "retail",
+  "ipa": "/ˈriːteɪl/",
+  "meaning": "bán lẻ",
+  "sentence": "Retail prices are higher than wholesale.",
+  "translation": "Giá bán lẻ cao hơn giá bán sỉ."
+}, {
+  "id": "negotiation_13",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "deposit",
+  "ipa": "/dɪˈpɑːzɪt/",
+  "meaning": "tiền đặt cọc",
+  "sentence": "Pay a 30% deposit to confirm the order.",
+  "translation": "Thanh toán đặt cọc 30% để xác nhận đơn."
+}, {
+  "id": "negotiation_14",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "bid",
+  "ipa": "/bɪd/",
+  "meaning": "giá đấu thầu, sự trả giá",
+  "sentence": "Our company submitted the lowest bid.",
+  "translation": "Công ty chúng tôi đã nộp giá thầu thấp nhất."
+}, {
+  "id": "negotiation_15",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "counteroffer",
+  "ipa": "/ˈkaʊntərˌɔːfər/",
+  "meaning": "đề nghị đáp trả",
+  "sentence": "The buyer made a reasonable counteroffer.",
+  "translation": "Người mua đưa ra một đề nghị đáp trả hợp lý."
+}, {
+  "id": "negotiation_16",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "compromise",
+  "ipa": "/ˈkɑːmprəmaɪz/",
+  "meaning": "sự thỏa hiệp",
+  "sentence": "Both parties reached a fair compromise.",
+  "translation": "Cả hai bên đã đạt được sự thỏa hiệp công bằng."
+}, {
+  "id": "negotiation_17",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "deadline",
+  "ipa": "/ˈdedlaɪn/",
+  "meaning": "hạn chót",
+  "sentence": "Confirm the delivery deadline in writing.",
+  "translation": "Xác nhận hạn chót giao hàng bằng văn bản."
+}, {
+  "id": "negotiation_18",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "commission",
+  "ipa": "/kəˈmɪʃən/",
+  "meaning": "phí môi giới / hoa hồng",
+  "sentence": "Agents earn a small commission per sale.",
+  "translation": "Đại lý nhận hoa hồng nhỏ cho mỗi đơn bán."
+}, {
+  "id": "negotiation_19",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "exclusivity",
+  "ipa": "/ˌekskluːˈsɪvəti/",
+  "meaning": "tính độc quyền",
+  "sentence": "The distributor requested regional exclusivity.",
+  "translation": "Nhà phân phối yêu cầu độc quyền theo khu vực."
+}, {
+  "id": "negotiation_20",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "renewal",
+  "ipa": "/rɪˈnuːəl/",
+  "meaning": "sự gia hạn hợp đồng",
+  "sentence": "Discuss the contract renewal next month.",
+  "translation": "Thảo luận việc gia hạn hợp đồng vào tháng tới."
+}, {
+  "id": "negotiation_21",
+  "deck": "negotiation",
+  "pos": "v",
+  "word": "finalize",
+  "ipa": "/ˈfaɪnəlaɪz/",
+  "meaning": "chốt lại",
+  "sentence": "We will finalize the deal on Friday.",
+  "translation": "Chúng ta sẽ chốt thương vụ vào thứ Sáu."
+}, {
+  "id": "negotiation_22",
+  "deck": "negotiation",
+  "pos": "v",
+  "word": "purchase",
+  "ipa": "/ˈpɜːrtʃəs/",
+  "meaning": "mua sắm",
+  "sentence": "The school purchased fifty new computers.",
+  "translation": "Trường học đã mua 50 máy tính mới."
+}, {
+  "id": "negotiation_23",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "merchandise",
+  "ipa": "/ˈmɜːrtʃəndaɪz/",
+  "meaning": "hàng hóa",
+  "sentence": "Inspect all merchandise upon arrival.",
+  "translation": "Kiểm tra toàn bộ hàng hóa khi hàng tới."
+}, {
+  "id": "negotiation_24",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "inventory",
+  "ipa": "/ˈɪnvəntɔːri/",
+  "meaning": "hàng tồn kho",
+  "sentence": "Check inventory before promising delivery.",
+  "translation": "Kiểm tra tồn kho trước khi hứa giao hàng."
+}, {
+  "id": "negotiation_25",
+  "deck": "negotiation",
+  "pos": "adj",
+  "word": "mutual",
+  "ipa": "/ˈmjuːtʃuəl/",
+  "meaning": "lẫn nhau, đôi bên",
+  "sentence": "The agreement brings mutual benefits.",
+  "translation": "Thỏa thuận mang lại lợi ích cho cả đôi bên."
+}, {
+  "id": "negotiation_26",
+  "deck": "negotiation",
+  "pos": "adj",
+  "word": "binding",
+  "ipa": "/ˈbaɪndɪŋ/",
+  "meaning": "có tính ràng buộc pháp lý",
+  "sentence": "Once signed, the contract is legally binding.",
+  "translation": "Khi đã ký, hợp đồng có giá trị ràng buộc pháp lý."
+}, {
+  "id": "negotiation_27",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "breach",
+  "ipa": "/briːtʃ/",
+  "meaning": "sự vi phạm hợp đồng",
+  "sentence": "Late delivery may be a breach of contract.",
+  "translation": "Giao hàng trễ có thể là vi phạm hợp đồng."
+}, {
+  "id": "negotiation_28",
+  "deck": "negotiation",
+  "pos": "v",
+  "word": "guarantee",
+  "ipa": "/ˌɡærənˈtiː/",
+  "meaning": "bảo đảm, cam kết",
+  "sentence": "We guarantee replacement for damaged goods.",
+  "translation": "Chúng tôi cam kết đổi mới hàng bị hư hỏng."
+}, {
+  "id": "negotiation_29",
+  "deck": "negotiation",
+  "pos": "n",
+  "word": "margin",
+  "ipa": "/ˈmɑːrdʒɪn/",
+  "meaning": "biên lợi nhuận",
+  "sentence": "Lower shipping costs improve profit margins.",
+  "translation": "Chi phí vận chuyển thấp giúp cải thiện biên lợi nhuận."
+}, {
+  "id": "negotiation_30",
+  "deck": "negotiation",
+  "pos": "v",
+  "word": "persuade",
+  "ipa": "/pərˈsweɪd/",
+  "meaning": "thuyết phục",
+  "sentence": "He persuaded the client to upgrade the plan.",
+  "translation": "Anh ấy thuyết phục khách hàng nâng cấp gói."
+},
+// Vận chuyển & giao nhận (30 từ)
+{
+  "id": "shipping_1",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "shipment",
+  "ipa": "/ˈʃɪpmənt/",
+  "meaning": "lô hàng, chuyến hàng",
+  "sentence": "The morning shipment arrived safely.",
+  "translation": "Lô hàng buổi sáng đã đến nơi an toàn."
+}, {
+  "id": "shipping_2",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "delivery",
+  "ipa": "/dɪˈlɪvəri/",
+  "meaning": "sự giao hàng",
+  "sentence": "Same-day delivery is available in the city.",
+  "translation": "Có giao hàng trong ngày tại nội thành."
+}, {
+  "id": "shipping_3",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "cargo",
+  "ipa": "/ˈkɑːrɡoʊ/",
+  "meaning": "hàng hóa (trên tàu, máy bay)",
+  "sentence": "The cargo ship docked at Hai Phong port.",
+  "translation": "Tàu chở hàng đã cập cảng Hải Phòng."
+}, {
+  "id": "shipping_4",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "tracking",
+  "ipa": "/ˈtrækɪŋ/",
+  "meaning": "theo dõi hành trình đơn",
+  "sentence": "Use the tracking number to locate your parcel.",
+  "translation": "Dùng mã vận đơn để kiểm tra vị trí bưu kiện."
+}, {
+  "id": "shipping_5",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "freight",
+  "ipa": "/freɪt/",
+  "meaning": "hàng hóa vận chuyển, cước phí",
+  "sentence": "Air freight is faster than ocean freight.",
+  "translation": "Vận chuyển hàng không nhanh hơn đường biển."
+}, {
+  "id": "shipping_6",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "courier",
+  "ipa": "/ˈkʊriər/",
+  "meaning": "nhân viên/dịch vụ chuyển phát",
+  "sentence": "A courier will pick up the package at 2 PM.",
+  "translation": "Nhân viên giao nhận sẽ lấy kiện hàng lúc 2 giờ chiều."
+}, {
+  "id": "shipping_7",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "warehouse",
+  "ipa": "/ˈwerhaʊs/",
+  "meaning": "nhà kho",
+  "sentence": "Goods are stored in a climate-controlled warehouse.",
+  "translation": "Hàng hóa được lưu trong kho kiểm soát nhiệt độ."
+}, {
+  "id": "shipping_8",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "parcel",
+  "ipa": "/ˈpɑːrsəl/",
+  "meaning": "bưu kiện",
+  "sentence": "Sign here to receive your parcel.",
+  "translation": "Ký vào đây để nhận bưu kiện của bạn."
+}, {
+  "id": "shipping_9",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "crate",
+  "ipa": "/kreɪt/",
+  "meaning": "thùng gỗ đóng hàng",
+  "sentence": "Pack fragile items inside wooden crates.",
+  "translation": "Đóng gói đồ dễ vỡ trong các thùng gỗ."
+}, {
+  "id": "shipping_10",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "pallet",
+  "ipa": "/ˈpælɪt/",
+  "meaning": "tấm kê hàng",
+  "sentence": "Stack the cartons neatly on the pallet.",
+  "translation": "Xếp gọn các thùng carton lên tấm kê hàng."
+}, {
+  "id": "shipping_11",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "forklift",
+  "ipa": "/ˈfɔːrklɪft/",
+  "meaning": "xe nâng hàng",
+  "sentence": "The driver used a forklift to lift the pallet.",
+  "translation": "Tài xế dùng xe nâng để nhấc tấm kê hàng."
+}, {
+  "id": "shipping_12",
+  "deck": "shipping",
+  "pos": "v",
+  "word": "dispatch",
+  "ipa": "/dɪˈspætʃ/",
+  "meaning": "gửi đi, xuất kho",
+  "sentence": "Orders placed before noon are dispatched today.",
+  "translation": "Đơn đặt trước trưa được xuất kho ngay hôm nay."
+}, {
+  "id": "shipping_13",
+  "deck": "shipping",
+  "pos": "v",
+  "word": "unload",
+  "ipa": "/ˌʌnˈloʊd/",
+  "meaning": "dỡ hàng xuống",
+  "sentence": "Workers are unloading boxes from the truck.",
+  "translation": "Công nhân đang dỡ các thùng hàng khỏi xe tải."
+}, {
+  "id": "shipping_14",
+  "deck": "shipping",
+  "pos": "v",
+  "word": "load",
+  "ipa": "/loʊd/",
+  "meaning": "chất hàng lên",
+  "sentence": "Load the heaviest boxes onto the van first.",
+  "translation": "Chất những thùng nặng nhất lên xe tải trước."
+}, {
+  "id": "shipping_15",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "customs",
+  "ipa": "/ˈkʌstəmz/",
+  "meaning": "hải quan",
+  "sentence": "The shipment cleared customs this morning.",
+  "translation": "Lô hàng đã thông quan sáng nay."
+}, {
+  "id": "shipping_16",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "tariff",
+  "ipa": "/ˈtærɪf/",
+  "meaning": "thuế quan",
+  "sentence": "Import tariffs affect total landed cost.",
+  "translation": "Thuế nhập khẩu ảnh hưởng đến tổng chi phí."
+}, {
+  "id": "shipping_17",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "consignment",
+  "ipa": "/kənˈsaɪnmənt/",
+  "meaning": "lô hàng ký gửi",
+  "sentence": "Verify the consignment list at the gate.",
+  "translation": "Kiểm tra danh sách lô hàng ký gửi tại cổng."
+}, {
+  "id": "shipping_18",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "carrier",
+  "ipa": "/ˈkæriər/",
+  "meaning": "đơn vị vận chuyển",
+  "sentence": "Choose an express carrier for urgent items.",
+  "translation": "Chọn đơn vị vận chuyển nhanh cho hàng gấp."
+}, {
+  "id": "shipping_19",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "destination",
+  "ipa": "/ˌdestɪˈneɪʃən/",
+  "meaning": "điểm đến",
+  "sentence": "The package reached its final destination.",
+  "translation": "Kiện hàng đã tới điểm đến cuối cùng."
+}, {
+  "id": "shipping_20",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "transit",
+  "ipa": "/ˈtrænzɪt/",
+  "meaning": "quá cảnh, đang vận chuyển",
+  "sentence": "Your order is currently in transit.",
+  "translation": "Đơn hàng của bạn hiện đang trên đường vận chuyển."
+}, {
+  "id": "shipping_21",
+  "deck": "shipping",
+  "pos": "adj",
+  "word": "fragile",
+  "ipa": "/ˈfrædʒəl/",
+  "meaning": "dễ vỡ",
+  "sentence": "Label the box as fragile on all sides.",
+  "translation": "Dán nhãn hàng dễ vỡ ở tất cả các mặt thùng."
+}, {
+  "id": "shipping_22",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "packaging",
+  "ipa": "/ˈpækɪdʒɪŋ/",
+  "meaning": "bao bì đóng gói",
+  "sentence": "Eco-friendly packaging protects the product.",
+  "translation": "Bao bì thân thiện môi trường giúp bảo vệ sản phẩm."
+}, {
+  "id": "shipping_23",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "manifest",
+  "ipa": "/ˈmænɪfest/",
+  "meaning": "bản kê khai hàng hóa",
+  "sentence": "Check every item against the cargo manifest.",
+  "translation": "Đối chiếu từng món với bản kê khai hàng hóa."
+}, {
+  "id": "shipping_24",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "postage",
+  "ipa": "/ˈpoʊstɪdʒ/",
+  "meaning": "cước bưu điện",
+  "sentence": "Postage depends on the parcel’s weight.",
+  "translation": "Cước phí phụ thuộc vào trọng lượng bưu kiện."
+}, {
+  "id": "shipping_25",
+  "deck": "shipping",
+  "pos": "v",
+  "word": "route",
+  "ipa": "/ruːt/",
+  "meaning": "định tuyến đường đi",
+  "sentence": "Route the delivery van away from roadwork.",
+  "translation": "Điều hướng xe giao hàng tránh đoạn đường đang sửa."
+}, {
+  "id": "shipping_26",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "container",
+  "ipa": "/kənˈteɪnər/",
+  "meaning": "thùng container",
+  "sentence": "Twenty containers were loaded onto the ship.",
+  "translation": "Hai mươi thùng container đã được xếp lên tàu."
+}, {
+  "id": "shipping_27",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "harbor",
+  "ipa": "/ˈhɑːrbər/",
+  "meaning": "bến cảng",
+  "sentence": "The vessel anchored outside the harbor.",
+  "translation": "Con tàu neo đậu bên ngoài bến cảng."
+}, {
+  "id": "shipping_28",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "surcharge",
+  "ipa": "/ˈsɜːrtʃɑːrdʒ/",
+  "meaning": "phụ phí",
+  "sentence": "Fuel surcharges apply to remote areas.",
+  "translation": "Phụ phí nhiên liệu áp dụng cho vùng xa."
+}, {
+  "id": "shipping_29",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "signature",
+  "ipa": "/ˈsɪɡnətʃər/",
+  "meaning": "chữ ký nhận hàng",
+  "sentence": "A recipient signature is required on delivery.",
+  "translation": "Cần chữ ký người nhận khi giao hàng."
+}, {
+  "id": "shipping_30",
+  "deck": "shipping",
+  "pos": "n",
+  "word": "logistics",
+  "ipa": "/ləˈdʒɪstɪks/",
+  "meaning": "hậu cần, logistics",
+  "sentence": "She manages international logistics operations.",
+  "translation": "Cô ấy quản lý hoạt động logistics quốc tế."
+},
+// Du lịch & công tác (30 từ)
+{
+  "id": "travel_1",
+  "deck": "travel",
+  "pos": "n",
+  "word": "itinerary",
+  "ipa": "/aɪˈtɪnəreri/",
+  "meaning": "lịch trình chuyến đi",
+  "sentence": "Print a copy of your travel itinerary.",
+  "translation": "In một bản sao lịch trình chuyến đi của bạn."
+}, {
+  "id": "travel_2",
+  "deck": "travel",
+  "pos": "n",
+  "word": "reservation",
+  "ipa": "/ˌrezərˈveɪʃən/",
+  "meaning": "sự đặt chỗ trước",
+  "sentence": "I have a hotel reservation under Nguyen.",
+  "translation": "Tôi có đặt phòng khách sạn dưới tên Nguyễn."
+}, {
+  "id": "travel_3",
+  "deck": "travel",
+  "pos": "n",
+  "word": "boarding pass",
+  "ipa": "/ˈbɔːrdɪŋ pæs/",
+  "meaning": "thẻ lên máy bay",
+  "sentence": "Have your boarding pass ready at the gate.",
+  "translation": "Chuẩn bị sẵn thẻ lên máy bay tại cửa ra."
+}, {
+  "id": "travel_4",
+  "deck": "travel",
+  "pos": "n",
+  "word": "accommodation",
+  "ipa": "/əˌkɑːməˈdeɪʃən/",
+  "meaning": "chỗ ở, nơi lưu trú",
+  "sentence": "Book accommodation close to the venue.",
+  "translation": "Đặt chỗ ở gần địa điểm tổ chức."
+}, {
+  "id": "travel_5",
+  "deck": "travel",
+  "pos": "n",
+  "word": "passport",
+  "ipa": "/ˈpæspɔːrt/",
+  "meaning": "hộ chiếu",
+  "sentence": "Make sure your passport is valid for six months.",
+  "translation": "Đảm bảo hộ chiếu còn hạn ít nhất 6 tháng."
+}, {
+  "id": "travel_6",
+  "deck": "travel",
+  "pos": "n",
+  "word": "visa",
+  "ipa": "/ˈviːzə/",
+  "meaning": "thị thực (visa)",
+  "sentence": "Apply for a business visa two weeks early.",
+  "translation": "Nộp đơn xin thị thực công tác sớm hai tuần."
+}, {
+  "id": "travel_7",
+  "deck": "travel",
+  "pos": "n",
+  "word": "luggage",
+  "ipa": "/ˈlʌɡɪdʒ/",
+  "meaning": "hành lý",
+  "sentence": "Check in your heavy luggage at counter 4.",
+  "translation": "Làm thủ tục gửi hành lý nặng tại quầy số 4."
+}, {
+  "id": "travel_8",
+  "deck": "travel",
+  "pos": "n",
+  "word": "carry-on",
+  "ipa": "/ˈkæri ɑːn/",
+  "meaning": "hành lý xách tay",
+  "sentence": "Place your carry-on bag in the overhead bin.",
+  "translation": "Đặt túi xách tay lên ngăn hành lý phía trên."
+}, {
+  "id": "travel_9",
+  "deck": "travel",
+  "pos": "n",
+  "word": "departure",
+  "ipa": "/dɪˈpɑːrtʃər/",
+  "meaning": "sự khởi hành",
+  "sentence": "Departure time is 6:45 AM from Terminal 1.",
+  "translation": "Giờ khởi hành là 6:45 sáng từ Nhà ga 1."
+}, {
+  "id": "travel_10",
+  "deck": "travel",
+  "pos": "n",
+  "word": "arrival",
+  "ipa": "/əˈraɪvəl/",
+  "meaning": "sự đến nơi",
+  "sentence": "Our arrival in Tokyo is scheduled for noon.",
+  "translation": "Giờ đến Tokyo dự kiến vào buổi trưa."
+}, {
+  "id": "travel_11",
+  "deck": "travel",
+  "pos": "n",
+  "word": "layover",
+  "ipa": "/ˈleɪoʊvər/",
+  "meaning": "thời gian quá cảnh",
+  "sentence": "We have a two-hour layover in Singapore.",
+  "translation": "Chúng tôi quá cảnh 2 tiếng ở Singapore."
+}, {
+  "id": "travel_12",
+  "deck": "travel",
+  "pos": "n",
+  "word": "customs",
+  "ipa": "/ˈkʌstəmz/",
+  "meaning": "hải quan",
+  "sentence": "Declare any restricted items at customs.",
+  "translation": "Khai báo các mặt hàng hạn chế tại hải quan."
+}, {
+  "id": "travel_13",
+  "deck": "travel",
+  "pos": "n",
+  "word": "shuttle",
+  "ipa": "/ˈʃʌtəl/",
+  "meaning": "xe đưa đón",
+  "sentence": "The airport shuttle runs every twenty minutes.",
+  "translation": "Xe đưa đón sân bay chạy mỗi 20 phút."
+}, {
+  "id": "travel_14",
+  "deck": "travel",
+  "pos": "n",
+  "word": "round-trip",
+  "ipa": "/ˌraʊnd ˈtrɪp/",
+  "meaning": "vé khứ hồi",
+  "sentence": "A round-trip ticket is cheaper than two singles.",
+  "translation": "Vé khứ hồi rẻ hơn mua hai vé một chiều."
+}, {
+  "id": "travel_15",
+  "deck": "travel",
+  "pos": "n",
+  "word": "one-way",
+  "ipa": "/ˌwʌn ˈweɪ/",
+  "meaning": "vé một chiều",
+  "sentence": "He booked a one-way ticket to Da Lat.",
+  "translation": "Anh ấy đặt vé một chiều đi Đà Lạt."
+}, {
+  "id": "travel_16",
+  "deck": "travel",
+  "pos": "n",
+  "word": "destination",
+  "ipa": "/ˌdestɪˈneɪʃən/",
+  "meaning": "điểm đến",
+  "sentence": "Hoi An is a beloved tourist destination.",
+  "translation": "Hội An là điểm đến du lịch được yêu thích."
+}, {
+  "id": "travel_17",
+  "deck": "travel",
+  "pos": "v",
+  "word": "delay",
+  "ipa": "/dɪˈleɪ/",
+  "meaning": "trì hoãn, làm trễ",
+  "sentence": "Bad weather delayed the flight by an hour.",
+  "translation": "Thời tiết xấu làm chuyến bay trễ một tiếng."
+}, {
+  "id": "travel_18",
+  "deck": "travel",
+  "pos": "n",
+  "word": "gate",
+  "ipa": "/ɡeɪt/",
+  "meaning": "cổng lên máy bay",
+  "sentence": "Proceed to boarding gate 12 immediately.",
+  "translation": "Di chuyển ngay tới cửa lên máy bay số 12."
+}, {
+  "id": "travel_19",
+  "deck": "travel",
+  "pos": "n",
+  "word": "aisle",
+  "ipa": "/aɪl/",
+  "meaning": "lối đi giữa các hàng ghế",
+  "sentence": "Do you prefer a window or an aisle seat?",
+  "translation": "Bạn thích ghế cửa sổ hay ghế lối đi?"
+}, {
+  "id": "travel_20",
+  "deck": "travel",
+  "pos": "n",
+  "word": "jet lag",
+  "ipa": "/ˈdʒet læɡ/",
+  "meaning": "mệt mỏi do lệch múi giờ",
+  "sentence": "Drink water to recover quickly from jet lag.",
+  "translation": "Uống nhiều nước để nhanh hết lệch múi giờ."
+}, {
+  "id": "travel_21",
+  "deck": "travel",
+  "pos": "n",
+  "word": "currency",
+  "ipa": "/ˈkɜːrənsi/",
+  "meaning": "tiền tệ",
+  "sentence": "Exchange currency before leaving the airport.",
+  "translation": "Đổi tiền tệ trước khi rời sân bay."
+}, {
+  "id": "travel_22",
+  "deck": "travel",
+  "pos": "n",
+  "word": "rental car",
+  "ipa": "/ˈrentəl kɑːr/",
+  "meaning": "xe thuê tự lái",
+  "sentence": "Pick up the rental car outside Terminal B.",
+  "translation": "Nhận xe thuê bên ngoài Nhà ga B."
+}, {
+  "id": "travel_23",
+  "deck": "travel",
+  "pos": "n",
+  "word": "excursion",
+  "ipa": "/ɪkˈskɜːrʒən/",
+  "meaning": "chuyến tham quan ngắn",
+  "sentence": "We joined a half-day boat excursion.",
+  "translation": "Chúng tôi tham gia chuyến đi thuyền nửa ngày."
+}, {
+  "id": "travel_24",
+  "deck": "travel",
+  "pos": "n",
+  "word": "tour guide",
+  "ipa": "/tʊr ɡaɪd/",
+  "meaning": "hướng dẫn viên du lịch",
+  "sentence": "Our tour guide spoke fluent English.",
+  "translation": "Hướng dẫn viên của chúng tôi nói tiếng Anh lưu loát."
+}, {
+  "id": "travel_25",
+  "deck": "travel",
+  "pos": "n",
+  "word": "souvenir",
+  "ipa": "/ˌsuːvəˈnɪr/",
+  "meaning": "quà lưu niệm",
+  "sentence": "She bought local crafts as souvenirs.",
+  "translation": "Cô ấy mua đồ thủ công địa phương làm quà lưu niệm."
+}, {
+  "id": "travel_26",
+  "deck": "travel",
+  "pos": "n",
+  "word": "scenery",
+  "ipa": "/ˈsiːnəri/",
+  "meaning": "phong cảnh",
+  "sentence": "Enjoy the mountain scenery from the train.",
+  "translation": "Ngắm nhìn phong cảnh núi non từ trên tàu."
+}, {
+  "id": "travel_27",
+  "deck": "travel",
+  "pos": "v",
+  "word": "book",
+  "ipa": "/bʊk/",
+  "meaning": "đặt vé, đặt phòng",
+  "sentence": "Book early to get the best hotel rates.",
+  "translation": "Đặt sớm để có giá khách sạn tốt nhất."
+}, {
+  "id": "travel_28",
+  "deck": "travel",
+  "pos": "n",
+  "word": "embassy",
+  "ipa": "/ˈembəsi/",
+  "meaning": "đại sứ quán",
+  "sentence": "Contact the embassy if you lose your passport.",
+  "translation": "Liên hệ đại sứ quán nếu bạn làm mất hộ chiếu."
+}, {
+  "id": "travel_29",
+  "deck": "travel",
+  "pos": "n",
+  "word": "business trip",
+  "ipa": "/ˈbɪznəs trɪp/",
+  "meaning": "chuyến công tác",
+  "sentence": "She is away on a business trip to Seoul.",
+  "translation": "Cô ấy đang đi công tác ở Seoul."
+}, {
+  "id": "travel_30",
+  "deck": "travel",
+  "pos": "n",
+  "word": "mileage",
+  "ipa": "/ˈmaɪlɪdʒ/",
+  "meaning": "số dặm bay tích lũy",
+  "sentence": "Earn frequent-flyer mileage on every trip.",
+  "translation": "Tích lũy dặm bay khách hàng thân thiết mỗi chuyến."
+},
+// Nhà hàng & khách sạn (25 từ)
+{
+  "id": "hospitality_1",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "menu",
+  "ipa": "/ˈmenjuː/",
+  "meaning": "thực đơn",
+  "sentence": "May we see the dessert menu, please?",
+  "translation": "Cho chúng tôi xem thực đơn tráng miệng nhé?"
+}, {
+  "id": "hospitality_2",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "reservation",
+  "ipa": "/ˌrezərˈveɪʃən/",
+  "meaning": "đặt bàn / đặt phòng",
+  "sentence": "I made a dinner reservation for 7 PM.",
+  "translation": "Tôi đã đặt bàn ăn tối lúc 7 giờ."
+}, {
+  "id": "hospitality_3",
+  "deck": "hospitality",
+  "pos": "adj",
+  "word": "complimentary",
+  "ipa": "/ˌkɑːmplɪˈmentri/",
+  "meaning": "miễn phí (tặng kèm)",
+  "sentence": "Guests enjoy complimentary breakfast daily.",
+  "translation": "Khách được phục vụ bữa sáng miễn phí hằng ngày."
+}, {
+  "id": "hospitality_4",
+  "deck": "hospitality",
+  "pos": "n/v",
+  "word": "tip",
+  "ipa": "/tɪp/",
+  "meaning": "tiền boa / boa thêm",
+  "sentence": "We left a generous tip for the friendly waiter.",
+  "translation": "Chúng tôi để lại tiền boa hậu hĩnh cho phục vụ."
+}, {
+  "id": "hospitality_5",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "appetizer",
+  "ipa": "/ˈæpɪtaɪzər/",
+  "meaning": "món khai vị",
+  "sentence": "Let us order spring rolls as an appetizer.",
+  "translation": "Hãy gọi chả giò làm món khai vị nhé."
+}, {
+  "id": "hospitality_6",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "main course",
+  "ipa": "/meɪn kɔːrs/",
+  "meaning": "món chính",
+  "sentence": "Grilled salmon is my favorite main course.",
+  "translation": "Cá hồi nướng là món chính yêu thích của tôi."
+}, {
+  "id": "hospitality_7",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "dessert",
+  "ipa": "/dɪˈzɜːrt/",
+  "meaning": "món tráng miệng",
+  "sentence": "Would you like coffee or cake for dessert?",
+  "translation": "Bạn muốn dùng cà phê hay bánh cho món tráng miệng?"
+}, {
+  "id": "hospitality_8",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "beverage",
+  "ipa": "/ˈbevərɪdʒ/",
+  "meaning": "đồ uống",
+  "sentence": "Cold beverages are served at the poolside bar.",
+  "translation": "Đồ uống lạnh được phục vụ tại quầy bar hồ bơi."
+}, {
+  "id": "hospitality_9",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "waiter",
+  "ipa": "/ˈweɪtər/",
+  "meaning": "nhân viên phục vụ bàn",
+  "sentence": "The waiter brought fresh water right away.",
+  "translation": "Nhân viên phục vụ mang nước lọc ra ngay."
+}, {
+  "id": "hospitality_10",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "chef",
+  "ipa": "/ʃef/",
+  "meaning": "đầu bếp trưởng",
+  "sentence": "The head chef creates a new special daily.",
+  "translation": "Bếp trưởng sáng tạo món đặc biệt mới mỗi ngày."
+}, {
+  "id": "hospitality_11",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "bill",
+  "ipa": "/bɪl/",
+  "meaning": "hóa đơn tính tiền",
+  "sentence": "Excuse me, could we have the bill, please?",
+  "translation": "Xin lỗi, cho chúng tôi xin hóa đơn tính tiền ạ?"
+}, {
+  "id": "hospitality_12",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "concierge",
+  "ipa": "/ˌkɑːnsiˈerʒ/",
+  "meaning": "nhân viên hỗ trợ khách sạn",
+  "sentence": "Ask the concierge to book theatre tickets.",
+  "translation": "Nhờ nhân viên hỗ trợ đặt vé xem kịch."
+}, {
+  "id": "hospitality_13",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "lobby",
+  "ipa": "/ˈlɑːbi/",
+  "meaning": "sảnh khách sạn",
+  "sentence": "Meet me in the hotel lobby at 8 AM.",
+  "translation": "Gặp tôi ở sảnh khách sạn lúc 8 giờ sáng."
+}, {
+  "id": "hospitality_14",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "housekeeping",
+  "ipa": "/ˈhaʊskiːpɪŋ/",
+  "meaning": "bộ phận buồng phòng",
+  "sentence": "Call housekeeping for extra fresh towels.",
+  "translation": "Gọi buồng phòng để xin thêm khăn sạch."
+}, {
+  "id": "hospitality_15",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "suite",
+  "ipa": "/swiːt/",
+  "meaning": "phòng hạng sang",
+  "sentence": "The VIP guests stayed in the ocean-view suite.",
+  "translation": "Khách VIP ở trong phòng hạng sang hướng biển."
+}, {
+  "id": "hospitality_16",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "vacancy",
+  "ipa": "/ˈveɪkənsi/",
+  "meaning": "phòng trống",
+  "sentence": "Do you have any vacancies for tonight?",
+  "translation": "Tối nay khách sạn còn phòng trống nào không?"
+}, {
+  "id": "hospitality_17",
+  "deck": "hospitality",
+  "pos": "phr",
+  "word": "check-in",
+  "ipa": "/ˈtʃek ɪn/",
+  "meaning": "nhận phòng",
+  "sentence": "Check-in time begins at 2:00 PM.",
+  "translation": "Giờ nhận phòng bắt đầu từ 2 giờ chiều."
+}, {
+  "id": "hospitality_18",
+  "deck": "hospitality",
+  "pos": "phr",
+  "word": "check-out",
+  "ipa": "/ˈtʃek aʊt/",
+  "meaning": "trả phòng",
+  "sentence": "Late check-out is available until 1 PM.",
+  "translation": "Trả phòng muộn được hỗ trợ tới 1 giờ chiều."
+}, {
+  "id": "hospitality_19",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "buffet",
+  "ipa": "/bəˈfeɪ/",
+  "meaning": "tiệc tự chọn (buffet)",
+  "sentence": "The morning buffet offers Asian and Western food.",
+  "translation": "Buffet sáng phục vụ món Á và món Âu."
+}, {
+  "id": "hospitality_20",
+  "deck": "hospitality",
+  "pos": "adj",
+  "word": "vegetarian",
+  "ipa": "/ˌvedʒəˈteriən/",
+  "meaning": "chay (dành cho người ăn chay)",
+  "sentence": "Do you have vegetarian options on the menu?",
+  "translation": "Thực đơn có món chay không ạ?"
+}, {
+  "id": "hospitality_21",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "allergy",
+  "ipa": "/ˈælərdʒi/",
+  "meaning": "dị ứng thực phẩm",
+  "sentence": "Tell the server if you have a nut allergy.",
+  "translation": "Báo cho phục vụ nếu bạn bị dị ứng các loại hạt."
+}, {
+  "id": "hospitality_22",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "room service",
+  "ipa": "/ruːm ˈsɜːrvɪs/",
+  "meaning": "dịch vụ phục vụ tại phòng",
+  "sentence": "We ordered room service late at night.",
+  "translation": "Chúng tôi gọi đồ ăn tận phòng vào đêm muộn."
+}, {
+  "id": "hospitality_23",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "hospitality",
+  "ipa": "/ˌhɑːspɪˈtæləti/",
+  "meaning": "lòng hiếu khách, ngành dịch vụ",
+  "sentence": "The staff are famous for warm hospitality.",
+  "translation": "Nhân viên nổi tiếng vì sự hiếu khách nồng hậu."
+}, {
+  "id": "hospitality_24",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "utensils",
+  "ipa": "/juːˈtensəlz/",
+  "meaning": "dụng cụ ăn uống",
+  "sentence": "Place clean forks and spoons with the utensils.",
+  "translation": "Đặt nĩa và thìa sạch cùng bộ dụng cụ ăn."
+}, {
+  "id": "hospitality_25",
+  "deck": "hospitality",
+  "pos": "n",
+  "word": "napkin",
+  "ipa": "/ˈnæpkɪn/",
+  "meaning": "khăn ăn",
+  "sentence": "Put a folded napkin beside each plate.",
+  "translation": "Đặt một chiếc khăn ăn gấp gọn cạnh mỗi đĩa."
+},
+// Bất động sản & cho thuê (25 từ)
+{
+  "id": "realestate_1",
+  "deck": "realestate",
+  "pos": "n/v",
+  "word": "lease",
+  "ipa": "/liːs/",
+  "meaning": "hợp đồng thuê / cho thuê",
+  "sentence": "We signed a two-year office lease.",
+  "translation": "Chúng tôi đã ký hợp đồng thuê văn phòng 2 năm."
+}, {
+  "id": "realestate_2",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "tenant",
+  "ipa": "/ˈtenənt/",
+  "meaning": "người thuê nhà",
+  "sentence": "Tenants must pay rent by the fifth of the month.",
+  "translation": "Người thuê nhà phải trả tiền thuê trước ngày 5 hằng tháng."
+}, {
+  "id": "realestate_3",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "landlord",
+  "ipa": "/ˈlændlɔːrd/",
+  "meaning": "chủ nhà, chủ đất",
+  "sentence": "The landlord agreed to repaint the living room.",
+  "translation": "Chủ nhà đồng ý sơn lại phòng khách."
+}, {
+  "id": "realestate_4",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "property",
+  "ipa": "/ˈprɑːpərti/",
+  "meaning": "bất động sản, tài sản",
+  "sentence": "Commercial property prices rose this year.",
+  "translation": "Giá bất động sản thương mại đã tăng năm nay."
+}, {
+  "id": "realestate_5",
+  "deck": "realestate",
+  "pos": "v",
+  "word": "renovate",
+  "ipa": "/ˈrenəveɪt/",
+  "meaning": "cải tạo, tu sửa",
+  "sentence": "They plan to renovate the old storefront.",
+  "translation": "Họ dự định cải tạo mặt tiền cửa hàng cũ."
+}, {
+  "id": "realestate_6",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "rent",
+  "ipa": "/rent/",
+  "meaning": "tiền thuê nhà",
+  "sentence": "Monthly rent includes water and parking.",
+  "translation": "Tiền thuê hằng tháng đã gồm tiền nước và gửi xe."
+}, {
+  "id": "realestate_7",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "security deposit",
+  "ipa": "/sɪˈkjʊrəti dɪˈpɑːzɪt/",
+  "meaning": "tiền đặt cọc thuê nhà",
+  "sentence": "The security deposit equals one month’s rent.",
+  "translation": "Tiền đặt cọc bằng một tháng tiền thuê."
+}, {
+  "id": "realestate_8",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "utilities",
+  "ipa": "/juːˈtɪlətiz/",
+  "meaning": "tiền điện nước, tiện ích",
+  "sentence": "Tenants pay for electricity and other utilities.",
+  "translation": "Người thuê tự trả tiền điện và các tiện ích khác."
+}, {
+  "id": "realestate_9",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "mortgage",
+  "ipa": "/ˈmɔːrɡɪdʒ/",
+  "meaning": "khoản vay mua nhà",
+  "sentence": "They took out a 20-year mortgage.",
+  "translation": "Họ vay thế chấp mua nhà kỳ hạn 20 năm."
+}, {
+  "id": "realestate_10",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "real estate agent",
+  "ipa": "/rɪəl ɪˈsteɪt ˈeɪdʒənt/",
+  "meaning": "môi giới bất động sản",
+  "sentence": "The real estate agent showed us three apartments.",
+  "translation": "Nhân viên môi giới dẫn chúng tôi xem 3 căn hộ."
+}, {
+  "id": "realestate_11",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "apartment",
+  "ipa": "/əˈpɑːrtmənt/",
+  "meaning": "căn hộ chung cư",
+  "sentence": "We rented a sunny two-bedroom apartment.",
+  "translation": "Chúng tôi thuê một căn hộ 2 phòng ngủ đầy nắng."
+}, {
+  "id": "realestate_12",
+  "deck": "realestate",
+  "pos": "adj",
+  "word": "furnished",
+  "ipa": "/ˈfɜːrnɪʃt/",
+  "meaning": "đã có sẵn nội thất",
+  "sentence": "Is the studio apartment fully furnished?",
+  "translation": "Căn hộ studio đã có đầy đủ nội thất chưa?"
+}, {
+  "id": "realestate_13",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "maintenance",
+  "ipa": "/ˈmeɪntənəns/",
+  "meaning": "bảo trì",
+  "sentence": "Call maintenance to fix the leaking pipe.",
+  "translation": "Gọi bộ phận bảo trì đến sửa ống nước bị rò."
+}, {
+  "id": "realestate_14",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "inspection",
+  "ipa": "/ɪnˈspekʃən/",
+  "meaning": "kiểm tra hiện trạng",
+  "sentence": "Schedule a home inspection before buying.",
+  "translation": "Đặt lịch kiểm tra hiện trạng nhà trước khi mua."
+}, {
+  "id": "realestate_15",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "premises",
+  "ipa": "/ˈpremɪsɪz/",
+  "meaning": "khuôn viên, mặt bằng",
+  "sentence": "Smoking is prohibited on the premises.",
+  "translation": "Cấm hút thuốc trong khuôn viên tòa nhà."
+}, {
+  "id": "realestate_16",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "sublease",
+  "ipa": "/ˈsʌbliːs/",
+  "meaning": "cho thuê lại",
+  "sentence": "Ask the landlord before you sublease a room.",
+  "translation": "Hỏi chủ nhà trước khi bạn cho thuê lại phòng."
+}, {
+  "id": "realestate_17",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "square footage",
+  "ipa": "/skwer ˈfʊtɪdʒ/",
+  "meaning": "diện tích (theo foot vuông)",
+  "sentence": "Check the total square footage of the office.",
+  "translation": "Kiểm tra tổng diện tích của văn phòng."
+}, {
+  "id": "realestate_18",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "neighborhood",
+  "ipa": "/ˈneɪbərhʊd/",
+  "meaning": "khu dân cư, hàng xóm",
+  "sentence": "The house is in a quiet neighborhood.",
+  "translation": "Ngôi nhà nằm trong một khu dân cư yên tĩnh."
+}, {
+  "id": "realestate_19",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "zoning",
+  "ipa": "/ˈzoʊnɪŋ/",
+  "meaning": "quy hoạch phân khu",
+  "sentence": "Check city zoning laws before opening a shop.",
+  "translation": "Kiểm tra luật quy hoạch thành phố trước khi mở tiệm."
+}, {
+  "id": "realestate_20",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "appraisal",
+  "ipa": "/əˈpreɪzəl/",
+  "meaning": "định giá tài sản",
+  "sentence": "The bank ordered an appraisal of the building.",
+  "translation": "Ngân hàng yêu cầu định giá tòa nhà."
+}, {
+  "id": "realestate_21",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "eviction",
+  "ipa": "/ɪˈvɪkʃən/",
+  "meaning": "sự trục xuất người thuê",
+  "sentence": "Unpaid rent can lead to eviction.",
+  "translation": "Không trả tiền thuê có thể dẫn đến bị đuổi khỏi nhà."
+}, {
+  "id": "realestate_22",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "deed",
+  "ipa": "/diːd/",
+  "meaning": "chứng thư sở hữu (sổ đỏ)",
+  "sentence": "Keep the property deed in a bank safe.",
+  "translation": "Giữ giấy tờ sở hữu nhà đất trong két ngân hàng."
+}, {
+  "id": "realestate_23",
+  "deck": "realestate",
+  "pos": "adj",
+  "word": "vacant",
+  "ipa": "/ˈveɪkənt/",
+  "meaning": "đang bỏ trống",
+  "sentence": "Two retail units on the ground floor are vacant.",
+  "translation": "Hai mặt bằng bán lẻ ở tầng trệt đang trống."
+}, {
+  "id": "realestate_24",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "facility",
+  "ipa": "/fəˈsɪləti/",
+  "meaning": "cơ sở vật chất, tiện nghi",
+  "sentence": "The building offers modern gym facilities.",
+  "translation": "Tòa nhà cung cấp tiện nghi phòng gym hiện đại."
+}, {
+  "id": "realestate_25",
+  "deck": "realestate",
+  "pos": "n",
+  "word": "relocate",
+  "ipa": "/ˌriːˈloʊkeɪt/",
+  "meaning": "chuyển địa điểm",
+  "sentence": "Our headquarters will relocate next spring.",
+  "translation": "Trụ sở chính của chúng tôi sẽ chuyển địa điểm vào mùa xuân tới."
+},
+// Sản xuất & nhà máy (30 từ)
+{
+  "id": "manufacturing_1",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "assembly line",
+  "ipa": "/əˈsembli laɪn/",
+  "meaning": "dây chuyền lắp ráp",
+  "sentence": "Robots speed up work on the assembly line.",
+  "translation": "Robot đẩy nhanh công việc trên dây chuyền lắp ráp."
+}, {
+  "id": "manufacturing_2",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "machinery",
+  "ipa": "/məˈʃiːnəri/",
+  "meaning": "máy móc thiết bị",
+  "sentence": "Inspect heavy machinery before every shift.",
+  "translation": "Kiểm tra máy móc nặng trước mỗi ca làm."
+}, {
+  "id": "manufacturing_3",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "inspection",
+  "ipa": "/ɪnˈspekʃən/",
+  "meaning": "sự kiểm tra, thanh tra",
+  "sentence": "Every batch passes a strict quality inspection.",
+  "translation": "Mỗi lô hàng đều qua khâu kiểm tra chất lượng nghiêm ngặt."
+}, {
+  "id": "manufacturing_4",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "defect",
+  "ipa": "/ˈdiːfekt/",
+  "meaning": "lỗi sản phẩm, khuyết tật",
+  "sentence": "Return any unit showing a manufacturing defect.",
+  "translation": "Trả lại bất kỳ sản phẩm nào có lỗi sản xuất."
+}, {
+  "id": "manufacturing_5",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "factory",
+  "ipa": "/ˈfæktəri/",
+  "meaning": "nhà máy",
+  "sentence": "The factory operates twenty-four hours a day.",
+  "translation": "Nhà máy vận hành 24 giờ mỗi ngày."
+}, {
+  "id": "manufacturing_6",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "output",
+  "ipa": "/ˈaʊtpʊt/",
+  "meaning": "sản lượng đầu ra",
+  "sentence": "Daily output rose by 12 percent this month.",
+  "translation": "Sản lượng hằng ngày tăng 12% trong tháng này."
+}, {
+  "id": "manufacturing_7",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "raw material",
+  "ipa": "/rɔː məˈtɪriəl/",
+  "meaning": "nguyên liệu thô",
+  "sentence": "Store raw materials in a dry area.",
+  "translation": "Bảo quản nguyên liệu thô ở khu vực khô ráo."
+}, {
+  "id": "manufacturing_8",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "quality control",
+  "ipa": "/ˈkwɑːləti kənˈtroʊl/",
+  "meaning": "kiểm soát chất lượng",
+  "sentence": "Quality control rejects damaged parts.",
+  "translation": "Bộ phận kiểm soát chất lượng loại bỏ linh kiện hỏng."
+}, {
+  "id": "manufacturing_9",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "manufacture",
+  "ipa": "/ˌmænjuˈfæktʃər/",
+  "meaning": "sản xuất, chế tạo",
+  "sentence": "This plant manufactures electric motors.",
+  "translation": "Nhà máy này sản xuất động cơ điện."
+}, {
+  "id": "manufacturing_10",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "assemble",
+  "ipa": "/əˈsembəl/",
+  "meaning": "lắp ráp",
+  "sentence": "Technicians assemble the parts with precision.",
+  "translation": "Kỹ thuật viên lắp ráp các bộ phận một cách chính xác."
+}, {
+  "id": "manufacturing_11",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "operate",
+  "ipa": "/ˈɑːpəreɪt/",
+  "meaning": "vận hành",
+  "sentence": "Only trained staff may operate this press.",
+  "translation": "Chỉ nhân viên đã đào tạo mới được vận hành máy ép này."
+}, {
+  "id": "manufacturing_12",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "shift",
+  "ipa": "/ʃɪft/",
+  "meaning": "ca làm việc",
+  "sentence": "The night shift begins at 10:00 PM.",
+  "translation": "Ca đêm bắt đầu lúc 10 giờ tối."
+}, {
+  "id": "manufacturing_13",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "component",
+  "ipa": "/kəmˈpoʊnənt/",
+  "meaning": "linh kiện, thành phần",
+  "sentence": "Each electronic component is tested individually.",
+  "translation": "Mỗi linh kiện điện tử được kiểm tra riêng lẻ."
+}, {
+  "id": "manufacturing_14",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "prototype",
+  "ipa": "/ˈproʊtətaɪp/",
+  "meaning": "mẫu thử nghiệm",
+  "sentence": "Engineers built a working prototype in two weeks.",
+  "translation": "Các kỹ sư đã tạo mẫu thử nghiệm hoạt động trong 2 tuần."
+}, {
+  "id": "manufacturing_15",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "automate",
+  "ipa": "/ˈɔːtəmeɪt/",
+  "meaning": "tự động hóa",
+  "sentence": "We automated the packaging process.",
+  "translation": "Chúng tôi đã tự động hóa quy trình đóng gói."
+}, {
+  "id": "manufacturing_16",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "plant",
+  "ipa": "/plænt/",
+  "meaning": "nhà máy, xí nghiệp",
+  "sentence": "The new manufacturing plant opens in July.",
+  "translation": "Nhà máy sản xuất mới khai trương vào tháng 7."
+}, {
+  "id": "manufacturing_17",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "supervisor",
+  "ipa": "/ˈsuːpərvaɪzər/",
+  "meaning": "đốc công, giám sát xưởng",
+  "sentence": "Report machine noise to the floor supervisor.",
+  "translation": "Báo tiếng ồn máy móc cho giám sát xưởng."
+}, {
+  "id": "manufacturing_18",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "calibrate",
+  "ipa": "/ˈkælɪbreɪt/",
+  "meaning": "hiệu chuẩn (máy đo)",
+  "sentence": "Calibrate the sensors every Monday morning.",
+  "translation": "Hiệu chuẩn các cảm biến vào mỗi sáng thứ Hai."
+}, {
+  "id": "manufacturing_19",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "conveyor belt",
+  "ipa": "/kənˈveɪər belt/",
+  "meaning": "băng chuyền",
+  "sentence": "Bottles move smoothly along the conveyor belt.",
+  "translation": "Chai lọ di chuyển trơn tru dọc theo băng chuyền."
+}, {
+  "id": "manufacturing_20",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "batch",
+  "ipa": "/bætʃ/",
+  "meaning": "mẻ hàng, lô sản xuất",
+  "sentence": "Check the expiry date on this batch.",
+  "translation": "Kiểm tra hạn sử dụng trên lô hàng này."
+}, {
+  "id": "manufacturing_21",
+  "deck": "manufacturing",
+  "pos": "adj",
+  "word": "durable",
+  "ipa": "/ˈdʊrəbəl/",
+  "meaning": "bền bỉ",
+  "sentence": "Steel frames make the tool more durable.",
+  "translation": "Khung thép giúp dụng cụ bền bỉ hơn."
+}, {
+  "id": "manufacturing_22",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "overhaul",
+  "ipa": "/ˈoʊvərhɔːl/",
+  "meaning": "đại tu, bảo dưỡng lớn",
+  "sentence": "We overhaul the main generator once a year.",
+  "translation": "Chúng tôi đại tu máy phát điện chính mỗi năm một lần."
+}, {
+  "id": "manufacturing_23",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "downtime",
+  "ipa": "/ˈdaʊntaɪm/",
+  "meaning": "thời gian ngừng máy",
+  "sentence": "Preventive care reduces costly downtime.",
+  "translation": "Bảo dưỡng phòng ngừa giúp giảm thời gian ngừng máy."
+}, {
+  "id": "manufacturing_24",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "spare part",
+  "ipa": "/sper pɑːrt/",
+  "meaning": "phụ tùng thay thế",
+  "sentence": "Keep essential spare parts in stock.",
+  "translation": "Luôn dự trữ các phụ tùng thay thế thiết yếu."
+}, {
+  "id": "manufacturing_25",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "workshop",
+  "ipa": "/ˈwɜːrkʃɑːp/",
+  "meaning": "xưởng sản xuất",
+  "sentence": "Safety goggles are mandatory in the workshop.",
+  "translation": "Kính bảo hộ là bắt buộc trong xưởng."
+}, {
+  "id": "manufacturing_26",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "specification",
+  "ipa": "/ˌspesɪfɪˈkeɪʃən/",
+  "meaning": "thông số kỹ thuật",
+  "sentence": "Verify every part meets technical specifications.",
+  "translation": "Xác minh từng chi tiết đạt đúng thông số kỹ thuật."
+}, {
+  "id": "manufacturing_27",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "capacity",
+  "ipa": "/kəˈpæsəti/",
+  "meaning": "công suất, sức chứa",
+  "sentence": "The plant is running at full capacity.",
+  "translation": "Nhà máy đang chạy hết công suất."
+}, {
+  "id": "manufacturing_28",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "efficiency",
+  "ipa": "/ɪˈfɪʃənsi/",
+  "meaning": "hiệu suất",
+  "sentence": "New software boosted production efficiency.",
+  "translation": "Phần mềm mới đã tăng hiệu suất sản xuất."
+}, {
+  "id": "manufacturing_29",
+  "deck": "manufacturing",
+  "pos": "v",
+  "word": "discard",
+  "ipa": "/dɪˈskɑːrd/",
+  "meaning": "loại bỏ, vứt bỏ",
+  "sentence": "Discard any cracked plastic containers.",
+  "translation": "Loại bỏ mọi hộp nhựa bị nứt."
+}, {
+  "id": "manufacturing_30",
+  "deck": "manufacturing",
+  "pos": "n",
+  "word": "blueprint",
+  "ipa": "/ˈbluːprɪnt/",
+  "meaning": "bản vẽ thiết kế",
+  "sentence": "Engineers reviewed the machine blueprint.",
+  "translation": "Các kỹ sư đã xem xét bản vẽ thiết kế máy."
+},
+// Công nghệ & máy tính (25 từ)
+{
+  "id": "tech_1",
+  "deck": "tech",
+  "pos": "n",
+  "word": "software",
+  "ipa": "/ˈsɔːftwer/",
+  "meaning": "phần mềm",
+  "sentence": "Update the accounting software regularly.",
+  "translation": "Cập nhật phần mềm kế toán thường xuyên."
+}, {
+  "id": "tech_2",
+  "deck": "tech",
+  "pos": "v/n",
+  "word": "upgrade",
+  "ipa": "/ˈʌpɡreɪd/",
+  "meaning": "nâng cấp",
+  "sentence": "It is time to upgrade our server hardware.",
+  "translation": "Đã đến lúc nâng cấp phần cứng máy chủ."
+}, {
+  "id": "tech_3",
+  "deck": "tech",
+  "pos": "v",
+  "word": "install",
+  "ipa": "/ɪnˈstɔːl/",
+  "meaning": "cài đặt",
+  "sentence": "Install the latest security patch tonight.",
+  "translation": "Cài đặt bản vá bảo mật mới nhất tối nay."
+}, {
+  "id": "tech_4",
+  "deck": "tech",
+  "pos": "n",
+  "word": "network",
+  "ipa": "/ˈnetwɜːrk/",
+  "meaning": "mạng lưới, hệ thống mạng",
+  "sentence": "The office Wi-Fi network is fast and stable.",
+  "translation": "Mạng Wi-Fi văn phòng nhanh và ổn định."
+}, {
+  "id": "tech_5",
+  "deck": "tech",
+  "pos": "n/v",
+  "word": "backup",
+  "ipa": "/ˈbækʌp/",
+  "meaning": "sao lưu dữ liệu",
+  "sentence": "Run a cloud backup every evening.",
+  "translation": "Chạy sao lưu đám mây vào mỗi buổi tối."
+}, {
+  "id": "tech_6",
+  "deck": "tech",
+  "pos": "n",
+  "word": "hardware",
+  "ipa": "/ˈhɑːrdwer/",
+  "meaning": "phần cứng",
+  "sentence": "IT replaces outdated hardware every four years.",
+  "translation": "Bộ phận IT thay phần cứng lỗi thời mỗi 4 năm."
+}, {
+  "id": "tech_7",
+  "deck": "tech",
+  "pos": "n",
+  "word": "database",
+  "ipa": "/ˈdeɪtəbeɪs/",
+  "meaning": "cơ sở dữ liệu",
+  "sentence": "All customer records are saved in the database.",
+  "translation": "Mọi hồ sơ khách hàng được lưu trong cơ sở dữ liệu."
+}, {
+  "id": "tech_8",
+  "deck": "tech",
+  "pos": "n",
+  "word": "password",
+  "ipa": "/ˈpæswɜːrd/",
+  "meaning": "mật khẩu",
+  "sentence": "Use a strong password with letters and numbers.",
+  "translation": "Dùng mật khẩu mạnh gồm cả chữ và số."
+}, {
+  "id": "tech_9",
+  "deck": "tech",
+  "pos": "n",
+  "word": "server",
+  "ipa": "/ˈsɜːrvər/",
+  "meaning": "máy chủ",
+  "sentence": "The web server will undergo maintenance at 2 AM.",
+  "translation": "Máy chủ web sẽ bảo trì lúc 2 giờ sáng."
+}, {
+  "id": "tech_10",
+  "deck": "tech",
+  "pos": "n",
+  "word": "cloud",
+  "ipa": "/klaʊd/",
+  "meaning": "điện toán đám mây",
+  "sentence": "Share project files easily via the cloud.",
+  "translation": "Chia sẻ tệp dự án dễ dàng qua đám mây."
+}, {
+  "id": "tech_11",
+  "deck": "tech",
+  "pos": "v",
+  "word": "download",
+  "ipa": "/ˈdaʊnloʊd/",
+  "meaning": "tải xuống",
+  "sentence": "Download the PDF manual from our site.",
+  "translation": "Tải xuống tài liệu PDF từ trang web của chúng tôi."
+}, {
+  "id": "tech_12",
+  "deck": "tech",
+  "pos": "v",
+  "word": "upload",
+  "ipa": "/ˈʌploʊd/",
+  "meaning": "tải lên",
+  "sentence": "Upload the presentation slides before noon.",
+  "translation": "Tải lên slide thuyết trình trước buổi trưa."
+}, {
+  "id": "tech_13",
+  "deck": "tech",
+  "pos": "n",
+  "word": "glitch",
+  "ipa": "/ɡlɪtʃ/",
+  "meaning": "lỗi kỹ thuật nhỏ",
+  "sentence": "A minor software glitch delayed checkout.",
+  "translation": "Một lỗi phần mềm nhỏ làm chậm khâu thanh toán."
+}, {
+  "id": "tech_14",
+  "deck": "tech",
+  "pos": "n",
+  "word": "cybersecurity",
+  "ipa": "/ˌsaɪbərsɪˈkjʊrəti/",
+  "meaning": "an ninh mạng",
+  "sentence": "Cybersecurity training protects company data.",
+  "translation": "Đào tạo an ninh mạng giúp bảo vệ dữ liệu công ty."
+}, {
+  "id": "tech_15",
+  "deck": "tech",
+  "pos": "n",
+  "word": "firewall",
+  "ipa": "/ˈfaɪərwɔːl/",
+  "meaning": "tường lửa",
+  "sentence": "The firewall blocks suspicious traffic.",
+  "translation": "Tường lửa chặn lưu lượng đáng ngờ."
+}, {
+  "id": "tech_16",
+  "deck": "tech",
+  "pos": "n",
+  "word": "browser",
+  "ipa": "/ˈbraʊzər/",
+  "meaning": "trình duyệt web",
+  "sentence": "Refresh your browser to see the latest page.",
+  "translation": "Làm mới trình duyệt để xem trang mới nhất."
+}, {
+  "id": "tech_17",
+  "deck": "tech",
+  "pos": "n",
+  "word": "device",
+  "ipa": "/dɪˈvaɪs/",
+  "meaning": "thiết bị",
+  "sentence": "This app syncs across every mobile device.",
+  "translation": "Ứng dụng này đồng bộ trên mọi thiết bị di động."
+}, {
+  "id": "tech_18",
+  "deck": "tech",
+  "pos": "adj",
+  "word": "wireless",
+  "ipa": "/ˈwaɪərləs/",
+  "meaning": "không dây",
+  "sentence": "Connect the wireless keyboard via Bluetooth.",
+  "translation": "Kết nối bàn phím không dây qua Bluetooth."
+}, {
+  "id": "tech_19",
+  "deck": "tech",
+  "pos": "n",
+  "word": "bandwidth",
+  "ipa": "/ˈbændwɪdθ/",
+  "meaning": "băng thông",
+  "sentence": "Video calls require reliable bandwidth.",
+  "translation": "Cuộc gọi video cần băng thông ổn định."
+}, {
+  "id": "tech_20",
+  "deck": "tech",
+  "pos": "v",
+  "word": "troubleshoot",
+  "ipa": "/ˈtrʌbəlʃuːt/",
+  "meaning": "khắc phục sự cố",
+  "sentence": "The help desk helped troubleshoot the error.",
+  "translation": "Bộ phận hỗ trợ đã giúp khắc phục lỗi."
+}, {
+  "id": "tech_21",
+  "deck": "tech",
+  "pos": "n",
+  "word": "interface",
+  "ipa": "/ˈɪntərfeɪs/",
+  "meaning": "giao diện",
+  "sentence": "The new user interface is clean and intuitive.",
+  "translation": "Giao diện người dùng mới gọn gàng và trực quan."
+}, {
+  "id": "tech_22",
+  "deck": "tech",
+  "pos": "v",
+  "word": "encrypt",
+  "ipa": "/ɪnˈkrɪpt/",
+  "meaning": "mã hóa",
+  "sentence": "Encrypt sensitive files before emailing them.",
+  "translation": "Mã hóa các tệp nhạy cảm trước khi gửi email."
+}, {
+  "id": "tech_23",
+  "deck": "tech",
+  "pos": "v",
+  "word": "sync",
+  "ipa": "/sɪŋk/",
+  "meaning": "đồng bộ hóa",
+  "sentence": "Sync your calendar across phone and laptop.",
+  "translation": "Đồng bộ lịch của bạn giữa điện thoại và laptop."
+}, {
+  "id": "tech_24",
+  "deck": "tech",
+  "pos": "n",
+  "word": "bug",
+  "ipa": "/bʌɡ/",
+  "meaning": "lỗi lập trình",
+  "sentence": "Developers fixed the login bug yesterday.",
+  "translation": "Lập trình viên đã sửa lỗi đăng nhập hôm qua."
+}, {
+  "id": "tech_25",
+  "deck": "tech",
+  "pos": "n",
+  "word": "algorithm",
+  "ipa": "/ˈælɡərɪðəm/",
+  "meaning": "thuật toán",
+  "sentence": "The search algorithm ranks relevant words first.",
+  "translation": "Thuật toán tìm kiếm xếp các từ liên quan lên đầu."
+},
+// Marketing & quảng cáo (30 từ)
+{
+  "id": "marketing_1",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "campaign",
+  "ipa": "/kæmˈpeɪn/",
+  "meaning": "chiến dịch quảng cáo",
+  "sentence": "Our summer ad campaign boosted online traffic.",
+  "translation": "Chiến dịch quảng cáo mùa hè đã tăng lượt truy cập."
+}, {
+  "id": "marketing_2",
+  "deck": "marketing",
+  "pos": "v/n",
+  "word": "launch",
+  "ipa": "/lɔːntʃ/",
+  "meaning": "ra mắt sản phẩm",
+  "sentence": "They will launch the new app next Monday.",
+  "translation": "Họ sẽ ra mắt ứng dụng mới vào thứ Hai tới."
+}, {
+  "id": "marketing_3",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "promotion",
+  "ipa": "/prəˈmoʊʃən/",
+  "meaning": "khuyến mãi, quảng bá",
+  "sentence": "Buy one get one free is our weekend promotion.",
+  "translation": "Mua một tặng một là khuyến mãi cuối tuần của chúng tôi."
+}, {
+  "id": "marketing_4",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "survey",
+  "ipa": "/ˈsɜːrveɪ/",
+  "meaning": "cuộc khảo sát",
+  "sentence": "Complete this short survey to help us improve.",
+  "translation": "Hoàn thành khảo sát ngắn này để giúp chúng tôi cải thiện."
+}, {
+  "id": "marketing_5",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "brand",
+  "ipa": "/brænd/",
+  "meaning": "thương hiệu",
+  "sentence": "Consistent quality builds a trusted brand.",
+  "translation": "Chất lượng ổn định xây dựng nên thương hiệu uy tín."
+}, {
+  "id": "marketing_6",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "target audience",
+  "ipa": "/ˈtɑːrɡɪt ˈɔːdiəns/",
+  "meaning": "khách hàng mục tiêu",
+  "sentence": "Define your target audience before writing ads.",
+  "translation": "Xác định khách hàng mục tiêu trước khi viết quảng cáo."
+}, {
+  "id": "marketing_7",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "slogan",
+  "ipa": "/ˈsloʊɡən/",
+  "meaning": "khẩu hiệu",
+  "sentence": "A catchy slogan helps customers remember you.",
+  "translation": "Một khẩu hiệu dễ nhớ giúp khách hàng nhớ đến bạn."
+}, {
+  "id": "marketing_8",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "advertisement",
+  "ipa": "/ˌædvərˈtaɪzmənt/",
+  "meaning": "mẩu quảng cáo",
+  "sentence": "Place an advertisement in the local paper.",
+  "translation": "Đăng một mẩu quảng cáo trên báo địa phương."
+}, {
+  "id": "marketing_9",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "sponsor",
+  "ipa": "/ˈspɑːnsər/",
+  "meaning": "nhà tài trợ",
+  "sentence": "Three tech companies sponsored the event.",
+  "translation": "Ba công ty công nghệ đã tài trợ sự kiện."
+}, {
+  "id": "marketing_10",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "demographics",
+  "ipa": "/ˌdeməˈɡræfɪks/",
+  "meaning": "nhân khẩu học",
+  "sentence": "Analyze customer demographics for better reach.",
+  "translation": "Phân tích nhân khẩu học khách hàng để tiếp cận tốt hơn."
+}, {
+  "id": "marketing_11",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "consumer",
+  "ipa": "/kənˈsuːmər/",
+  "meaning": "người tiêu dùng",
+  "sentence": "Modern consumers read reviews before buying.",
+  "translation": "Người tiêu dùng hiện đại đọc đánh giá trước khi mua."
+}, {
+  "id": "marketing_12",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "competitor",
+  "ipa": "/kəmˈpetɪtər/",
+  "meaning": "đối thủ cạnh tranh",
+  "sentence": "Study what competitors offer at this price.",
+  "translation": "Nghiên cứu xem đối thủ cung cấp gì ở mức giá này."
+}, {
+  "id": "marketing_13",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "market share",
+  "ipa": "/ˈmɑːrkɪt ʃer/",
+  "meaning": "thị phần",
+  "sentence": "Our market share grew by four percent.",
+  "translation": "Thị phần của chúng tôi đã tăng bốn phần trăm."
+}, {
+  "id": "marketing_14",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "loyalty",
+  "ipa": "/ˈlɔɪəlti/",
+  "meaning": "lòng trung thành (khách hàng)",
+  "sentence": "Reward points increase customer loyalty.",
+  "translation": "Điểm thưởng giúp tăng sự trung thành của khách hàng."
+}, {
+  "id": "marketing_15",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "billboard",
+  "ipa": "/ˈbɪlbɔːrd/",
+  "meaning": "biển quảng cáo lớn",
+  "sentence": "Put up a bright billboard near the highway.",
+  "translation": "Đặt biển quảng cáo sáng rực gần đường cao tốc."
+}, {
+  "id": "marketing_16",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "flyer",
+  "ipa": "/ˈflaɪər/",
+  "meaning": "tờ rơi",
+  "sentence": "Hand out flyers in front of the new cafe.",
+  "translation": "Phát tờ rơi trước quán cà phê mới."
+}, {
+  "id": "marketing_17",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "endorsement",
+  "ipa": "/ɪnˈdɔːrsmənt/",
+  "meaning": "sự chứng thực / đại diện thương hiệu",
+  "sentence": "Celebrity endorsement lifted brand awareness.",
+  "translation": "Người nổi tiếng đại diện giúp tăng nhận diện thương hiệu."
+}, {
+  "id": "marketing_18",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "awareness",
+  "ipa": "/əˈwernəs/",
+  "meaning": "nhận thức, độ nhận diện",
+  "sentence": "Social posts build brand awareness quickly.",
+  "translation": "Bài đăng mạng xã hội xây dựng nhận diện thương hiệu nhanh."
+}, {
+  "id": "marketing_19",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "retailer",
+  "ipa": "/ˈriːteɪlər/",
+  "meaning": "nhà bán lẻ",
+  "sentence": "Major retailers carry our skincare line.",
+  "translation": "Các nhà bán lẻ lớn đều bán dòng dưỡng da của chúng tôi."
+}, {
+  "id": "marketing_20",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "trend",
+  "ipa": "/trend/",
+  "meaning": "xu hướng",
+  "sentence": "Short videos are a huge marketing trend.",
+  "translation": "Video ngắn là một xu hướng tiếp thị lớn."
+}, {
+  "id": "marketing_21",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "press release",
+  "ipa": "/pres rɪˈliːs/",
+  "meaning": "thông cáo báo chí",
+  "sentence": "Send a press release to technology journalists.",
+  "translation": "Gửi thông cáo báo chí cho các nhà báo công nghệ."
+}, {
+  "id": "marketing_22",
+  "deck": "marketing",
+  "pos": "v",
+  "word": "attract",
+  "ipa": "/əˈtrækt/",
+  "meaning": "thu hút",
+  "sentence": "Free samples attract new shoppers to the booth.",
+  "translation": "Mẫu dùng thử miễn phí thu hút khách tới gian hàng."
+}, {
+  "id": "marketing_23",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "conversion",
+  "ipa": "/kənˈvɜːrʒən/",
+  "meaning": "tỷ lệ chuyển đổi",
+  "sentence": "Clear buttons improve website conversion.",
+  "translation": "Nút bấm rõ ràng giúp cải thiện tỷ lệ chuyển đổi."
+}, {
+  "id": "marketing_24",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "merchandising",
+  "ipa": "/ˈmɜːrtʃəndaɪzɪŋ/",
+  "meaning": "trưng bày bán hàng",
+  "sentence": "Neat merchandising makes products stand out.",
+  "translation": "Trưng bày gọn gàng giúp sản phẩm nổi bật."
+}, {
+  "id": "marketing_25",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "publicity",
+  "ipa": "/pʌbˈlɪsəti/",
+  "meaning": "sự chú ý của công chúng",
+  "sentence": "The charity run brought positive publicity.",
+  "translation": "Giải chạy từ thiện mang lại hình ảnh tích cực."
+}, {
+  "id": "marketing_26",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "pitch",
+  "ipa": "/pɪtʃ/",
+  "meaning": "bài chào hàng / thuyết phục",
+  "sentence": "Prepare a two-minute elevator pitch.",
+  "translation": "Chuẩn bị một bài giới thiệu ngắn trong 2 phút."
+}, {
+  "id": "marketing_27",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "niche",
+  "ipa": "/niːʃ/",
+  "meaning": "thị trường ngách",
+  "sentence": "Focus on a profitable niche market.",
+  "translation": "Tập trung vào một thị trường ngách sinh lời."
+}, {
+  "id": "marketing_28",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "reputation",
+  "ipa": "/ˌrepjuˈteɪʃən/",
+  "meaning": "danh tiếng, uy tín",
+  "sentence": "Fast support protects our company reputation.",
+  "translation": "Hỗ trợ nhanh giúp bảo vệ uy tín công ty."
+}, {
+  "id": "marketing_29",
+  "deck": "marketing",
+  "pos": "n",
+  "word": "newsletter",
+  "ipa": "/ˈnuːzletər/",
+  "meaning": "bản tin email",
+  "sentence": "Subscribe to our weekly newsletter for tips.",
+  "translation": "Đăng ký bản tin tuần để nhận mẹo hay."
+}, {
+  "id": "marketing_30",
+  "deck": "marketing",
+  "pos": "v",
+  "word": "expand",
+  "ipa": "/ɪkˈspænd/",
+  "meaning": "mở rộng thị trường",
+  "sentence": "We aim to expand into Southeast Asia.",
+  "translation": "Chúng tôi đặt mục tiêu mở rộng sang Đông Nam Á."
+},
+// Họp & thuyết trình (25 từ)
+{
+  "id": "presentation_1",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "presentation",
+  "ipa": "/ˌpreznˈteɪʃən/",
+  "meaning": "bài thuyết trình",
+  "sentence": "Her presentation was clear and engaging.",
+  "translation": "Bài thuyết trình của cô ấy rõ ràng và lôi cuốn."
+}, {
+  "id": "presentation_2",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "proposal",
+  "ipa": "/prəˈpoʊzəl/",
+  "meaning": "đề xuất",
+  "sentence": "Present your budget proposal to the board.",
+  "translation": "Trình bày đề xuất ngân sách trước ban giám đốc."
+}, {
+  "id": "presentation_3",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "feedback",
+  "ipa": "/ˈfiːdbæk/",
+  "meaning": "phản hồi, góp ý",
+  "sentence": "Ask the audience for constructive feedback.",
+  "translation": "Xin khán giả những góp ý mang tính xây dựng."
+}, {
+  "id": "presentation_4",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "consensus",
+  "ipa": "/kənˈsensəs/",
+  "meaning": "sự đồng thuận",
+  "sentence": "The committee reached a consensus on the plan.",
+  "translation": "Ủy ban đã đạt được sự đồng thuận về kế hoạch."
+}, {
+  "id": "presentation_5",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "slide",
+  "ipa": "/slaɪd/",
+  "meaning": "trang trình chiếu",
+  "sentence": "Keep each slide clean with bullet points.",
+  "translation": "Giữ mỗi trang chiếu gọn gàng với các gạch đầu dòng."
+}, {
+  "id": "presentation_6",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "handout",
+  "ipa": "/ˈhændaʊt/",
+  "meaning": "tài liệu phát tay",
+  "sentence": "Distribute the handouts before you start.",
+  "translation": "Phát tài liệu cầm tay trước khi bạn bắt đầu."
+}, {
+  "id": "presentation_7",
+  "deck": "presentation",
+  "pos": "v",
+  "word": "illustrate",
+  "ipa": "/ˈɪləstreɪt/",
+  "meaning": "minh họa",
+  "sentence": "This chart illustrates sales growth over time.",
+  "translation": "Biểu đồ này minh họa tăng trưởng doanh số theo thời gian."
+}, {
+  "id": "presentation_8",
+  "deck": "presentation",
+  "pos": "v",
+  "word": "summarize",
+  "ipa": "/ˈsʌməraɪz/",
+  "meaning": "tóm tắt",
+  "sentence": "Summarize the main points at the end.",
+  "translation": "Tóm tắt các ý chính vào phần cuối."
+}, {
+  "id": "presentation_9",
+  "deck": "presentation",
+  "pos": "v",
+  "word": "clarify",
+  "ipa": "/ˈklærəfaɪ/",
+  "meaning": "làm rõ",
+  "sentence": "Let me clarify that figure on page four.",
+  "translation": "Để tôi làm rõ số liệu ở trang bốn."
+}, {
+  "id": "presentation_10",
+  "deck": "presentation",
+  "pos": "v",
+  "word": "emphasize",
+  "ipa": "/ˈemfəsaɪz/",
+  "meaning": "nhấn mạnh",
+  "sentence": "Emphasize the key benefits for customers.",
+  "translation": "Nhấn mạnh những lợi ích chính cho khách hàng."
+}, {
+  "id": "presentation_11",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "keynote",
+  "ipa": "/ˈkiːnoʊt/",
+  "meaning": "bài phát biểu chính",
+  "sentence": "The CEO gave the opening keynote speech.",
+  "translation": "Giám đốc điều hành có bài phát biểu khai mạc chính."
+}, {
+  "id": "presentation_12",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "audience",
+  "ipa": "/ˈɔːdiəns/",
+  "meaning": "khán giả, người nghe",
+  "sentence": "Make eye contact with your audience.",
+  "translation": "Giao tiếp bằng ánh mắt với khán giả của bạn."
+}, {
+  "id": "presentation_13",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "visual aid",
+  "ipa": "/ˈvɪʒuəl eɪd/",
+  "meaning": "phương tiện trực quan",
+  "sentence": "Graphs and photos are effective visual aids.",
+  "translation": "Đồ thị và ảnh là phương tiện trực quan hiệu quả."
+}, {
+  "id": "presentation_14",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "chart",
+  "ipa": "/tʃɑːrt/",
+  "meaning": "biểu đồ",
+  "sentence": "The pie chart shows spending by department.",
+  "translation": "Biểu đồ tròn thể hiện chi tiêu theo phòng ban."
+}, {
+  "id": "presentation_15",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "microphone",
+  "ipa": "/ˈmaɪkrəfoʊn/",
+  "meaning": "micrô",
+  "sentence": "Test the microphone before the guests arrive.",
+  "translation": "Kiểm tra micrô trước khi khách tới."
+}, {
+  "id": "presentation_16",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "podium",
+  "ipa": "/ˈpoʊdiəm/",
+  "meaning": "bục phát biểu",
+  "sentence": "Stand behind the podium during the Q&A.",
+  "translation": "Đứng sau bục phát biểu trong phần hỏi đáp."
+}, {
+  "id": "presentation_17",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "minutes",
+  "ipa": "/ˈmɪnɪts/",
+  "meaning": "biên bản cuộc họp",
+  "sentence": "Take detailed minutes during the meeting.",
+  "translation": "Ghi biên bản chi tiết trong suốt cuộc họp."
+}, {
+  "id": "presentation_18",
+  "deck": "presentation",
+  "pos": "v",
+  "word": "interrupt",
+  "ipa": "/ˌɪntəˈrʌpt/",
+  "meaning": "ngắt lời",
+  "sentence": "Please do not interrupt while others speak.",
+  "translation": "Vui lòng không ngắt lời khi người khác đang nói."
+}, {
+  "id": "presentation_19",
+  "deck": "presentation",
+  "pos": "v",
+  "word": "address",
+  "ipa": "/əˈdres/",
+  "meaning": "đề cập, giải quyết vấn đề",
+  "sentence": "Let us address your concern right away.",
+  "translation": "Hãy giải quyết băn khoăn của bạn ngay lập tức."
+}, {
+  "id": "presentation_20",
+  "deck": "presentation",
+  "pos": "adj",
+  "word": "concise",
+  "ipa": "/kənˈsaɪs/",
+  "meaning": "ngắn gọn, súc tích",
+  "sentence": "Keep your opening remarks concise.",
+  "translation": "Giữ lời mở đầu thật ngắn gọn, súc tích."
+}, {
+  "id": "presentation_21",
+  "deck": "presentation",
+  "pos": "adj",
+  "word": "persuasive",
+  "ipa": "/pərˈsweɪsɪv/",
+  "meaning": "có tính thuyết phục",
+  "sentence": "Data makes your argument more persuasive.",
+  "translation": "Số liệu giúp lập luận của bạn thuyết phục hơn."
+}, {
+  "id": "presentation_22",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "brainstorm",
+  "ipa": "/ˈbreɪnstɔːrm/",
+  "meaning": "động não, thảo luận ý tưởng",
+  "sentence": "Let us brainstorm ideas for the campaign.",
+  "translation": "Hãy cùng động não tìm ý tưởng cho chiến dịch."
+}, {
+  "id": "presentation_23",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "overview",
+  "ipa": "/ˈoʊvərvjuː/",
+  "meaning": "tổng quan",
+  "sentence": "Start with a quick overview of the project.",
+  "translation": "Bắt đầu với phần tổng quan nhanh về dự án."
+}, {
+  "id": "presentation_24",
+  "deck": "presentation",
+  "pos": "n",
+  "word": "takeaway",
+  "ipa": "/ˈteɪkəweɪ/",
+  "meaning": "điểm rút ra chính",
+  "sentence": "Share three main takeaways from the talk.",
+  "translation": "Chia sẻ ba điểm rút ra chính từ buổi nói chuyện."
+}, {
+  "id": "presentation_25",
+  "deck": "presentation",
+  "pos": "phr",
+  "word": "wrap up",
+  "ipa": "/ræp ʌp/",
+  "meaning": "tổng kết, kết thúc",
+  "sentence": "Let us wrap up the session on time.",
+  "translation": "Hãy kết thúc buổi họp đúng giờ."
+},
+// Điện thoại & email (25 từ)
+{
+  "id": "comms_1",
+  "deck": "comms",
+  "pos": "v",
+  "word": "attach",
+  "ipa": "/əˈtætʃ/",
+  "meaning": "đính kèm (tệp)",
+  "sentence": "Please attach the updated PDF to your email.",
+  "translation": "Vui lòng đính kèm tệp PDF đã cập nhật vào email."
+}, {
+  "id": "comms_2",
+  "deck": "comms",
+  "pos": "v",
+  "word": "forward",
+  "ipa": "/ˈfɔːrwərd/",
+  "meaning": "chuyển tiếp (email/cuộc gọi)",
+  "sentence": "Forward the message to the sales team.",
+  "translation": "Chuyển tiếp tin nhắn tới đội bán hàng."
+}, {
+  "id": "comms_3",
+  "deck": "comms",
+  "pos": "v/n",
+  "word": "reply",
+  "ipa": "/rɪˈplaɪ/",
+  "meaning": "trả lời, hồi âm",
+  "sentence": "Reply to client emails within 24 hours.",
+  "translation": "Trả lời email khách hàng trong vòng 24 giờ."
+}, {
+  "id": "comms_4",
+  "deck": "comms",
+  "pos": "phr",
+  "word": "hold on",
+  "ipa": "/hoʊld ɑːn/",
+  "meaning": "giữ máy, chờ chút",
+  "sentence": "Hold on, I will transfer you to reception.",
+  "translation": "Chờ chút nhé, tôi sẽ chuyển máy tới lễ tân."
+}, {
+  "id": "comms_5",
+  "deck": "comms",
+  "pos": "n",
+  "word": "voicemail",
+  "ipa": "/ˈvoɪsmeɪl/",
+  "meaning": "hộp thư thoại",
+  "sentence": "Leave a voicemail if nobody answers.",
+  "translation": "Để lại tin nhắn thoại nếu không ai nhấc máy."
+}, {
+  "id": "comms_6",
+  "deck": "comms",
+  "pos": "n",
+  "word": "recipient",
+  "ipa": "/rɪˈsɪpiənt/",
+  "meaning": "người nhận",
+  "sentence": "Double-check the recipient’s email address.",
+  "translation": "Kiểm tra kỹ địa chỉ email người nhận."
+}, {
+  "id": "comms_7",
+  "deck": "comms",
+  "pos": "n",
+  "word": "subject line",
+  "ipa": "/ˈsʌbdʒɪkt laɪn/",
+  "meaning": "dòng tiêu đề email",
+  "sentence": "Write a clear subject line for every email.",
+  "translation": "Viết dòng tiêu đề rõ ràng cho mỗi email."
+}, {
+  "id": "comms_8",
+  "deck": "comms",
+  "pos": "n",
+  "word": "extension",
+  "ipa": "/ɪkˈstenʃən/",
+  "meaning": "số máy nhánh",
+  "sentence": "Dial 105 for the accounting extension.",
+  "translation": "Bấm số 105 để gặp máy nhánh kế toán."
+}, {
+  "id": "comms_9",
+  "deck": "comms",
+  "pos": "phr",
+  "word": "hang up",
+  "ipa": "/hæŋ ʌp/",
+  "meaning": "cúp máy",
+  "sentence": "Do not hang up until the call is finished.",
+  "translation": "Đừng cúp máy cho đến khi cuộc gọi kết thúc."
+}, {
+  "id": "comms_10",
+  "deck": "comms",
+  "pos": "v",
+  "word": "dial",
+  "ipa": "/ˈdaɪəl/",
+  "meaning": "quay số, bấm số",
+  "sentence": "Dial 9 first for an outside line.",
+  "translation": "Bấm số 9 trước để gọi ra ngoài."
+}, {
+  "id": "comms_11",
+  "deck": "comms",
+  "pos": "n",
+  "word": "spam",
+  "ipa": "/spæm/",
+  "meaning": "thư rác",
+  "sentence": "Check your spam folder if you miss the code.",
+  "translation": "Kiểm tra thư mục thư rác nếu không thấy mã."
+}, {
+  "id": "comms_12",
+  "deck": "comms",
+  "pos": "n",
+  "word": "inbox",
+  "ipa": "/ˈɪnbɑːks/",
+  "meaning": "hộp thư đến",
+  "sentence": "Keep your email inbox clean and organized.",
+  "translation": "Giữ hộp thư đến gọn gàng và ngăn nắp."
+}, {
+  "id": "comms_13",
+  "deck": "comms",
+  "pos": "n",
+  "word": "signature",
+  "ipa": "/ˈsɪɡnətʃər/",
+  "meaning": "chữ ký email",
+  "sentence": "Include your phone number in your email signature.",
+  "translation": "Thêm số điện thoại vào chữ ký email của bạn."
+}, {
+  "id": "comms_14",
+  "deck": "comms",
+  "pos": "v",
+  "word": "acknowledge",
+  "ipa": "/əkˈnɑːlɪdʒ/",
+  "meaning": "xác nhận đã nhận được",
+  "sentence": "Acknowledge receipt of the signed contract.",
+  "translation": "Xác nhận đã nhận được hợp đồng có chữ ký."
+}, {
+  "id": "comms_15",
+  "deck": "comms",
+  "pos": "phr",
+  "word": "get back to",
+  "ipa": "/ɡet bæk tuː/",
+  "meaning": "liên hệ lại với ai",
+  "sentence": "I will get back to you later this afternoon.",
+  "translation": "Tôi sẽ liên hệ lại với bạn vào chiều nay."
+}, {
+  "id": "comms_16",
+  "deck": "comms",
+  "pos": "phr",
+  "word": "follow up",
+  "ipa": "/ˈfɑːloʊ ʌp/",
+  "meaning": "theo dõi tiếp, nhắc lại",
+  "sentence": "Send a polite follow-up email on Friday.",
+  "translation": "Gửi email nhắc lại lịch sự vào thứ Sáu."
+}, {
+  "id": "comms_17",
+  "deck": "comms",
+  "pos": "adj",
+  "word": "urgent",
+  "ipa": "/ˈɜːrdʒənt/",
+  "meaning": "khẩn cấp",
+  "sentence": "Mark the message as urgent if needed.",
+  "translation": "Đánh dấu tin nhắn là khẩn cấp nếu cần."
+}, {
+  "id": "comms_18",
+  "deck": "comms",
+  "pos": "n",
+  "word": "out of office",
+  "ipa": "/aʊt əv ˈɔːfɪs/",
+  "meaning": "vắng mặt / tự động báo nghỉ",
+  "sentence": "Turn on your out-of-office auto-reply.",
+  "translation": "Bật trả lời tự động báo vắng mặt."
+}, {
+  "id": "comms_19",
+  "deck": "comms",
+  "pos": "n",
+  "word": "CC",
+  "ipa": "/ˌsiː ˈsiː/",
+  "meaning": "gửi đồng thời (Carbon Copy)",
+  "sentence": "CC your manager on client updates.",
+  "translation": "Gửi đồng thời cho quản lý khi cập nhật cho khách."
+}, {
+  "id": "comms_20",
+  "deck": "comms",
+  "pos": "n",
+  "word": "conference call",
+  "ipa": "/ˈkɑːnfərəns kɔːl/",
+  "meaning": "cuộc gọi hội nghị nhiều người",
+  "sentence": "Join the conference call at 3 PM sharp.",
+  "translation": "Tham gia cuộc gọi hội nghị đúng 3 giờ chiều."
+}, {
+  "id": "comms_21",
+  "deck": "comms",
+  "pos": "n",
+  "word": "signal",
+  "ipa": "/ˈsɪɡnəl/",
+  "meaning": "tín hiệu sóng",
+  "sentence": "The phone signal is weak in the basement.",
+  "translation": "Sóng điện thoại yếu ở dưới tầng hầm."
+}, {
+  "id": "comms_22",
+  "deck": "comms",
+  "pos": "v",
+  "word": "mute",
+  "ipa": "/mjuːt/",
+  "meaning": "tắt tiếng (mic)",
+  "sentence": "Mute your mic when you are not speaking.",
+  "translation": "Tắt tiếng mic khi bạn không phát biểu."
+}, {
+  "id": "comms_23",
+  "deck": "comms",
+  "pos": "n",
+  "word": "inquiry",
+  "ipa": "/ɪnˈkwaɪri/",
+  "meaning": "câu hỏi, yêu cầu tìm hiểu",
+  "sentence": "Respond politely to every customer inquiry.",
+  "translation": "Phản hồi lịch sự mọi câu hỏi của khách hàng."
+}, {
+  "id": "comms_24",
+  "deck": "comms",
+  "pos": "n",
+  "word": "correspondence",
+  "ipa": "/ˌkɔːrəˈspɑːndəns/",
+  "meaning": "thư từ trao đổi",
+  "sentence": "Archive all business correspondence by year.",
+  "translation": "Lưu trữ toàn bộ thư từ công việc theo năm."
+}, {
+  "id": "comms_25",
+  "deck": "comms",
+  "pos": "phr",
+  "word": "reach out",
+  "ipa": "/riːtʃ aʊt/",
+  "meaning": "chủ động liên hệ",
+  "sentence": "Feel free to reach out if you have questions.",
+  "translation": "Cứ thoải mái liên hệ nếu bạn có câu hỏi."
+},
+// Sức khỏe & an toàn lao động (20 từ)
+{
+  "id": "safety_1",
+  "deck": "safety",
+  "pos": "n",
+  "word": "safety regulation",
+  "ipa": "/ˈseɪfti ˌreɡjuˈleɪʃən/",
+  "meaning": "quy định an toàn",
+  "sentence": "Follow every safety regulation in the lab.",
+  "translation": "Tuân thủ mọi quy định an toàn trong phòng thí nghiệm."
+}, {
+  "id": "safety_2",
+  "deck": "safety",
+  "pos": "n",
+  "word": "injury",
+  "ipa": "/ˈɪndʒəri/",
+  "meaning": "chấn thương",
+  "sentence": "Proper training prevents workplace injuries.",
+  "translation": "Đào tạo đúng cách giúp phòng ngừa chấn thương lao động."
+}, {
+  "id": "safety_3",
+  "deck": "safety",
+  "pos": "n",
+  "word": "insurance",
+  "ipa": "/ɪnˈʃʊrəns/",
+  "meaning": "bảo hiểm",
+  "sentence": "Accident insurance covers all factory workers.",
+  "translation": "Bảo hiểm tai nạn chi trả cho toàn bộ công nhân."
+}, {
+  "id": "safety_4",
+  "deck": "safety",
+  "pos": "adj",
+  "word": "protective",
+  "ipa": "/prəˈtektɪv/",
+  "meaning": "mang tính bảo vệ, bảo hộ",
+  "sentence": "Wear protective gloves when handling chemicals.",
+  "translation": "Đeo găng tay bảo hộ khi tiếp xúc hóa chất."
+}, {
+  "id": "safety_5",
+  "deck": "safety",
+  "pos": "n",
+  "word": "helmet",
+  "ipa": "/ˈhelmɪt/",
+  "meaning": "mũ bảo hộ",
+  "sentence": "Hard helmets are required on construction sites.",
+  "translation": "Mũ bảo hộ cứng là bắt buộc tại công trường."
+}, {
+  "id": "safety_6",
+  "deck": "safety",
+  "pos": "n",
+  "word": "goggles",
+  "ipa": "/ˈɡɑːɡəlz/",
+  "meaning": "kính bảo hộ",
+  "sentence": "Put on safety goggles before cutting metal.",
+  "translation": "Đeo kính bảo hộ trước khi cắt kim loại."
+}, {
+  "id": "safety_7",
+  "deck": "safety",
+  "pos": "n",
+  "word": "first aid",
+  "ipa": "/fɜːrst eɪd/",
+  "meaning": "sơ cứu",
+  "sentence": "A first aid kit is kept near the exit.",
+  "translation": "Bộ sơ cứu được đặt gần lối thoát hiểm."
+}, {
+  "id": "safety_8",
+  "deck": "safety",
+  "pos": "n",
+  "word": "emergency",
+  "ipa": "/ɪˈmɜːrdʒənsi/",
+  "meaning": "tình huống khẩn cấp",
+  "sentence": "Know the emergency exit on your floor.",
+  "translation": "Nắm rõ lối thoát hiểm khẩn cấp ở tầng của bạn."
+}, {
+  "id": "safety_9",
+  "deck": "safety",
+  "pos": "n",
+  "word": "fire drill",
+  "ipa": "/ˈfaɪər drɪl/",
+  "meaning": "diễn tập phòng cháy",
+  "sentence": "The building conducts a fire drill twice a year.",
+  "translation": "Tòa nhà tổ chức diễn tập cháy nổ hai lần mỗi năm."
+}, {
+  "id": "safety_10",
+  "deck": "safety",
+  "pos": "n",
+  "word": "hazard",
+  "ipa": "/ˈhæzərd/",
+  "meaning": "mối nguy hiểm",
+  "sentence": "Clean up wet floors to remove slip hazards.",
+  "translation": "Lau khô sàn ướt để loại bỏ nguy cơ trượt ngã."
+}, {
+  "id": "safety_11",
+  "deck": "safety",
+  "pos": "n",
+  "word": "extinguisher",
+  "ipa": "/ɪkˈstɪŋɡwɪʃər/",
+  "meaning": "bình chữa cháy",
+  "sentence": "Learn how to use a fire extinguisher.",
+  "translation": "Học cách sử dụng bình chữa cháy."
+}, {
+  "id": "safety_12",
+  "deck": "safety",
+  "pos": "n",
+  "word": "precaution",
+  "ipa": "/prɪˈkɔːʃən/",
+  "meaning": "biện pháp phòng ngừa",
+  "sentence": "Take safety precautions before lifting heavy loads.",
+  "translation": "Thực hiện biện pháp phòng ngừa trước khi nâng vật nặng."
+}, {
+  "id": "safety_13",
+  "deck": "safety",
+  "pos": "n",
+  "word": "ergonomics",
+  "ipa": "/ˌɜːrɡəˈnɑːmɪks/",
+  "meaning": "công thái học (tư thế làm việc)",
+  "sentence": "Good desk ergonomics prevent back pain.",
+  "translation": "Tư thế bàn làm việc chuẩn giúp tránh đau lưng."
+}, {
+  "id": "safety_14",
+  "deck": "safety",
+  "pos": "v",
+  "word": "evacuate",
+  "ipa": "/ɪˈvækjueɪt/",
+  "meaning": "sơ tán",
+  "sentence": "Evacuate calmly when the alarm rings.",
+  "translation": "Sơ tán bình tĩnh khi chuông báo động kêu."
+}, {
+  "id": "safety_15",
+  "deck": "safety",
+  "pos": "n",
+  "word": "hygiene",
+  "ipa": "/ˈhaɪdʒiːn/",
+  "meaning": "vệ sinh",
+  "sentence": "Food workers must maintain strict hygiene.",
+  "translation": "Nhân viên thực phẩm phải giữ vệ sinh nghiêm ngặt."
+}, {
+  "id": "safety_16",
+  "deck": "safety",
+  "pos": "n",
+  "word": "mask",
+  "ipa": "/mæsk/",
+  "meaning": "khẩu trang, mặt nạ",
+  "sentence": "Wear a dust mask in the woodworking area.",
+  "translation": "Đeo khẩu trang chống bụi ở khu vực làm mộc."
+}, {
+  "id": "safety_17",
+  "deck": "safety",
+  "pos": "n",
+  "word": "warning sign",
+  "ipa": "/ˈwɔːrnɪŋ saɪn/",
+  "meaning": "biển cảnh báo",
+  "sentence": "Read all warning signs near high voltage.",
+  "translation": "Đọc kỹ mọi biển cảnh báo gần khu vực điện cao thế."
+}, {
+  "id": "safety_18",
+  "deck": "safety",
+  "pos": "v",
+  "word": "prevent",
+  "ipa": "/prɪˈvent/",
+  "meaning": "ngăn ngừa, phòng tránh",
+  "sentence": "Regular checks prevent electrical accidents.",
+  "translation": "Kiểm tra định kỳ giúp ngăn ngừa tai nạn điện."
+}, {
+  "id": "safety_19",
+  "deck": "safety",
+  "pos": "n",
+  "word": "checkup",
+  "ipa": "/ˈtʃekʌp/",
+  "meaning": "khám sức khỏe định kỳ",
+  "sentence": "Employees get a free annual health checkup.",
+  "translation": "Nhân viên được khám sức khỏe miễn phí hằng năm."
+}, {
+  "id": "safety_20",
+  "deck": "safety",
+  "pos": "adj",
+  "word": "hazardous",
+  "ipa": "/ˈhæzərdəs/",
+  "meaning": "độc hại, nguy hiểm",
+  "sentence": "Store hazardous materials in locked cabinets.",
+  "translation": "Lưu trữ vật liệu nguy hiểm trong tủ có khóa."
+},
+// Môi trường & quy định (20 từ)
+{
+  "id": "environment_1",
+  "deck": "environment",
+  "pos": "n",
+  "word": "regulation",
+  "ipa": "/ˌreɡjuˈleɪʃən/",
+  "meaning": "quy định, điều lệ",
+  "sentence": "New environmental regulations took effect in May.",
+  "translation": "Các quy định môi trường mới có hiệu lực từ tháng 5."
+}, {
+  "id": "environment_2",
+  "deck": "environment",
+  "pos": "n",
+  "word": "compliance",
+  "ipa": "/kəmˈplaɪəns/",
+  "meaning": "sự tuân thủ",
+  "sentence": "Strict compliance avoids heavy legal fines.",
+  "translation": "Tuân thủ nghiêm ngặt giúp tránh các khoản phạt nặng."
+}, {
+  "id": "environment_3",
+  "deck": "environment",
+  "pos": "n",
+  "word": "permit",
+  "ipa": "/ˈpɜːrmɪt/",
+  "meaning": "giấy phép",
+  "sentence": "Obtain a building permit before renovating.",
+  "translation": "Xin giấy phép xây dựng trước khi cải tạo."
+}, {
+  "id": "environment_4",
+  "deck": "environment",
+  "pos": "n",
+  "word": "violation",
+  "ipa": "/ˌvaɪəˈleɪʃən/",
+  "meaning": "sự vi phạm",
+  "sentence": "Parking here is a traffic violation.",
+  "translation": "Đỗ xe ở đây là vi phạm giao thông."
+}, {
+  "id": "environment_5",
+  "deck": "environment",
+  "pos": "v",
+  "word": "recycle",
+  "ipa": "/ˌriːˈsaɪkəl/",
+  "meaning": "tái chế",
+  "sentence": "Separate plastic and paper so we can recycle.",
+  "translation": "Phân loại nhựa và giấy để có thể tái chế."
+}, {
+  "id": "environment_6",
+  "deck": "environment",
+  "pos": "n",
+  "word": "waste",
+  "ipa": "/weɪst/",
+  "meaning": "rác thải, sự lãng phí",
+  "sentence": "Reduce paper waste by printing double-sided.",
+  "translation": "Giảm lãng phí giấy bằng cách in hai mặt."
+}, {
+  "id": "environment_7",
+  "deck": "environment",
+  "pos": "n",
+  "word": "emission",
+  "ipa": "/ɪˈmɪʃən/",
+  "meaning": "khí thải",
+  "sentence": "Electric buses help cut carbon emissions.",
+  "translation": "Xe buýt điện giúp giảm khí thải carbon."
+}, {
+  "id": "environment_8",
+  "deck": "environment",
+  "pos": "n",
+  "word": "sustainability",
+  "ipa": "/səˌsteɪnəˈbɪləti/",
+  "meaning": "sự bền vững",
+  "sentence": "Sustainability is a core value of our brand.",
+  "translation": "Sự bền vững là giá trị cốt lõi của thương hiệu."
+}, {
+  "id": "environment_9",
+  "deck": "environment",
+  "pos": "n",
+  "word": "policy",
+  "ipa": "/ˈpɑːləsi/",
+  "meaning": "chính sách",
+  "sentence": "Review the company privacy policy online.",
+  "translation": "Xem chính sách bảo mật của công ty trực tuyến."
+}, {
+  "id": "environment_10",
+  "deck": "environment",
+  "pos": "n",
+  "word": "penalty",
+  "ipa": "/ˈpenəlti/",
+  "meaning": "hình phạt, tiền phạt",
+  "sentence": "Late tax filing carries a financial penalty.",
+  "translation": "Nộp thuế trễ sẽ bị phạt tiền."
+}, {
+  "id": "environment_11",
+  "deck": "environment",
+  "pos": "v",
+  "word": "prohibit",
+  "ipa": "/prəˈhɪbɪt/",
+  "meaning": "cấm",
+  "sentence": "Local laws prohibit littering in public parks.",
+  "translation": "Luật địa phương cấm xả rác trong công viên."
+}, {
+  "id": "environment_12",
+  "deck": "environment",
+  "pos": "v",
+  "word": "enforce",
+  "ipa": "/ɪnˈfɔːrs/",
+  "meaning": "thực thi, áp dụng luật",
+  "sentence": "Inspectors enforce workplace safety standards.",
+  "translation": "Thanh tra viên thực thi các tiêu chuẩn an toàn."
+}, {
+  "id": "environment_13",
+  "deck": "environment",
+  "pos": "adj",
+  "word": "mandatory",
+  "ipa": "/ˈmændətɔːri/",
+  "meaning": "bắt buộc",
+  "sentence": "Recycling sorting is mandatory in this office.",
+  "translation": "Phân loại rác tái chế là bắt buộc ở văn phòng này."
+}, {
+  "id": "environment_14",
+  "deck": "environment",
+  "pos": "n",
+  "word": "conservation",
+  "ipa": "/ˌkɑːnsərˈveɪʃən/",
+  "meaning": "sự bảo tồn, tiết kiệm",
+  "sentence": "Water conservation lowers monthly utility bills.",
+  "translation": "Tiết kiệm nước giúp giảm hóa đơn hằng tháng."
+}, {
+  "id": "environment_15",
+  "deck": "environment",
+  "pos": "n",
+  "word": "pollution",
+  "ipa": "/pəˈluːʃən/",
+  "meaning": "ô nhiễm",
+  "sentence": "Filters help reduce air pollution from plants.",
+  "translation": "Bộ lọc giúp giảm ô nhiễm không khí từ nhà máy."
+}, {
+  "id": "environment_16",
+  "deck": "environment",
+  "pos": "adj",
+  "word": "eco-friendly",
+  "ipa": "/ˌiːkoʊ ˈfrendli/",
+  "meaning": "thân thiện với môi trường",
+  "sentence": "Switch to eco-friendly paper cups.",
+  "translation": "Chuyển sang dùng cốc giấy thân thiện môi trường."
+}, {
+  "id": "environment_17",
+  "deck": "environment",
+  "pos": "n",
+  "word": "standard",
+  "ipa": "/ˈstændərd/",
+  "meaning": "tiêu chuẩn",
+  "sentence": "Products must meet international safety standards.",
+  "translation": "Sản phẩm phải đạt tiêu chuẩn an toàn quốc tế."
+}, {
+  "id": "environment_18",
+  "deck": "environment",
+  "pos": "v",
+  "word": "dispose",
+  "ipa": "/dɪˈspoʊz/",
+  "meaning": "vứt bỏ, xử lý rác",
+  "sentence": "Dispose of used batteries in the special bin.",
+  "translation": "Bỏ pin đã qua sử dụng vào thùng rác chuyên dụng."
+}, {
+  "id": "environment_19",
+  "deck": "environment",
+  "pos": "n",
+  "word": "guideline",
+  "ipa": "/ˈɡaɪdlaɪn/",
+  "meaning": "hướng dẫn quy chuẩn",
+  "sentence": "Follow these guidelines when using lab tools.",
+  "translation": "Làm theo hướng dẫn này khi dùng thiết bị phòng lab."
+}, {
+  "id": "environment_20",
+  "deck": "environment",
+  "pos": "v",
+  "word": "comply",
+  "ipa": "/kəmˈplaɪ/",
+  "meaning": "tuân theo",
+  "sentence": "All vendors must comply with labor laws.",
+  "translation": "Mọi nhà cung cấp phải tuân theo luật lao động."
+},
+// Mua sắm & bảo hành (20 từ)
+{
+  "id": "shopping_1",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "warranty",
+  "ipa": "/ˈwɔːrənti/",
+  "meaning": "giấy/chế độ bảo hành",
+  "sentence": "This laptop includes a two-year warranty.",
+  "translation": "Chiếc laptop này đi kèm bảo hành hai năm."
+}, {
+  "id": "shopping_2",
+  "deck": "shopping",
+  "pos": "n/v",
+  "word": "refund",
+  "ipa": "/ˈriːfʌnd/",
+  "meaning": "hoàn tiền",
+  "sentence": "You can request a full refund within 14 days.",
+  "translation": "Bạn có thể yêu cầu hoàn tiền 100% trong 14 ngày."
+}, {
+  "id": "shopping_3",
+  "deck": "shopping",
+  "pos": "v/n",
+  "word": "exchange",
+  "ipa": "/ɪksˈtʃeɪndʒ/",
+  "meaning": "đổi hàng",
+  "sentence": "Exchange unworn clothes for a different size.",
+  "translation": "Đổi quần áo chưa mặc sang kích cỡ khác."
+}, {
+  "id": "shopping_4",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "receipt",
+  "ipa": "/rɪˈsiːt/",
+  "meaning": "hóa đơn mua hàng",
+  "sentence": "Bring the original receipt to return an item.",
+  "translation": "Mang theo hóa đơn gốc để trả lại hàng."
+}, {
+  "id": "shopping_5",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "cashier",
+  "ipa": "/kæˈʃɪr/",
+  "meaning": "nhân viên thu ngân",
+  "sentence": "Pay for your groceries at the cashier.",
+  "translation": "Thanh toán đồ tạp hóa tại quầy thu ngân."
+}, {
+  "id": "shopping_6",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "checkout",
+  "ipa": "/ˈtʃekaʊt/",
+  "meaning": "quầy thanh toán",
+  "sentence": "Apply the promo code at checkout.",
+  "translation": "Nhập mã khuyến mãi tại bước thanh toán."
+}, {
+  "id": "shopping_7",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "price tag",
+  "ipa": "/praɪs tæɡ/",
+  "meaning": "nhãn giá",
+  "sentence": "Check the price tag before going to the counter.",
+  "translation": "Kiểm tra nhãn giá trước khi ra quầy."
+}, {
+  "id": "shopping_8",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "bargain",
+  "ipa": "/ˈbɑːrɡən/",
+  "meaning": "món hời, mặc cả",
+  "sentence": "These winter boots were a real bargain!",
+  "translation": "Đôi bốt mùa đông này đúng là một món hời!"
+}, {
+  "id": "shopping_9",
+  "deck": "shopping",
+  "pos": "adj",
+  "word": "defective",
+  "ipa": "/dɪˈfektɪv/",
+  "meaning": "bị lỗi, hư hỏng",
+  "sentence": "They replaced the defective charger for free.",
+  "translation": "Họ đã đổi miễn phí bộ sạc bị lỗi."
+}, {
+  "id": "shopping_10",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "store credit",
+  "ipa": "/stɔːr ˈkredɪt/",
+  "meaning": "phiếu mua hàng hoàn trả",
+  "sentence": "Without a receipt, we only offer store credit.",
+  "translation": "Không có hóa đơn, chúng tôi chỉ hoàn bằng phiếu mua hàng."
+}, {
+  "id": "shopping_11",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "voucher",
+  "ipa": "/ˈvaʊtʃər/",
+  "meaning": "phiếu giảm giá",
+  "sentence": "Use this $10 voucher on your next visit.",
+  "translation": "Dùng phiếu giảm giá 10 đô này cho lần ghé sau."
+}, {
+  "id": "shopping_12",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "fitting room",
+  "ipa": "/ˈfɪtɪŋ ruːm/",
+  "meaning": "phòng thử đồ",
+  "sentence": "Try on the jacket in the fitting room.",
+  "translation": "Thử chiếc áo khoác trong phòng thử đồ."
+}, {
+  "id": "shopping_13",
+  "deck": "shopping",
+  "pos": "adj",
+  "word": "in stock",
+  "ipa": "/ɪn stɑːk/",
+  "meaning": "còn hàng trong kho",
+  "sentence": "The white sneakers are currently in stock.",
+  "translation": "Đôi giày thể thao trắng hiện đang còn hàng."
+}, {
+  "id": "shopping_14",
+  "deck": "shopping",
+  "pos": "adj",
+  "word": "out of stock",
+  "ipa": "/aʊt əv stɑːk/",
+  "meaning": "hết hàng",
+  "sentence": "Sorry, size M is temporarily out of stock.",
+  "translation": "Xin lỗi, cỡ M tạm thời đã hết hàng."
+}, {
+  "id": "shopping_15",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "coupon",
+  "ipa": "/ˈkuːpɑːn/",
+  "meaning": "phiếu ưu đãi",
+  "sentence": "Clip this coupon for 20% off coffee.",
+  "translation": "Cắt phiếu ưu đãi này để được giảm 20% cà phê."
+}, {
+  "id": "shopping_16",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "aisle",
+  "ipa": "/aɪl/",
+  "meaning": "lối đi giữa các kệ hàng",
+  "sentence": "Coffee and tea are in aisle five.",
+  "translation": "Cà phê và trà nằm ở lối đi số năm."
+}, {
+  "id": "shopping_17",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "retailer",
+  "ipa": "/ˈriːteɪlər/",
+  "meaning": "nhà bán lẻ",
+  "sentence": "Contact the retailer for warranty service.",
+  "translation": "Liên hệ nhà bán lẻ để được bảo hành."
+}, {
+  "id": "shopping_18",
+  "deck": "shopping",
+  "pos": "v",
+  "word": "browse",
+  "ipa": "/braʊz/",
+  "meaning": "xem qua, lướt xem hàng",
+  "sentence": "Feel free to browse around the showroom.",
+  "translation": "Cứ thoải mái dạo xem quanh phòng trưng bày."
+}, {
+  "id": "shopping_19",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "cart",
+  "ipa": "/kɑːrt/",
+  "meaning": "xe đẩy hàng / giỏ hàng",
+  "sentence": "Add the items to your online shopping cart.",
+  "translation": "Thêm sản phẩm vào giỏ hàng trực tuyến."
+}, {
+  "id": "shopping_20",
+  "deck": "shopping",
+  "pos": "n",
+  "word": "customer service",
+  "ipa": "/ˈkʌstəmər ˈsɜːrvɪs/",
+  "meaning": "chăm sóc khách hàng",
+  "sentence": "Call customer service for order assistance.",
+  "translation": "Gọi chăm sóc khách hàng để được hỗ trợ đơn hàng."
+},
+// Từ nối & trạng từ hay gặp (35 từ)
+{
+  "id": "connectors_1",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "however",
+  "ipa": "/haʊˈevər/",
+  "meaning": "tuy nhiên",
+  "sentence": "The hotel was small; however, it was very clean.",
+  "translation": "Khách sạn nhỏ; tuy nhiên, nó rất sạch sẽ."
+}, {
+  "id": "connectors_2",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "therefore",
+  "ipa": "/ˈðerfɔːr/",
+  "meaning": "do đó, vì vậy",
+  "sentence": "Sales rose sharply; therefore, we hired more staff.",
+  "translation": "Doanh số tăng mạnh; vì vậy, chúng tôi tuyển thêm người."
+}, {
+  "id": "connectors_3",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "moreover",
+  "ipa": "/mɔːrˈoʊvər/",
+  "meaning": "hơn nữa, vả lại",
+  "sentence": "The plan is cheap; moreover, it saves time.",
+  "translation": "Kế hoạch này rẻ; hơn nữa, nó còn tiết kiệm thời gian."
+}, {
+  "id": "connectors_4",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "in addition",
+  "ipa": "/ɪn əˈdɪʃən/",
+  "meaning": "ngoài ra, thêm vào đó",
+  "sentence": "In addition, all members receive free guides.",
+  "translation": "Thêm vào đó, tất cả thành viên nhận tài liệu miễn phí."
+}, {
+  "id": "connectors_5",
+  "deck": "connectors",
+  "pos": "prep",
+  "word": "due to",
+  "ipa": "/duː tuː/",
+  "meaning": "do, bởi vì (+ danh từ)",
+  "sentence": "The game was delayed due to heavy rain.",
+  "translation": "Trận đấu bị hoãn do mưa lớn."
+}, {
+  "id": "connectors_6",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "furthermore",
+  "ipa": "/ˌfɜːrðərˈmɔːr/",
+  "meaning": "hơn thế nữa",
+  "sentence": "Furthermore, the warranty covers spare parts.",
+  "translation": "Hơn thế nữa, bảo hành còn bao gồm cả phụ tùng."
+}, {
+  "id": "connectors_7",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "meanwhile",
+  "ipa": "/ˈmiːnwaɪl/",
+  "meaning": "trong khi đó",
+  "sentence": "Meanwhile, the team prepared the presentation.",
+  "translation": "Trong khi đó, cả nhóm đã chuẩn bị bài thuyết trình."
+}, {
+  "id": "connectors_8",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "consequently",
+  "ipa": "/ˈkɑːnsɪkwentli/",
+  "meaning": "kết quả là, hậu quả là",
+  "sentence": "He missed the bus; consequently, he arrived late.",
+  "translation": "Anh ấy lỡ xe buýt; kết quả là anh ấy đến muộn."
+}, {
+  "id": "connectors_9",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "nevertheless",
+  "ipa": "/ˌnevərðəˈles/",
+  "meaning": "tuy vậy, dù sao đi nữa",
+  "sentence": "It was raining; nevertheless, we went hiking.",
+  "translation": "Trời đang mưa; tuy vậy, chúng tôi vẫn đi leo núi."
+}, {
+  "id": "connectors_10",
+  "deck": "connectors",
+  "pos": "prep",
+  "word": "despite",
+  "ipa": "/dɪˈspaɪt/",
+  "meaning": "mặc dù (+ danh từ/V-ing)",
+  "sentence": "Despite the noise, she finished her report.",
+  "translation": "Mặc dù ồn ào, cô ấy vẫn hoàn thành báo cáo."
+}, {
+  "id": "connectors_11",
+  "deck": "connectors",
+  "pos": "conj",
+  "word": "although",
+  "ipa": "/ɔːlˈðoʊ/",
+  "meaning": "mặc dù (+ mệnh đề)",
+  "sentence": "Although it was late, he kept practicing.",
+  "translation": "Mặc dù đã muộn, anh ấy vẫn tiếp tục luyện tập."
+}, {
+  "id": "connectors_12",
+  "deck": "connectors",
+  "pos": "prep",
+  "word": "because of",
+  "ipa": "/bɪˈkɑːz əv/",
+  "meaning": "bởi vì (+ danh từ)",
+  "sentence": "We stayed indoors because of the storm.",
+  "translation": "Chúng tôi ở trong nhà bởi vì cơn bão."
+}, {
+  "id": "connectors_13",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "as a result",
+  "ipa": "/æz ə rɪˈzʌlt/",
+  "meaning": "kết quả là",
+  "sentence": "She studied daily; as a result, her score jumped.",
+  "translation": "Cô ấy học mỗi ngày; kết quả là điểm số tăng vọt."
+}, {
+  "id": "connectors_14",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "on the other hand",
+  "ipa": "/ɑːn ði ˈʌðər hænd/",
+  "meaning": "mặt khác",
+  "sentence": "On the other hand, renting gives more flexibility.",
+  "translation": "Mặt khác, thuê nhà mang lại sự linh hoạt hơn."
+}, {
+  "id": "connectors_15",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "for instance",
+  "ipa": "/fɔːr ˈɪnstəns/",
+  "meaning": "ví dụ như",
+  "sentence": "Learn action verbs, for instance, pull and push.",
+  "translation": "Học các động từ hành động, ví dụ như kéo và đẩy."
+}, {
+  "id": "connectors_16",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "in contrast",
+  "ipa": "/ɪn ˈkɑːntræst/",
+  "meaning": "trái lại, ngược lại",
+  "sentence": "In contrast, online courses cost much less.",
+  "translation": "Ngược lại, các khóa học trực tuyến rẻ hơn nhiều."
+}, {
+  "id": "connectors_17",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "eventually",
+  "ipa": "/ɪˈventʃuəli/",
+  "meaning": "cuối cùng thì",
+  "sentence": "Eventually, everyone mastered the 39 words.",
+  "translation": "Cuối cùng thì ai cũng thuộc nằm lòng 39 từ."
+}, {
+  "id": "connectors_18",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "approximately",
+  "ipa": "/əˈprɑːksɪmətli/",
+  "meaning": "xấp xỉ, khoảng",
+  "sentence": "The trip takes approximately two hours.",
+  "translation": "Chuyến đi mất khoảng hai tiếng."
+}, {
+  "id": "connectors_19",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "immediately",
+  "ipa": "/ɪˈmiːdiətli/",
+  "meaning": "ngay lập tức",
+  "sentence": "Please reply to this email immediately.",
+  "translation": "Vui lòng trả lời email này ngay lập tức."
+}, {
+  "id": "connectors_20",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "frequently",
+  "ipa": "/ˈfriːkwəntli/",
+  "meaning": "thường xuyên",
+  "sentence": "These connectors appear frequently in TOEIC.",
+  "translation": "Những từ nối này xuất hiện thường xuyên trong TOEIC."
+}, {
+  "id": "connectors_21",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "occasionally",
+  "ipa": "/əˈkeɪʒənəli/",
+  "meaning": "thỉnh thoảng",
+  "sentence": "We occasionally hold team lunches on Friday.",
+  "translation": "Thỉnh thoảng chúng tôi tổ chức ăn trưa nhóm vào thứ Sáu."
+}, {
+  "id": "connectors_22",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "significantly",
+  "ipa": "/sɪɡˈnɪfɪkəntli/",
+  "meaning": "đáng kể",
+  "sentence": "Reading daily improved his vocabulary significantly.",
+  "translation": "Đọc hằng ngày giúp vốn từ của anh ấy tăng đáng kể."
+}, {
+  "id": "connectors_23",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "previously",
+  "ipa": "/ˈpriːviəsli/",
+  "meaning": "trước đây",
+  "sentence": "She previously worked at a global bank.",
+  "translation": "Trước đây cô ấy từng làm ở một ngân hàng toàn cầu."
+}, {
+  "id": "connectors_24",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "currently",
+  "ipa": "/ˈkɜːrəntli/",
+  "meaning": "hiện tại",
+  "sentence": "We are currently updating the website.",
+  "translation": "Hiện tại chúng tôi đang cập nhật trang web."
+}, {
+  "id": "connectors_25",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "apparently",
+  "ipa": "/əˈpærəntli/",
+  "meaning": "rõ ràng là, hình như",
+  "sentence": "Apparently, the meeting room has been moved.",
+  "translation": "Hình như phòng họp đã được chuyển sang chỗ khác."
+}, {
+  "id": "connectors_26",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "regardless",
+  "ipa": "/rɪˈɡɑːrdləs/",
+  "meaning": "bất kể, dù thế nào",
+  "sentence": "We will launch on time regardless of delays.",
+  "translation": "Chúng tôi sẽ ra mắt đúng hạn bất kể chậm trễ."
+}, {
+  "id": "connectors_27",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "in order to",
+  "ipa": "/ɪn ˈɔːrdər tuː/",
+  "meaning": "để mà (+ V nguyên mẫu)",
+  "sentence": "Review flashcards daily in order to remember.",
+  "translation": "Ôn flashcard hằng ngày để ghi nhớ lâu hơn."
+}, {
+  "id": "connectors_28",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "so that",
+  "ipa": "/soʊ ðæt/",
+  "meaning": "để cho (+ mệnh đề)",
+  "sentence": "Speak clearly so that everyone understands.",
+  "translation": "Nói rõ ràng để mọi người đều hiểu."
+}, {
+  "id": "connectors_29",
+  "deck": "connectors",
+  "pos": "conj",
+  "word": "unless",
+  "ipa": "/ənˈles/",
+  "meaning": "trừ khi, nếu không",
+  "sentence": "Do not submit unless you checked all items.",
+  "translation": "Đừng nộp trừ khi bạn đã kiểm tra hết các mục."
+}, {
+  "id": "connectors_30",
+  "deck": "connectors",
+  "pos": "conj",
+  "word": "whereas",
+  "ipa": "/ˌwerˈæz/",
+  "meaning": "trong khi (so sánh đối lập)",
+  "sentence": "Train A is express, whereas Train B stops often.",
+  "translation": "Tàu A là tàu nhanh, trong khi tàu B dừng nhiều trạm."
+}, {
+  "id": "connectors_31",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "similarly",
+  "ipa": "/ˈsɪmələrli/",
+  "meaning": "tương tự như vậy",
+  "sentence": "Similarly, the second branch saw higher sales.",
+  "translation": "Tương tự như vậy, chi nhánh thứ hai cũng tăng doanh số."
+}, {
+  "id": "connectors_32",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "specifically",
+  "ipa": "/spəˈsɪfɪkli/",
+  "meaning": "cụ thể là",
+  "sentence": "This guide is designed specifically for beginners.",
+  "translation": "Tài liệu này thiết kế cụ thể cho người mới bắt đầu."
+}, {
+  "id": "connectors_33",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "gradually",
+  "ipa": "/ˈɡrædʒuəli/",
+  "meaning": "dần dần, từ từ",
+  "sentence": "Your listening skills will gradually improve.",
+  "translation": "Kỹ năng nghe của bạn sẽ dần dần cải thiện."
+}, {
+  "id": "connectors_34",
+  "deck": "connectors",
+  "pos": "phr",
+  "word": "in conclusion",
+  "ipa": "/ɪn kənˈkluːʒən/",
+  "meaning": "tóm lại, kết luận lại",
+  "sentence": "In conclusion, consistent practice brings success.",
+  "translation": "Tóm lại, luyện tập đều đặn mang lại thành công."
+}, {
+  "id": "connectors_35",
+  "deck": "connectors",
+  "pos": "adv",
+  "word": "accordingly",
+  "ipa": "/əˈkɔːrdɪŋli/",
+  "meaning": "theo đó, cho phù hợp",
+  "sentence": "Read the rules and adjust your plan accordingly.",
+  "translation": "Đọc quy định và điều chỉnh kế hoạch cho phù hợp."
 }];
 
 // Fisher-Yates (Knuth) True Uniform Random Shuffle Algorithm
@@ -2928,15 +6534,25 @@ function HubView({
   const masteredInDeck = deckWords.filter(w => masteredWords.has(w.id)).length;
   const unmasteredInDeck = deckWords.length - masteredInDeck;
   const percentMastered = deckWords.length > 0 ? Math.round(masteredInDeck / deckWords.length * 100) : 0;
+  const [searchAllDecks, setSearchAllDecks] = useState(true);
+  const deckLabelMap = useMemo(() => {
+    const map = {};
+    DECK_LIST.forEach(d => {
+      map[d.id] = d.label;
+    });
+    return map;
+  }, []);
   const filteredTableWords = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    return deckWords.filter(w => {
+    const source = q && searchAllDecks ? allVocab : deckWords;
+    return source.filter(w => {
       if (tableFilter === 'mastered' && !masteredWords.has(w.id)) return false;
       if (tableFilter === 'unmastered' && masteredWords.has(w.id)) return false;
       if (!q) return true;
-      return w.word.toLowerCase().includes(q) || w.meaning.toLowerCase().includes(q);
+      const deckName = (deckLabelMap[w.deck] || '').toLowerCase();
+      return w.word.toLowerCase().includes(q) || w.meaning.toLowerCase().includes(q) || w.ipa && w.ipa.toLowerCase().includes(q) || w.sentence && w.sentence.toLowerCase().includes(q) || deckName.includes(q);
     });
-  }, [deckWords, searchQuery, tableFilter, masteredWords]);
+  }, [allVocab, deckWords, searchQuery, searchAllDecks, tableFilter, masteredWords, deckLabelMap]);
   const noWordsInDeck = deckWords.length === 0;
   return /*#__PURE__*/React.createElement("div", {
     className: "space-y-8 animate-fadeIn"
@@ -3007,7 +6623,7 @@ function HubView({
         if (!muted) sfx.click();
         setActiveDeck(deck.id);
       },
-      className: `relative p-4 rounded-2xl border transition-all text-left overflow-hidden ${isSelected ? 'border-indigo-500 shadow-lg shadow-indigo-500/20 bg-gradient-to-b from-indigo-500/15 to-transparent scale-[1.02]' : darkMode ? 'bg-slate-900 border-slate-800 hover:border-slate-700' : 'bg-white border-slate-200 hover:border-slate-300'}`
+      className: `relative p-3.5 rounded-2xl border transition-all text-left overflow-hidden ${isSelected ? 'border-indigo-500 shadow-lg shadow-indigo-500/20 bg-gradient-to-b from-indigo-500/15 to-transparent scale-[1.02]' : darkMode ? 'bg-slate-900 border-slate-800 hover:border-slate-700' : 'bg-white border-slate-200 hover:border-slate-300'}`
     }, /*#__PURE__*/React.createElement("div", {
       className: "flex items-center justify-between gap-1 mb-1"
     }, /*#__PURE__*/React.createElement("span", {
@@ -3088,9 +6704,18 @@ function HubView({
     type: "text",
     value: searchQuery,
     onChange: e => setSearchQuery(e.target.value),
-    placeholder: "T\xECm t\u1EEB ti\u1EBFng Anh ho\u1EB7c ngh\u0129a ti\u1EBFng Vi\u1EC7t...",
+    placeholder: "T\xECm theo t\u1EEB, ngh\u0129a Vi\u1EC7t, IPA ho\u1EB7c t\xEAn ch\u1EE7 \u0111\u1EC1...",
     className: `w-full pl-9 pr-3 py-2 rounded-xl border text-xs sm:text-sm outline-none ${darkMode ? 'bg-slate-800 border-slate-700 text-slate-100' : 'bg-white border-slate-300'}`
-  })), /*#__PURE__*/React.createElement("div", {
+  })), /*#__PURE__*/React.createElement("label", {
+    className: "flex items-center gap-1.5 text-xs font-semibold cursor-pointer select-none px-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "checkbox",
+    checked: searchAllDecks,
+    onChange: e => setSearchAllDecks(e.target.checked),
+    className: "rounded accent-indigo-500"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-slate-400"
+  }, "T\xECm to\xE0n b\u1ED9 ", allVocab.length, " t\u1EEB")), /*#__PURE__*/React.createElement("div", {
     className: "flex items-center gap-1 text-xs"
   }, [{
     id: 'all',
@@ -3136,7 +6761,9 @@ function HubView({
       className: "flex items-center gap-2 flex-wrap"
     }, /*#__PURE__*/React.createElement("span", null, w.word), w.pos && /*#__PURE__*/React.createElement("span", {
       className: "text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 font-semibold"
-    }, w.pos)), w.note && /*#__PURE__*/React.createElement("div", {
+    }, w.pos), deckLabelMap[w.deck] && /*#__PURE__*/React.createElement("span", {
+      className: "text-[10px] px-1.5 py-0.5 rounded bg-indigo-500/15 text-indigo-300 font-medium"
+    }, deckLabelMap[w.deck])), w.note && /*#__PURE__*/React.createElement("div", {
       className: "text-[11px] font-normal text-amber-400/90 mt-0.5"
     }, w.note)), /*#__PURE__*/React.createElement("td", {
       className: "px-4 py-3 text-amber-500 font-mono text-xs whitespace-nowrap"
